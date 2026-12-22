@@ -231,7 +231,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Game file verification",
+      "text": "Verificación de archivos",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -254,7 +254,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Verifying files...{n}Please note that it may take several minutes.{n}",
+      "text": "Comprobando los archivos del juego…{n}Puede tardar unos minutos.{n}",
       "inline_tags": [
         "{n}",
         "{n}"
@@ -280,7 +280,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Legend: ",
+      "text": "Leyenda: ",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -303,7 +303,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": " File modified",
+      "text": " Archivo modificado",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -326,7 +326,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": " File missing",
+      "text": " Archivo ausente",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -349,7 +349,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "All good!{n}",
+      "text": "Archivos verificados.{n}",
       "inline_tags": [
         "{n}"
       ],
@@ -374,7 +374,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Game file verification failed!{n}",
+      "text": "Hay archivos que requieren revisión.{n}",
       "inline_tags": [
         "{n}"
       ],
@@ -399,7 +399,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Missing game.hash file in the game directory!{n}",
+      "text": "Falta game.hash en la carpeta del juego.{n}",
       "inline_tags": [
         "{n}"
       ],
@@ -424,7 +424,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Unsupported game.hash file found in the game directory!{n}",
+      "text": "El formato del manifiesto es incompatible.{n}",
       "inline_tags": [
         "{n}"
       ],
@@ -449,7 +449,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Outdated game.hash file found in the game directory!{n}",
+      "text": "El manifiesto corresponde a otra versión del juego.{n}",
       "inline_tags": [
         "{n}"
       ],
@@ -474,7 +474,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Right-click to exit!",
+      "text": "Pulsa el botón derecho para continuar.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,

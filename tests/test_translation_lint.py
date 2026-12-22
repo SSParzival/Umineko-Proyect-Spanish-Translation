@@ -72,7 +72,7 @@ class TestTranslationLint(unittest.TestCase):
         # 1. ep8.teatime_8.d67746
         p8 = json.loads((workspace / "story" / "ep8" / "teatime_8.json").read_text(encoding="utf-8"))
         e8 = next(e for e in p8["entries"] if e["id"] == "ep8.teatime_8.d67746")
-        self.assertIn("alguien lo está entrenando infernalmente", e8["segments"][0]["text"])
+        self.assertIn("alguien lo ha estado entrenando infernalmente", e8["segments"][0]["text"])
 
         # 2. ep7.umi7_4.d51677
         p7 = json.loads((workspace / "story" / "ep7" / "umi7_4.json").read_text(encoding="utf-8"))

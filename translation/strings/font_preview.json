@@ -12,7 +12,7 @@
     {
       "id": "font_preview.goa_1e",
       "kind": "dialogue",
-      "line_number": 578645,
+      "line_number": 578646,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -44,7 +44,7 @@
     {
       "id": "font_preview.goa_2e",
       "kind": "dialogue",
-      "line_number": 578657,
+      "line_number": 578658,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -80,7 +80,7 @@
     {
       "id": "font_preview.goa_3e",
       "kind": "dialogue",
-      "line_number": 578669,
+      "line_number": 578670,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -116,7 +116,7 @@
     {
       "id": "font_preview.goa_4e",
       "kind": "dialogue",
-      "line_number": 578681,
+      "line_number": 578682,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -148,7 +148,7 @@
     {
       "id": "font_preview.kak_6e",
       "kind": "dialogue",
-      "line_number": 578697,
+      "line_number": 578698,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -180,7 +180,7 @@
     {
       "id": "font_preview.kak_7e",
       "kind": "dialogue",
-      "line_number": 578709,
+      "line_number": 578710,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -212,7 +212,7 @@
     {
       "id": "font_preview.kak_9e",
       "kind": "dialogue",
-      "line_number": 578721,
+      "line_number": 578722,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -252,7 +252,7 @@
     {
       "id": "font_preview.kak_1e",
       "kind": "dialogue",
-      "line_number": 578734,
+      "line_number": 578735,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -292,7 +292,7 @@
     {
       "id": "font_preview.kak_2e",
       "kind": "dialogue",
-      "line_number": 578746,
+      "line_number": 578747,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -370,7 +370,7 @@
     {
       "id": "font_preview.kak_3e",
       "kind": "dialogue",
-      "line_number": 578758,
+      "line_number": 578759,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -402,7 +402,7 @@
     {
       "id": "font_preview.kak_4e",
       "kind": "dialogue",
-      "line_number": 578770,
+      "line_number": 578771,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -438,7 +438,7 @@
     {
       "id": "font_preview.kak_5e",
       "kind": "dialogue",
-      "line_number": 578782,
+      "line_number": 578783,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -478,7 +478,7 @@
     {
       "id": "font_preview.kak_8e",
       "kind": "dialogue",
-      "line_number": 578794,
+      "line_number": 578795,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",
@@ -510,7 +510,7 @@
     {
       "id": "font_preview.kak_10e",
       "kind": "dialogue",
-      "line_number": 578806,
+      "line_number": 578807,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "load_font_preference",

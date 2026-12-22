@@ -235,7 +235,7 @@ class TestFuzzingAndRobustness(unittest.TestCase):
 class TestRealEsFileRoundTrip(unittest.TestCase):
     """End-to-end verification on the real Umineko Project `es.file` (Requirements 22 & 24)."""
 
-    EXPECTED_ES_SHA256 = "0c00c9cf156b6429e01e6f1d26a6ae655329ef8301b6719a1742834b524300e1"
+    EXPECTED_ES_SHA256 = "709e4ee29cbc2a0921e82af7e00f1fc3d08c9ed1d281e7b9237f66c218fc5584"
 
     def test_real_esfile_lossless_roundtrip_and_minimal_edit(self) -> None:
         es_path = Path("es.file")
@@ -250,7 +250,7 @@ class TestRealEsFileRoundTrip(unittest.TestCase):
             ext_report = extract_esfile(es_path, trans_dir)
             self.assertEqual(ext_report["counts"]["catalog_files"], 182)
             self.assertEqual(ext_report["counts"]["block_files"], 11)
-            self.assertEqual(ext_report["counts"]["total_entries"], 68651)
+            self.assertEqual(ext_report["counts"]["total_entries"], 68652)
 
             # 2. Validate extracted translation workspace
             val_report = validate_workspace(trans_dir, strict=True)

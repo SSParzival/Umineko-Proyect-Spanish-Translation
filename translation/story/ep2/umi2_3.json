@@ -1362,11 +1362,11 @@
         },
         {
           "index": 1,
-          "text": " así que creo sería perfecto forzarlo a salir un poco.\"",
+          "text": " así que creo que sería perfecto forzarlo a salir un poco.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Kanon-kun siempre se encierra en sí mismo en sus días libres,  así que creo sería perfecto forzarlo a salir un poco.\"",
+      "text": "\"Kanon-kun siempre se encierra en sí mismo en sus días libres,  así que creo que sería perfecto forzarlo a salir un poco.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -1641,11 +1641,11 @@
         },
         {
           "index": 1,
-          "text": " esto es lo que merece por burlarse de mí y George‐sama todo el tiempo.\"",
+          "text": " esto es lo que merece por burlarse de mí y de George‐sama todo el tiempo.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Sí,  esto es lo que merece por burlarse de mí y George‐sama todo el tiempo.\"",
+      "text": "\"Sí,  esto es lo que merece por burlarse de mí y de George‐sama todo el tiempo.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2331,7 +2331,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"P-Pero pero... Kanon-kun podría tener a alguien que le guste...",
+          "text": "\"P-Pero, pero... Kanon-kun podría tener a alguien que le guste...",
           "inline_tags": []
         },
         {
@@ -2340,7 +2340,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"P-Pero pero... Kanon-kun podría tener a alguien que le guste...  ¿No se lo tomaría a mal si lo hago ir conmigo solo para presumir?\"",
+      "text": "\"P-Pero, pero... Kanon-kun podría tener a alguien que le guste...  ¿No se lo tomaría a mal si lo hago ir conmigo solo para presumir?\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2376,7 +2376,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Las personas que no son honestas con sus sentimientos, como usted, señorita, se les llama...",
+          "text": "\"A las personas que no son honestas con sus sentimientos, como usted, señorita, se les llama...",
           "inline_tags": []
         },
         {
@@ -2386,7 +2386,7 @@
         },
         {
           "index": 2,
-          "text": " Ah es verdad, se les llaman \"{c:86ef9c:tsundora}\".",
+          "text": " Ah, es verdad, se les llama \"{c:86ef9c:tsundora}\".",
           "inline_tags": [
             "{c:86ef9c:tsundora}"
           ]
@@ -2397,7 +2397,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Las personas que no son honestas con sus sentimientos, como usted, señorita, se les llama...  ¿Cuál era esa palabra que aprendí de George-sama?  Ah es verdad, se les llaman \"{c:86ef9c:tsundora}\".  Aparentemente serán muy populares dentro de unas décadas, ¿sabía?\"",
+      "text": "\"A las personas que no son honestas con sus sentimientos, como usted, señorita, se les llama...  ¿Cuál era esa palabra que aprendí de George-sama?  Ah, es verdad, se les llama \"{c:86ef9c:tsundora}\".  Aparentemente serán muy populares dentro de unas décadas, ¿sabía?\"",
       "inline_tags": [
         "{c:86ef9c:tsundora}"
       ],
@@ -2767,11 +2767,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Toda la confianza y el valor que había conseguido practicando frente al espejo toda la noche se esfumó en unos cinco segundos...",
+          "text": "Toda la confianza y el valor que había conseguido practicando frente al espejo toda la noche se esfumaron en unos cinco segundos...",
           "inline_tags": []
         }
       ],
-      "text": "Toda la confianza y el valor que había conseguido practicando frente al espejo toda la noche se esfumó en unos cinco segundos...",
+      "text": "Toda la confianza y el valor que había conseguido practicando frente al espejo toda la noche se esfumaron en unos cinco segundos...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2980,7 +2980,7 @@
         },
         {
           "index": 1,
-          "text": " ¡Eso es cierto, pero.. umm, err!",
+          "text": " ¡Eso es cierto, pero... umm, err!",
           "inline_tags": []
         },
         {
@@ -2989,7 +2989,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"S-Sí.  ¡Eso es cierto, pero.. umm, err!  ¿T-Tienes algún p-plan ese día?...\"",
+      "text": "\"S-Sí.  ¡Eso es cierto, pero... umm, err!  ¿T-Tienes algún p-plan ese día?...\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -4433,13 +4433,13 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Si {ruby:boku:yo} le estoy estorbando, por favor dígamelo en cualquier momento...\"",
+          "text": "\"Si {ruby:boku:yo} le estoy estorbando, por favor, dígamelo en cualquier momento...\"",
           "inline_tags": [
             "{ruby:boku:yo}"
           ]
         }
       ],
-      "text": "\"Si {ruby:boku:yo} le estoy estorbando, por favor dígamelo en cualquier momento...\"",
+      "text": "\"Si {ruby:boku:yo} le estoy estorbando, por favor, dígamelo en cualquier momento...\"",
       "inline_tags": [
         "{ruby:boku:yo}"
       ],
@@ -4505,11 +4505,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Ahiiiiiiiii, t-tú no eres un estorbo, Kanon‐kun!!\"",
+          "text": "\"¡¡Ahiiiiiiiii, t-tú no eres un estorbo, Kanon‐kun!!\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Ahiiiiiiiii, t-tú no eres un estorbo, Kanon‐kun!!\"",
+      "text": "\"¡¡Ahiiiiiiiii, t-tú no eres un estorbo, Kanon‐kun!!\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5625,11 +5625,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Entonces recordó la actitud de Jessica de hace un momento, que nunca había visto antes.",
+          "text": "Entonces recordó la actitud de Jessica de hacía un momento, que nunca había visto antes.",
           "inline_tags": []
         }
       ],
-      "text": "Entonces recordó la actitud de Jessica de hace un momento, que nunca había visto antes.",
+      "text": "Entonces recordó la actitud de Jessica de hacía un momento, que nunca había visto antes.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5689,11 +5689,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Para él, la mayor virtud de una persona era ser siempre sereno e intelectual.",
+          "text": "Para él, la mayor virtud de una persona era ser siempre serena e intelectual.",
           "inline_tags": []
         }
       ],
-      "text": "Para él, la mayor virtud de una persona era ser siempre sereno e intelectual.",
+      "text": "Para él, la mayor virtud de una persona era ser siempre serena e intelectual.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5887,11 +5887,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Si lo reportara de manera que proteja a la señorita, ¿debería culpar a las amigas de la escuela de inapropiadas?...",
+          "text": "Si lo reportara de manera que protegiera a la señorita, ¿debería culpar a las amigas de la escuela de inapropiadas?...",
           "inline_tags": []
         }
       ],
-      "text": "Si lo reportara de manera que proteja a la señorita, ¿debería culpar a las amigas de la escuela de inapropiadas?...",
+      "text": "Si lo reportara de manera que protegiera a la señorita, ¿debería culpar a las amigas de la escuela de inapropiadas?...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -6241,11 +6241,11 @@
         },
         {
           "index": 1,
-          "text": " será mejor que tenga cuidado porque vendrá mucha gente extraña a hablar conmigo.",
+          "text": " sería mejor que tuviera cuidado porque vendría mucha gente extraña a hablar conmigo.",
           "inline_tags": []
         }
       ],
-      "text": "Que si iba a pasear por un festival escolar por mi cuenta,  será mejor que tenga cuidado porque vendrá mucha gente extraña a hablar conmigo.",
+      "text": "Que si iba a pasear por un festival escolar por mi cuenta,  sería mejor que tuviera cuidado porque vendría mucha gente extraña a hablar conmigo.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -7452,11 +7452,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Kanon nunca había escuchado música por voluntad propia, pero a menudo escuchaba el tipo de música que le gustaba a los miembros de la familia Ushiromiya.",
+          "text": "Kanon nunca había escuchado música por voluntad propia, pero a menudo escuchaba el tipo de música que les gustaba a los miembros de la familia Ushiromiya.",
           "inline_tags": []
         }
       ],
-      "text": "Kanon nunca había escuchado música por voluntad propia, pero a menudo escuchaba el tipo de música que le gustaba a los miembros de la familia Ushiromiya.",
+      "text": "Kanon nunca había escuchado música por voluntad propia, pero a menudo escuchaba el tipo de música que les gustaba a los miembros de la familia Ushiromiya.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -8085,11 +8085,11 @@
         },
         {
           "index": 1,
-          "text": " en la que el océano se desborda hacia el vacío en el fin del mundo.",
+          "text": " en las que el océano se desborda hacia el vacío en el fin del mundo.",
           "inline_tags": []
         }
       ],
-      "text": "Así que había llegado a pensar que la propia Rokkenjima era todo nuestro mundo, al igual que en las antiguas teorías geocéntricas,  en la que el océano se desborda hacia el vacío en el fin del mundo.",
+      "text": "Así que había llegado a pensar que la propia Rokkenjima era todo nuestro mundo, al igual que en las antiguas teorías geocéntricas,  en las que el océano se desborda hacia el vacío en el fin del mundo.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -8498,13 +8498,13 @@
         },
         {
           "index": 1,
-          "text": "{n}Fue lo mismo para la familia Ushiromiya, quienes eran importantes alrededor del área.",
+          "text": "{n}Fue lo mismo para la familia Ushiromiya, que era influyente en la zona.",
           "inline_tags": [
             "{n}"
           ]
         }
       ],
-      "text": "Los eventos escolares a menudo se convertían en reuniones sociales para personas influyentes. {n}Fue lo mismo para la familia Ushiromiya, quienes eran importantes alrededor del área.",
+      "text": "Los eventos escolares a menudo se convertían en reuniones sociales para personas influyentes. {n}Fue lo mismo para la familia Ushiromiya, que era influyente en la zona.",
       "inline_tags": [
         "{n}"
       ],
@@ -9204,7 +9204,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "La sonrisa que tenía hasta hace un segundo se desmoronó como la arena.",
+          "text": "La sonrisa que tenía hasta hacía un segundo se desmoronó como la arena.",
           "inline_tags": []
         },
         {
@@ -9215,7 +9215,7 @@
           ]
         }
       ],
-      "text": "La sonrisa que tenía hasta hace un segundo se desmoronó como la arena. {n}Jessica se dio cuenta inmediatamente de que ella estaba hablando de algo diferente.",
+      "text": "La sonrisa que tenía hasta hacía un segundo se desmoronó como la arena. {n}Jessica se dio cuenta inmediatamente de que ella estaba hablando de algo diferente.",
       "inline_tags": [
         "{n}"
       ],
@@ -10075,13 +10075,13 @@
         },
         {
           "index": 1,
-          "text": "{n}La Jessica desanimada de hace un segundo ha desaparecido.",
+          "text": "{n}La Jessica desanimada de hacía un segundo había desaparecido.",
           "inline_tags": [
             "{n}"
           ]
         }
       ],
-      "text": "La expresión de Jessica se había convertido en la que Kanon siempre veía. {n}La Jessica desanimada de hace un segundo ha desaparecido.",
+      "text": "La expresión de Jessica se había convertido en la que Kanon siempre veía. {n}La Jessica desanimada de hacía un segundo había desaparecido.",
       "inline_tags": [
         "{n}"
       ],
@@ -10181,14 +10181,14 @@
       "segments": [
         {
           "index": 0,
-          "text": "Él ahora conocía una parte de ella que no había podido {y:1:‘ver’}{n:1:ver} hasta hoy, por lo que comprendió que no había forma de que, por dentro, Jessica se encuentre bien.",
+          "text": "Él ahora conocía una parte de ella que no había podido {y:1:‘ver’}{n:1:ver} hasta hoy, por lo que comprendió que no había forma de que, por dentro, Jessica se encontrara bien.",
           "inline_tags": [
             "{y:1:‘ver’}",
             "{n:1:ver}"
           ]
         }
       ],
-      "text": "Él ahora conocía una parte de ella que no había podido {y:1:‘ver’}{n:1:ver} hasta hoy, por lo que comprendió que no había forma de que, por dentro, Jessica se encuentre bien.",
+      "text": "Él ahora conocía una parte de ella que no había podido {y:1:‘ver’}{n:1:ver} hasta hoy, por lo que comprendió que no había forma de que, por dentro, Jessica se encontrara bien.",
       "inline_tags": [
         "{y:1:‘ver’}",
         "{n:1:ver}"
@@ -10412,7 +10412,7 @@
         },
         {
           "index": 1,
-          "text": " Y no sé tocar ningún otro instrumento que no sea la armónica y la flauta, que aprendí en la escuela primaria.",
+          "text": " Y no sé tocar ningún instrumento aparte de la armónica y la flauta, que aprendí en la escuela primaria.",
           "inline_tags": []
         },
         {
@@ -10421,7 +10421,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Yo no sé cantar...  Y no sé tocar ningún otro instrumento que no sea la armónica y la flauta, que aprendí en la escuela primaria.  Así que había asumido que era lo mismo para usted, señorita.\"",
+      "text": "\"Yo no sé cantar...  Y no sé tocar ningún instrumento aparte de la armónica y la flauta, que aprendí en la escuela primaria.  Así que había asumido que era lo mismo para usted, señorita.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -11507,11 +11507,11 @@
         },
         {
           "index": 2,
-          "text": " Estoy segura de que han habido muchas cosas difíciles que te han obligado a decírtelo a ti mismo.\"",
+          "text": " Estoy segura de que ha habido muchas cosas difíciles que te han obligado a decírtelo a ti mismo.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Sí.  Kanon-kun, te has estado diciendo a ti mismo \"soy un mueble\".  Estoy segura de que han habido muchas cosas difíciles que te han obligado a decírtelo a ti mismo.\"",
+      "text": "\"Sí.  Kanon-kun, te has estado diciendo a ti mismo \"soy un mueble\".  Estoy segura de que ha habido muchas cosas difíciles que te han obligado a decírtelo a ti mismo.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -11555,11 +11555,11 @@
         },
         {
           "index": 2,
-          "text": " Pero que eso determine toda tu vida, me parece muy triste.\"",
+          "text": " Pero que eso determine toda tu vida me parece muy triste.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Creo que eso es...  muy desafortunado.  Pero que eso determine toda tu vida, me parece muy triste.\"",
+      "text": "\"Creo que eso es...  muy desafortunado.  Pero que eso determine toda tu vida me parece muy triste.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -11627,7 +11627,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Sabes, las personas siempre pueden crear otro yo, uno que les permita amarse a sí mismos.",
+          "text": "\"Sabes, las personas siempre pueden crear otro yo, uno que les permita amarse a sí mismas.",
           "inline_tags": []
         },
         {
@@ -11641,7 +11641,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Sabes, las personas siempre pueden crear otro yo, uno que les permita amarse a sí mismos.  No estoy hablando de escapar de la realidad, ¿de acuerdo?  Cuando soy esa otra parte de mí misma, puedo sentir que de verdad estoy viviendo una gran vida.\"",
+      "text": "\"Sabes, las personas siempre pueden crear otro yo, uno que les permita amarse a sí mismas.  No estoy hablando de escapar de la realidad, ¿de acuerdo?  Cuando soy esa otra parte de mí misma, puedo sentir que de verdad estoy viviendo una gran vida.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -12055,11 +12055,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "La casa Fukuin les dio a los nuevos estudiantes una nueva familia y una nueva vida, así que darles un nuevo nombre también era necesario.",
+          "text": "La Casa Fukuin les dio a los nuevos estudiantes una nueva familia y una nueva vida, así que darles un nuevo nombre también era necesario.",
           "inline_tags": []
         }
       ],
-      "text": "La casa Fukuin les dio a los nuevos estudiantes una nueva familia y una nueva vida, así que darles un nuevo nombre también era necesario.",
+      "text": "La Casa Fukuin les dio a los nuevos estudiantes una nueva familia y una nueva vida, así que darles un nuevo nombre también era necesario.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -12455,11 +12455,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Pero un día, Jessica dejo de rendirse y resignarse.",
+          "text": "Pero un día, Jessica dejó de rendirse y resignarse.",
           "inline_tags": []
         }
       ],
-      "text": "Pero un día, Jessica dejo de rendirse y resignarse.",
+      "text": "Pero un día, Jessica dejó de rendirse y resignarse.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -12844,11 +12844,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Él se quedo en silencio por bastante tiempo.",
+          "text": "Él se quedó en silencio por bastante tiempo.",
           "inline_tags": []
         }
       ],
-      "text": "Él se quedo en silencio por bastante tiempo.",
+      "text": "Él se quedó en silencio por bastante tiempo.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -13338,7 +13338,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"¡Hablarme del sueño de volar por el cielo pese a eso,",
+          "text": "\"¡Hablarme del sueño de volar por el cielo pese a eso",
           "inline_tags": []
         },
         {
@@ -13352,7 +13352,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"¡Hablarme del sueño de volar por el cielo pese a eso,  es...  demasiado cruel!...\"",
+      "text": "\"¡Hablarme del sueño de volar por el cielo pese a eso  es...  demasiado cruel!...\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -13916,7 +13916,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Soy casi idéntico a la apariencia de un humano.",
+          "text": "\"Mi apariencia es casi idéntica a la de un humano.",
           "inline_tags": []
         },
         {
@@ -13925,7 +13925,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Soy casi idéntico a la apariencia de un humano.  Por lo tanto, al igual que Shannon, tal vez podría mentirme a mí mismo diciendo que soy humano, y por un tiempo, fingir amar.\"",
+      "text": "\"Mi apariencia es casi idéntica a la de un humano.  Por lo tanto, al igual que Shannon, tal vez podría mentirme a mí mismo diciendo que soy humano, y por un tiempo, fingir amar.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -14055,7 +14055,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"¡Y sí, cuando se trata del matrimonio, estoy seguro de que la tía Eva va a interferir de muchas maneras, y, umm, creo que tienen un camino muy difícil por delante!",
+          "text": "\"¡Y sí, cuando se trata del matrimonio, estoy segura de que la tía Eva va a interferir de muchas maneras, y, umm, creo que tienen un camino muy difícil por delante!",
           "inline_tags": []
         },
         {
@@ -14065,11 +14065,11 @@
         },
         {
           "index": 2,
-          "text": " Él no convertirá a Shannon en Julieta, ¡¡Definitivamente la hará feliz!!\"",
+          "text": " Él no convertirá a Shannon en Julieta. ¡¡Definitivamente la hará feliz!!\"",
           "inline_tags": []
         }
       ],
-      "text": "\"¡Y sí, cuando se trata del matrimonio, estoy seguro de que la tía Eva va a interferir de muchas maneras, y, umm, creo que tienen un camino muy difícil por delante!  ¡Pero ya sabes, George nii-san no es el tipo de persona que se rinde ante todo eso!  Él no convertirá a Shannon en Julieta, ¡¡Definitivamente la hará feliz!!\"",
+      "text": "\"¡Y sí, cuando se trata del matrimonio, estoy segura de que la tía Eva va a interferir de muchas maneras, y, umm, creo que tienen un camino muy difícil por delante!  ¡Pero ya sabes, George nii-san no es el tipo de persona que se rinde ante todo eso!  Él no convertirá a Shannon en Julieta. ¡¡Definitivamente la hará feliz!!\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -14237,7 +14237,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "En un instante, perdió la fuerza de voluntad que le había hecho intentar desentrañar el algo obstinado corazón de Kanon,",
+          "text": "En un instante, perdió la fuerza de voluntad que le había hecho intentar desentrañar aquel corazón algo obstinado de Kanon,",
           "inline_tags": []
         },
         {
@@ -14246,7 +14246,7 @@
           "inline_tags": []
         }
       ],
-      "text": "En un instante, perdió la fuerza de voluntad que le había hecho intentar desentrañar el algo obstinado corazón de Kanon,  y antes de que se diera cuenta, se quedó de pie en estado de shock...",
+      "text": "En un instante, perdió la fuerza de voluntad que le había hecho intentar desentrañar aquel corazón algo obstinado de Kanon,  y antes de que se diera cuenta, se quedó de pie en estado de shock...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -15275,11 +15275,11 @@
         },
         {
           "index": 2,
-          "text": " No eres más que un demonio que disfruta mostrando el amor a los que nunca podrán unirse, y engañándoles.\"",
+          "text": " No eres más que un demonio que disfruta mostrando el amor a los que nunca podrán unirse, y engañándolos.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Me acabo de dar cuenta.  Lo que estás haciendo no es algo tan noble como ser el cupido del amor.  No eres más que un demonio que disfruta mostrando el amor a los que nunca podrán unirse, y engañándoles.\"",
+      "text": "\"Me acabo de dar cuenta.  Lo que estás haciendo no es algo tan noble como ser el cupido del amor.  No eres más que un demonio que disfruta mostrando el amor a los que nunca podrán unirse, y engañándolos.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -15529,11 +15529,11 @@
         },
         {
           "index": 1,
-          "text": " Tienes la impresión de haberla cortado, de haberla cosechado.\"",
+          "text": " Tienes la impresión de haberlo cortado, de haberlo cosechado.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Tal y como sospechabas, había un tenue sentimiento de amor que crecía en el corazón de Jessica.  Tienes la impresión de haberla cortado, de haberla cosechado.\"",
+      "text": "\"Tal y como sospechabas, había un tenue sentimiento de amor que crecía en el corazón de Jessica.  Tienes la impresión de haberlo cortado, de haberlo cosechado.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -15572,7 +15572,7 @@
         },
         {
           "index": 1,
-          "text": " Los árboles crecen con ramas más gruesas si las cortas, en lugar de dejarlas crecer de forma desenfrenada... ¡Una chica que ama los muebles, interesante, verdaderamente interesante!!",
+          "text": " Los árboles crecen con ramas más gruesas si las cortas, en lugar de dejarlas crecer de forma desenfrenada... ¡¡Una chica que ama los muebles, interesante, verdaderamente interesante!!",
           "inline_tags": []
         },
         {
@@ -15581,7 +15581,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Sin embargo, ¿lo sabías?  Los árboles crecen con ramas más gruesas si las cortas, en lugar de dejarlas crecer de forma desenfrenada... ¡Una chica que ama los muebles, interesante, verdaderamente interesante!!  Shannon y George también acabarán llegando a un punto muerto con su amor irrealizable, y producirán justo el tipo de fruto grande que me gusta.\"",
+      "text": "\"Sin embargo, ¿lo sabías?  Los árboles crecen con ramas más gruesas si las cortas, en lugar de dejarlas crecer de forma desenfrenada... ¡¡Una chica que ama los muebles, interesante, verdaderamente interesante!!  Shannon y George también acabarán llegando a un punto muerto con su amor irrealizable, y producirán justo el tipo de fruto grande que me gusta.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -15688,11 +15688,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Sin embargo, ellos no podían escapar del destino que hacía imposible que estén juntos.",
+          "text": "Sin embargo, ellos no podían escapar del destino que hacía imposible que estuvieran juntos.",
           "inline_tags": []
         }
       ],
-      "text": "Sin embargo, ellos no podían escapar del destino que hacía imposible que estén juntos.",
+      "text": "Sin embargo, ellos no podían escapar del destino que hacía imposible que estuvieran juntos.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -15753,7 +15753,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "Incluso si estuvieran juntos, las relaciones de Shannon y George, Kanon y Jessica fracasarían con total seguridad,",
+          "text": "Incluso si estuvieran juntos, las relaciones de Shannon y George y de Kanon y Jessica fracasarían con total seguridad,",
           "inline_tags": []
         },
         {
@@ -15762,7 +15762,7 @@
           "inline_tags": []
         }
       ],
-      "text": "Incluso si estuvieran juntos, las relaciones de Shannon y George, Kanon y Jessica fracasarían con total seguridad,  y mientras vagaran por el desierto eterno en el infierno del amor, serían atormentados por la sed eterna...",
+      "text": "Incluso si estuvieran juntos, las relaciones de Shannon y George y de Kanon y Jessica fracasarían con total seguridad,  y mientras vagaran por el desierto eterno en el infierno del amor, serían atormentados por la sed eterna...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -16281,7 +16281,7 @@
         },
         {
           "index": 2,
-          "text": " Yo definitivamente tendré una segunda aparición y controlaré todo como la verdadero ama de esta isla.",
+          "text": " Yo definitivamente tendré una segunda aparición y controlaré todo como la verdadera ama de esta isla.",
           "inline_tags": []
         },
         {
@@ -16295,7 +16295,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Sin embargo, definitivamente seré revivida.  Asegúrate de que no te arrepentirás de la llegada de ese día en ningún momento.  Yo definitivamente tendré una segunda aparición y controlaré todo como la verdadero ama de esta isla.  Y en ese momento, la puerta de la Tierra Dorada se abrirá de nuevo.  ¡Los codiciosos y los avaros me llamarán sin falta!...\"",
+      "text": "\"Sin embargo, definitivamente seré revivida.  Asegúrate de que no te arrepentirás de la llegada de ese día en ningún momento.  Yo definitivamente tendré una segunda aparición y controlaré todo como la verdadera ama de esta isla.  Y en ese momento, la puerta de la Tierra Dorada se abrirá de nuevo.  ¡Los codiciosos y los avaros me llamarán sin falta!...\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -16666,11 +16666,11 @@
         },
         {
           "index": 4,
-          "text": "Así que no poder controlar a los muebles. ¡Qué situación tan interesante de piedra papel o tijeras!",
+          "text": "Así que no poder controlar a los muebles. ¡Qué situación tan interesante de piedra, papel o tijeras!",
           "inline_tags": []
         }
       ],
-      "text": "Los muebles están creados para servir a los humanos. {n} Y yo disfruto someter a esos humanos para aliviar mis mil años de aburrimiento. {n} Así que no poder controlar a los muebles. ¡Qué situación tan interesante de piedra papel o tijeras!",
+      "text": "Los muebles están creados para servir a los humanos. {n} Y yo disfruto someter a esos humanos para aliviar mis mil años de aburrimiento. {n} Así que no poder controlar a los muebles. ¡Qué situación tan interesante de piedra, papel o tijeras!",
       "inline_tags": [
         "{n}",
         "{n}"
@@ -17144,16 +17144,16 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Todo esto es una tragedia causada por una pareja que es demasiado joven para andar juntos, cuando las posiciones de su nacimiento son demasiado distantes.",
+          "text": "\"Todo esto es una tragedia causada por dos personas demasiado jóvenes para andar juntas, cuando las posiciones de su nacimiento son demasiado distantes.",
           "inline_tags": []
         },
         {
           "index": 1,
-          "text": "... No puedo hacer nada mas que entender los sentimientos de la señorita y alejarme silenciosamente...\"",
+          "text": " ... No puedo hacer nada más que entender los sentimientos de la señorita y alejarme silenciosamente...\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Todo esto es una tragedia causada por una pareja que es demasiado joven para andar juntos, cuando las posiciones de su nacimiento son demasiado distantes. ... No puedo hacer nada mas que entender los sentimientos de la señorita y alejarme silenciosamente...\"",
+      "text": "\"Todo esto es una tragedia causada por dos personas demasiado jóvenes para andar juntas, cuando las posiciones de su nacimiento son demasiado distantes.  ... No puedo hacer nada más que entender los sentimientos de la señorita y alejarme silenciosamente...\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,

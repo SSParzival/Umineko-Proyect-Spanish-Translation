@@ -20,7 +20,7 @@ ORIGINAL_ES_FILE = REPO_ROOT / "es.file"
 REVIEWED_ES_FILE = REPO_ROOT / "es.reviewed.file"
 
 EXPECTED_ORIGINAL_SHA256 = (
-    "0c00c9cf156b6429e01e6f1d26a6ae655329ef8301b6719a1742834b524300e1"
+    "709e4ee29cbc2a0921e82af7e00f1fc3d08c9ed1d281e7b9237f66c218fc5584"
 )
 
 
@@ -42,7 +42,7 @@ class TestFinalBuildValidation(unittest.TestCase):
         report = validate_workspace(TRANSLATION_DIR, strict=True)
         self.assertTrue(report.valid, f"Workspace validation failed: {report.errors}")
         self.assertEqual(len(report.errors), 0)
-        self.assertEqual(report.entries_checked, 68651)
+        self.assertEqual(report.entries_checked, 68652)
 
     def test_double_spaces_normalized_and_puzzle_preserved(self) -> None:
         """Verify 0 unnecessary double spaces remain and puzzle lines are preserved."""

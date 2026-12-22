@@ -7,7 +7,7 @@
   "section": "credits",
   "chapter": "credits",
   "description": "Scrolling credits lines in *credits_base.",
-  "entry_count": 172,
+  "entry_count": 173,
   "entries": [
     {
       "id": "credits.line.001",
@@ -4148,9 +4148,9 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "{p:20:{a:c:and some others}{n}}",
+      "text": "{p:20:{a:c:Asanin}{n}}",
       "inline_tags": [
-        "{a:c:and some others}",
+        "{a:c:Asanin}",
         "{n}"
       ],
       "has_stray_backtick": false,
@@ -4174,9 +4174,9 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "{p:20:{a:c:{n}}{n}}",
+      "text": "{p:20:{a:c:and some others}{n}}",
       "inline_tags": [
-        "{n}",
+        "{a:c:and some others}",
         "{n}"
       ],
       "has_stray_backtick": false,
@@ -4200,9 +4200,9 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "{p:21:{a:c:Thanks to}{n}}",
+      "text": "{p:20:{a:c:{n}}{n}}",
       "inline_tags": [
-        "{a:c:Thanks to}",
+        "{n}",
         "{n}"
       ],
       "has_stray_backtick": false,
@@ -4226,9 +4226,9 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "{p:20:{a:c:Honyaku-Subs Project}{n}}",
+      "text": "{p:21:{a:c:Thanks to}{n}}",
       "inline_tags": [
-        "{a:c:Honyaku-Subs Project}",
+        "{a:c:Thanks to}",
         "{n}"
       ],
       "has_stray_backtick": false,
@@ -4252,9 +4252,9 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "{p:20:{a:c:UmiTweak Group}{n}}",
+      "text": "{p:20:{a:c:Honyaku-Subs Project}{n}}",
       "inline_tags": [
-        "{a:c:UmiTweak Group}",
+        "{a:c:Honyaku-Subs Project}",
         "{n}"
       ],
       "has_stray_backtick": false,
@@ -4278,9 +4278,9 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "{p:20:{a:c:yo-yu}{n}}",
+      "text": "{p:20:{a:c:UmiTweak Group}{n}}",
       "inline_tags": [
-        "{a:c:yo-yu}",
+        "{a:c:UmiTweak Group}",
         "{n}"
       ],
       "has_stray_backtick": false,
@@ -4293,6 +4293,32 @@
       "id": "credits.line.165",
       "kind": "credits_line",
       "line_number": 543321,
+      "line_span": 1,
+      "line_ending": "LF",
+      "chapter": "credits_base",
+      "label": "*credits_base",
+      "speaker": "",
+      "voice_files": [],
+      "command_prefix": "\tadd $Free1,\"",
+      "command_suffix": "\"",
+      "sprite_prefix": "",
+      "markers": [],
+      "segments": [],
+      "text": "{p:20:{a:c:yo-yu}{n}}",
+      "inline_tags": [
+        "{a:c:yo-yu}",
+        "{n}"
+      ],
+      "has_stray_backtick": false,
+      "has_unbalanced_braces": false,
+      "allow_empty": false,
+      "status": "translated",
+      "notes": ""
+    },
+    {
+      "id": "credits.line.166",
+      "kind": "credits_line",
+      "line_number": 543322,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",
@@ -4316,9 +4342,9 @@
       "notes": ""
     },
     {
-      "id": "credits.line.166",
+      "id": "credits.line.167",
       "kind": "credits_line",
-      "line_number": 543322,
+      "line_number": 543323,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",
@@ -4342,9 +4368,9 @@
       "notes": ""
     },
     {
-      "id": "credits.line.167",
+      "id": "credits.line.168",
       "kind": "credits_line",
-      "line_number": 543323,
+      "line_number": 543324,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",
@@ -4368,9 +4394,9 @@
       "notes": ""
     },
     {
-      "id": "credits.line.168",
+      "id": "credits.line.169",
       "kind": "credits_line",
-      "line_number": 543324,
+      "line_number": 543325,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",
@@ -4394,9 +4420,9 @@
       "notes": ""
     },
     {
-      "id": "credits.line.169",
+      "id": "credits.line.170",
       "kind": "credits_line",
-      "line_number": 543325,
+      "line_number": 543326,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",
@@ -4420,9 +4446,9 @@
       "notes": ""
     },
     {
-      "id": "credits.line.170",
+      "id": "credits.line.171",
       "kind": "credits_line",
-      "line_number": 543326,
+      "line_number": 543327,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",
@@ -4446,9 +4472,9 @@
       "notes": ""
     },
     {
-      "id": "credits.line.171",
+      "id": "credits.line.172",
       "kind": "credits_line",
-      "line_number": 543327,
+      "line_number": 543328,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",
@@ -4472,9 +4498,9 @@
       "notes": ""
     },
     {
-      "id": "credits.line.172",
+      "id": "credits.line.173",
       "kind": "credits_line",
-      "line_number": 543328,
+      "line_number": 543329,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "credits_base",

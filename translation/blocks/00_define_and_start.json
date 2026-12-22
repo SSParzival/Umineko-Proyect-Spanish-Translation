@@ -8,7 +8,7 @@
       "kind": "raw",
       "start_line": 1,
       "end_line": 34,
-      "text": ";mode1920@2172,1222,value2500\n;gameid UminekoPS3ficationEs\n\n*define\n\nhumanz 998\t;999 before ld (scene)\nhudz 749\t;750 after ld (scene)\nwindowz 748\t;749 before textwindow (hud)\ntextz 747\t;748 after textwindow (hud)\n\nautomode\nautomode_time -20\nmode_wave_demo\nenable_custom_cursors\ntextatlas\n\nbgmdownmode 0\nunderline 1250\n\nnsa\n\nif %CHIRU_MODE == 0 versionstr \"Umineko no Naku Koro ni EP4, ver1.005\",\"created by 07th Expansion\"\nif %CHIRU_MODE == 1 versionstr \"Umineko no Naku Koro ni Chiru EP8, ver1.001\",\"created by 07th Expansion\"\n\nstralias localisation,\"es\"\nnumalias releasedate,1759200733\nnumalias CHIRU_MODE,8084\n\nmov $CHIRU_MODE,\"8.2b\"\n\nlanguage english\n\n; Game window caption \n\n"
+      "text": ";mode1920@2172,1222,value2500\n;gameid UminekoPS3ficationEs\n\n*define\n\nhumanz 998\t;999 before ld (scene)\nhudz 749\t;750 after ld (scene)\nwindowz 748\t;749 before textwindow (hud)\ntextz 747\t;748 after textwindow (hud)\n\nautomode\nautomode_time -20\nmode_wave_demo\nenable_custom_cursors\ntextatlas\n\nbgmdownmode 0\nunderline 1250\n\nnsa\n\nif %CHIRU_MODE == 0 versionstr \"Umineko no Naku Koro ni EP4, ver1.005\",\"created by 07th Expansion\"\nif %CHIRU_MODE == 1 versionstr \"Umineko no Naku Koro ni Chiru EP8, ver1.001\",\"created by 07th Expansion\"\n\nstralias localisation,\"es\"\nnumalias releasedate,1771293296\nnumalias CHIRU_MODE,8084\n\nmov $CHIRU_MODE,\"8.2b\"\n\nlanguage english\n\n; Game window caption \n\n"
     },
     {
       "kind": "entry",

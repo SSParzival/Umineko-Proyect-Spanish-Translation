@@ -1,6 +1,6 @@
 # Umineko Project: traducción al español revisada
 
-Versión corregida del guion en español de [Umineko Project](https://umineko-project.org/). Parte de la traducción de [Universo When They Cry](https://universowtc.github.io/) y corrige 563 errores: tildes, erratas, palabras repetidas, nombres mal escritos y espacios de más. No cambia el estilo de la traducción ni la forma de hablar de los personajes.
+Versión corregida del guion en español de [Umineko Project](https://umineko-project.org/). Parte de la traducción de [Universo When They Cry](https://universowtc.github.io/). Se basa en el parche oficial en español (v1.2, diciembre de 2026), que ya incorporó la mayoría de los errores detectados en revisiones anteriores, y corrige 15 errores más: tildes, erratas y espacios de más. No cambia el estilo de la traducción ni la forma de hablar de los personajes.
 
 Todo cabe en un solo archivo, `es.file`, que reemplaza al que instala el parche en español.
 
@@ -38,16 +38,31 @@ Cambiar este archivo no borra tus partidas guardadas.
 
 ## Qué se corrigió
 
+El parche oficial en español (v1.2, diciembre de 2026) ya incorporó la mayoría de los errores que esta revisión había detectado sobre la base anterior (563 en total: tildes, erratas, palabras repetidas, nombres mal escritos y espacios de más). Esta versión parte de esa base oficial y añade 15 correcciones que el parche aún no cubre:
+
 | Tipo de corrección | Cantidad |
 |---|---:|
-| Tildes | 368 |
-| Espacios de más o mal puestos | 74 |
-| Erratas | 69 |
-| Palabras repetidas por error | 18 |
-| Nombres propios mal escritos | 16 |
-| Otras faltas de ortografía | 12 |
-| Concordancia (género, número o tiempo verbal) | 6 |
-| **Total** | **563** |
+| Tildes | 8 |
+| Espacios de más o mal puestos | 6 |
+| Erratas | 1 |
+| **Total** | **15** |
+
+Detalle de las 15 correcciones que el parche oficial no cubre:
+
+| Ubicación | Corrección |
+|---|---|
+| Episodio 2 | «secretaría» → «secretaria» (sustantivo, sin tilde) |
+| Episodio 4 | «alguiien» → «alguien» (errata) |
+| Episodio 4 | «equivoque» → «equivoqué» (pretérito) |
+| Episodio 8 | Espacios sobrantes al final de 4 líneas eliminados |
+| Episodio 8 | Espacio triple → simple en «¿dónde estoy?» |
+| Omake 4 | «calida» → «cálida» |
+| Omake 4 | «sabran» → «sabrán» |
+| Omake 4 | «queriamos» → «queríamos» |
+| Omake 4 | «dialogos» → «diálogos» |
+| Omake 4 | «sonreir» → «sonreír» |
+| Omake 4 | Espacio triple → doble |
+| Omake Chiru | «lluvía» → «lluvia» |
 
 Se dejó tal cual, a propósito:
 

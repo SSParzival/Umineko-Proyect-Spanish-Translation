@@ -12,7 +12,7 @@
     {
       "id": "stralias.tips_1_1_1",
       "kind": "stralias",
-      "line_number": 544178,
+      "line_number": 544179,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -64,7 +64,7 @@
     {
       "id": "stralias.tips_1_2_1",
       "kind": "stralias",
-      "line_number": 544179,
+      "line_number": 544180,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -76,7 +76,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Bienvenidos a Rokkenjima, miembros de la familia Ushiromiya.{n}Yo soy {f:5:Beatrice}, la alquimista asesora de la familia, bajo el contrato del mismo Kinzo‐sama.{n}He estado sirviendo muchos años bajo su mando como se estipuló en nuestro contrato, pero el día de hoy, este contrato ha sido declarado como finalizado por Kinzo‐sama. En consecuencia, de ahora en adelante, por favor, acepten mi renuncia del puesto de alquimista asesora de la familia.{n}{n}Y ahora, hay una parte del contrato que debe ser explicada a todos los presentes. Yo, {f:5:Beatrice}, presté una enorme cantidad de oro a Kinzo‐sama, bajo ciertas condiciones.{n}Una de esas condiciones dicta que todo el oro habrá de ser devuelto a mí tras concluir el contrato. Además, también tengo el derecho de recibir todo lo perteneciente a la familia Ushiromiya como interés.{n}{n}Al oír esto, lo más probable es que piensen que Kinzo‐sama ha sido increíblemente despiadado.{n}Sin embargo, Kinzo‐sama añadió una cláusula especial con el objetivo de darles a ustedes una oportunidad de preservar su fortuna y honor. En el caso, y bajo ningún otro, de que esa cláusula especial sea cumplida, perderé por toda la eternidad mi derecho de recuperar el oro y los intereses.{n}{n}[Cláusula especial]{n}{f:5:Beatrice} posee el derecho a recuperar el oro y los intereses acumulados al ser concluido el contrato.{n}Sin embargo, dado el caso de que alguien encuentre el oro oculto mencionado anteriormente en este contrato, {f:5:Beatrice} habrá de renunciar eternamente a este derecho.{n}{n}La recaudación de intereses habrá de comenzar en breve, sin embargo, si siquiera una sola persona cumple esta cláusula especial, habré devolver todo, incluyendo la porción que haya sido ya recaudada.{n}Además, como primer paso de la recolección de la deuda de Kinzo‐sama, me he apropiado del “Anillo del Líder” de la familia Ushiromiya, el cual es símbolo de la herencia del liderazgo de un individuo a otro. Les pido que por favor lo confirmen ustedes mismos examinando el sello del lacre.{n}{n}En cuanto al escondite del oro, Kinzo‐sama ya lo ha decretado en el epitafio bajo mi retrato.{n}Las reglas aplican invariablemente para todos quienes puedan leerlo.{n}Si consiguen encontrar el oro, les devolveré todo con absoluta seguridad.{n}Esta noche, espero disfruten al máximo su lucha de ingenio junto a Kinzo‐sama.{n}Rezo desde el fondo de mi corazón que esta noche derive en una intelectual y elegante velada.`{n}{n}—{f:5:Beatrice} la Dorada}",
+      "text": "{p:5:Bienvenidos a Rokkenjima, miembros de la familia Ushiromiya.{n}Yo soy {f:5:Beatrice}, la alquimista asesora de la familia, bajo el contrato del mismo Kinzo‐sama.{n}He estado sirviendo muchos años bajo su mando como se estipuló en nuestro contrato, pero el día de hoy, este contrato ha sido declarado como finalizado por Kinzo‐sama. En consecuencia, de ahora en adelante, por favor, acepten mi renuncia al puesto de alquimista asesora de la familia.{n}{n}Y ahora, hay una parte del contrato que debe ser explicada a todos los presentes. Yo, {f:5:Beatrice}, presté una enorme cantidad de oro a Kinzo‐sama, bajo ciertas condiciones.{n}Una de esas condiciones dicta que todo el oro habrá de ser devuelto a mí tras concluir el contrato. Además, también tengo el derecho de recibir todo lo perteneciente a la familia Ushiromiya como interés.{n}{n}Al oír esto, lo más probable es que piensen que Kinzo‐sama ha sido increíblemente despiadado.{n}Sin embargo, Kinzo‐sama añadió una cláusula especial con el objetivo de darles a ustedes una oportunidad de preservar su fortuna y honor. En el caso, y bajo ningún otro, de que esa cláusula especial sea cumplida, perderé por toda la eternidad mi derecho de recuperar el oro y los intereses.{n}{n}[Cláusula especial]{n}{f:5:Beatrice} posee el derecho a recuperar el oro y los intereses acumulados al ser concluido el contrato.{n}Sin embargo, dado el caso de que alguien encuentre el oro oculto mencionado anteriormente en este contrato, {f:5:Beatrice} habrá de renunciar eternamente a este derecho.{n}{n}La recaudación de intereses habrá de comenzar en breve. Sin embargo, si al menos una persona cumple esta cláusula especial, habré de devolver todo, incluyendo la porción que haya sido ya recaudada.{n}Además, como primer paso de la recolección de la deuda de Kinzo‐sama, me he apropiado del “Anillo del Líder” de la familia Ushiromiya, el cual es símbolo de la herencia del liderazgo de un individuo a otro. Les pido que, por favor, lo confirmen ustedes mismos examinando el sello del lacre.{n}{n}En cuanto al escondite del oro, Kinzo‐sama ya lo ha decretado en el epitafio bajo mi retrato.{n}Las reglas aplican invariablemente para todos quienes puedan leerlo.{n}Si consiguen encontrar el oro, les devolveré todo con absoluta seguridad.{n}Esta noche, espero disfruten al máximo su lucha de ingenio junto a Kinzo‐sama.{n}Rezo desde el fondo de mi corazón para que esta noche derive en una intelectual y elegante velada.`{n}{n}—{f:5:Beatrice} la Dorada}",
       "inline_tags": [
         "{n}",
         "{f:5:Beatrice}",
@@ -116,7 +116,7 @@
     {
       "id": "stralias.tips_1_3_1",
       "kind": "stralias",
-      "line_number": 544180,
+      "line_number": 544181,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -141,7 +141,7 @@
     {
       "id": "stralias.tips_1_4_1",
       "kind": "stralias",
-      "line_number": 544181,
+      "line_number": 544182,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -170,7 +170,7 @@
     {
       "id": "stralias.tips_1_5_1",
       "kind": "stralias",
-      "line_number": 544182,
+      "line_number": 544183,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -182,7 +182,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Ushiromiya Krauss{n}Murió en el primer crepúsculo{n}Elegido por la llave de la Tierra Dorada y fue sacrificado.{n}{n}Ushiromiya Rudolf{n}Murió en el primer crepúsculo{n}Elegido por la llave de la Tierra Dorada y fue sacrificado{n}{n}Ushiromiya Kyrie{n}Murió en el primer crepúsculo{n}Elegida por la llave de la Tierra Dorada y fue sacrificada{n}{n}Ushiromiya Rosa{n}Murió en el primer crepúsculo{n}Elegida por la llave de la Tierra Dorada y fue sacrificada.{n}{n}Sirviente, Shannon{n}Murió en el primer crepúsculo{n}Elegida por la llave de la Tierra Dorada y fue sacrificada{n}{n}Sirviente, Gohda{n}Murió en el primer crepúsculo{n}Elegido por la llave de la Tierra Dorada y fue sacrificado.{n}{n}Ushiromiya Eva{n}Murió en el segundo crepúsculo{n}Atravesada en la cabeza por la “Estaca de Asmodeus”.{n}{n}Ushiromiya Hideyoshi{n}Murió en el segundo crepúsculo{n}Atravesado en la cabeza por la “Estaca de Beelzebub”.{n}{n}Ushiromiya Kinzo{n}Murió en el cuarto crepúsculo{n}Atravesado en la cabeza por la “Estaca de Mammón”.{n}{n}Sirviente, Kanon{n}Murió en el quinto crepúsculo.{n}Atravesado en el pecho por la “Estaca de Satán”.{n}{n}Sirviente, Genji{n}Murió en el sexto crepúsculo{n}Atravesado en el estómago por la “Estaca de Lucifer”.{n}{n}Doctor particular, Nanjo{n}Murió en el séptimo crepúsculo{n}Atravesado en la rodilla por la “Estaca de Belfegor”.{n}{n}Sirviente, Kumasawa{n}Murió en el octavo crepúsculo{n}Atravesado en la pierna por la “Estaca de Leviatán”.{n}{n}La Bruja, {f:5:Beatrice}{n}Revivió en el primer crepúsculo.{n}Finalmente abrirá las puertas de la Tierra Dorada.{n}{n}Ushiromiya Natsuhi{n}Murió en el noveno crepúsculo{n}La bruja alabó su nobleza y le concedió el honor de un duelo.{n}{n}Ushiromiya George{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitado a la Tierra Dorada.{n}{n}Ushiromiya Jessica{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitado a la Tierra Dorada.{n}{n}Ushiromiya María{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitada a la Tierra Dorada.{n}{n}Ushiromiya Battler{n}Desapareció en el décimo crepúsculo.{n}Niega la existencia de la bruja. ¿Será invitado a la Tierra Dorada?}",
+      "text": "{p:5:Ushiromiya Krauss{n}Murió en el primer crepúsculo.{n}Elegido por la llave de la Tierra Dorada y fue sacrificado.{n}{n}Ushiromiya Rudolf{n}Murió en el primer crepúsculo.{n}Elegido por la llave de la Tierra Dorada y fue sacrificado.{n}{n}Ushiromiya Kyrie{n}Murió en el primer crepúsculo.{n}Elegida por la llave de la Tierra Dorada y fue sacrificada.{n}{n}Ushiromiya Rosa{n}Murió en el primer crepúsculo.{n}Elegida por la llave de la Tierra Dorada y fue sacrificada.{n}{n}Sirviente, Shannon{n}Murió en el primer crepúsculo.{n}Elegida por la llave de la Tierra Dorada y fue sacrificada.{n}{n}Sirviente, Gohda{n}Murió en el primer crepúsculo.{n}Elegido por la llave de la Tierra Dorada y fue sacrificado.{n}{n}Ushiromiya Eva{n}Murió en el segundo crepúsculo.{n}Atravesada en la cabeza por la “Estaca de Asmodeus”.{n}{n}Ushiromiya Hideyoshi{n}Murió en el segundo crepúsculo.{n}Atravesado en la cabeza por la “Estaca de Beelzebub”.{n}{n}Ushiromiya Kinzo{n}Murió en el cuarto crepúsculo.{n}Atravesado en la cabeza por la “Estaca de Mammón”.{n}{n}Sirviente, Kanon{n}Murió en el quinto crepúsculo.{n}Atravesado en el pecho por la “Estaca de Satán”.{n}{n}Sirviente, Genji{n}Murió en el sexto crepúsculo.{n}Atravesado en el estómago por la “Estaca de Lucifer”.{n}{n}Doctor particular, Nanjo{n}Murió en el séptimo crepúsculo.{n}Atravesado en la rodilla por la “Estaca de Belfegor”.{n}{n}Sirviente, Kumasawa{n}Murió en el octavo crepúsculo.{n}Atravesado en la pierna por la “Estaca de Leviatán”.{n}{n}La Bruja, {f:5:Beatrice}{n}Revivió en el primer crepúsculo.{n}Finalmente abrirá las puertas de la Tierra Dorada.{n}{n}Ushiromiya Natsuhi{n}Murió en el noveno crepúsculo.{n}La bruja alabó su nobleza y le concedió el honor de un duelo.{n}{n}Ushiromiya George{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitado a la Tierra Dorada.{n}{n}Ushiromiya Jessica{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitada a la Tierra Dorada.{n}{n}Ushiromiya María{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitada a la Tierra Dorada.{n}{n}Ushiromiya Battler{n}Desapareció en el décimo crepúsculo.{n}Niega la existencia de la bruja. ¿Será invitado a la Tierra Dorada?}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -269,7 +269,7 @@
     {
       "id": "stralias.tips_1_6_1",
       "kind": "stralias",
-      "line_number": 544183,
+      "line_number": 544184,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -281,7 +281,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Escopeta recortada, Diseñada por Kinzo {n}{n}Una versión modificada con cañón recortado de una popular escopeta que fue un exito de ventas durante el Viejo Oeste. {n}Esta modificación aumenta de forma significativa la portabilidad del arma así como su encanto de la “vieja escuela” a cambio de sufrir gran una pérdida en su alcance. Adicionalmente, es posible disparar de forma consecutiva tan rápido como con una pistola si se acciona la palanca con la suficiente habilidad. {n}Además, la recarga con una sola mano que permite su característica palanca debería resultar irresistible para cualquier verdadero amante de los viejos westerns. {n}{n}Para coincidir con las preferencias personales de Kinzo, fue diseñada para manejar balas de calibre .45 de largo alcance. El arma tiene capacidad para 4+1 disparos.}",
+      "text": "{p:5:Escopeta recortada, diseñada por Kinzo {n}{n}Una versión modificada con cañón recortado de una popular escopeta que fue un éxito de ventas durante el Viejo Oeste. {n}Esta modificación aumenta de forma significativa la portabilidad del arma así como su encanto de la “vieja escuela” a cambio de sufrir una gran pérdida en su alcance. Adicionalmente, es posible disparar de forma consecutiva tan rápido como con una pistola si se acciona la palanca con la suficiente habilidad. {n}Además, la recarga con una sola mano que permite su característica palanca debería resultar irresistible para cualquier verdadero amante de los viejos westerns. {n}{n}Para coincidir con las preferencias personales de Kinzo, fue diseñada para manejar balas de calibre .45 de largo alcance. El arma tiene capacidad para 4+1 disparos.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -299,7 +299,7 @@
     {
       "id": "stralias.tips_1_7_1",
       "kind": "stralias",
-      "line_number": 544184,
+      "line_number": 544185,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -311,7 +311,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Estacas que contienen las siete magias representativas de los pecados capitales.{n}Se entierran en la ubicación deseada del objetivo con una precisión incomparable, de acuerdo a las órdenes de su usuario.{n}Dado que revolotean a velocidades ultraaltas y cambian sus trayectorias libremente rebotando en paredes y similares, no tienen puntos ciegos y alcanzarán a sus objetivos sin importar tras qué tipo de cobertura se escondan. Además, su poder se puede ajustar a la parte del cuerpo que golpearán.{n}{n}Son extremadamente poderosas como armas, pero no pueden apuntar a personas puras que no hayan cometido alguno de los siete pecados capitales, ni a aquellos que tienen un fuerte resistencia al poder mágico.}",
+      "text": "{p:5:Estacas que contienen las siete magias representativas de los pecados capitales.{n}Se entierran en la ubicación deseada del objetivo con una precisión incomparable, de acuerdo a las órdenes de su usuario.{n}Dado que revolotean a velocidades ultraaltas y cambian sus trayectorias libremente rebotando en paredes y similares, no tienen puntos ciegos y alcanzarán a sus objetivos sin importar tras qué tipo de cobertura se escondan. Además, su poder se puede ajustar a la parte del cuerpo que golpearán.{n}{n}Son extremadamente poderosas como armas, pero no pueden apuntar a personas puras que no hayan cometido alguno de los siete pecados capitales, ni a aquellos que tienen una fuerte resistencia al poder mágico.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -327,7 +327,7 @@
     {
       "id": "stralias.tips_2_1_1",
       "kind": "stralias",
-      "line_number": 544187,
+      "line_number": 544188,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -379,7 +379,7 @@
     {
       "id": "stralias.tips_2_2_1",
       "kind": "stralias",
-      "line_number": 544188,
+      "line_number": 544189,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -391,7 +391,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Bienvenidos a Rokkenjima, miembros de la familia Ushiromiya.{n}Yo soy {f:5:Beatrice}, la alquimista asesora de la familia, bajo el contrato del mismo Kinzo‐sama.{n}He estado sirviendo muchos años bajo su mando como se estipuló en nuestro contrato, pero el día de hoy, este contrato ha sido declarado como finalizado por Kinzo‐sama. En consecuencia, de ahora en adelante, por favor, acepten mi renuncia del puesto de alquimista asesora de la familia.{n}{n}Y ahora, hay una parte del contrato que debe ser explicada a todos los presentes. Yo, {f:5:Beatrice}, presté una enorme cantidad de oro a Kinzo‐sama, bajo ciertas condiciones.{n}Una de esas condiciones dicta que todo el oro habrá de ser devuelto a mí tras concluir el contrato. Además, también tengo el derecho de recibir todo lo perteneciente a la familia Ushiromiya como interés.{n}{n}Al oír esto, lo más probable es que piensen que Kinzo‐sama ha sido increíblemente despiadado.{n}Sin embargo, Kinzo‐sama añadió una cláusula especial con el objetivo de darles a ustedes una oportunidad de preservar su fortuna y honor. En el caso, y bajo ningún otro, de que esa cláusula especial sea cumplida, perderé por toda la eternidad mi derecho de recuperar el oro y los intereses.{n}{n}[Cláusula especial]{n}{f:5:Beatrice} posee el derecho a recuperar el oro y los intereses acumulados al ser concluido el contrato.{n}Sin embargo, dado el caso de que alguien encuentre el oro oculto mencionado anteriormente en este contrato, {f:5:Beatrice} habrá de renunciar eternamente a este derecho.{n}{n}La recaudación de intereses habrá de comenzar en breve, sin embargo, si siquiera una sola persona cumple esta cláusula especial, habré de devolver todo, incluyendo la porción que haya sido ya recaudada.{n}Además, como primer paso de la recolección de la deuda de Kinzo‐sama, me he apropiado del “Anillo del Líder” de la familia Ushiromiya, el cual es símbolo de la herencia del liderazgo de un individuo a otro. Les pido que por favor lo confirmen ustedes mismos examinando el sello del lacre.{n}{n}En cuanto al escondite del oro, Kinzo‐sama ya lo ha decretado en el epitafio bajo mi retrato.{n}Las reglas aplican invariablemente para todos quienes puedan leerlo.{n}Si consiguen encontrar el oro, les devolveré todo con absoluta seguridad.{n}Esta noche, espero disfruten al máximo su lucha de ingenio junto a Kinzo‐sama.{n}Rezo desde el fondo de mi corazón que esta noche derive en una intelectual y elegante velada.`{n}{n}—{f:5:Beatrice} la Dorada}",
+      "text": "{p:5:Bienvenidos a Rokkenjima, miembros de la familia Ushiromiya.{n}Yo soy {f:5:Beatrice}, la alquimista asesora de la familia, bajo el contrato del mismo Kinzo‐sama.{n}He estado sirviendo muchos años bajo su mando como se estipuló en nuestro contrato, pero el día de hoy, este contrato ha sido declarado como finalizado por Kinzo‐sama. En consecuencia, de ahora en adelante, por favor, acepten mi renuncia al puesto de alquimista asesora de la familia.{n}{n}Y ahora, hay una parte del contrato que debe ser explicada a todos los presentes. Yo, {f:5:Beatrice}, presté una enorme cantidad de oro a Kinzo‐sama, bajo ciertas condiciones.{n}Una de esas condiciones dicta que todo el oro habrá de ser devuelto a mí tras concluir el contrato. Además, también tengo el derecho de recibir todo lo perteneciente a la familia Ushiromiya como interés.{n}{n}Al oír esto, lo más probable es que piensen que Kinzo‐sama ha sido increíblemente despiadado.{n}Sin embargo, Kinzo‐sama añadió una cláusula especial con el objetivo de darles a ustedes una oportunidad de preservar su fortuna y honor. En el caso, y bajo ningún otro, de que esa cláusula especial sea cumplida, perderé por toda la eternidad mi derecho de recuperar el oro y los intereses.{n}{n}[Cláusula especial]{n}{f:5:Beatrice} posee el derecho a recuperar el oro y los intereses acumulados al ser concluido el contrato.{n}Sin embargo, dado el caso de que alguien encuentre el oro oculto mencionado anteriormente en este contrato, {f:5:Beatrice} habrá de renunciar eternamente a este derecho.{n}{n}La recaudación de intereses habrá de comenzar en breve. Sin embargo, si al menos una persona cumple esta cláusula especial, habré de devolver todo, incluyendo la porción que haya sido ya recaudada.{n}Además, como primer paso de la recolección de la deuda de Kinzo‐sama, me he apropiado del “Anillo del Líder” de la familia Ushiromiya, el cual es símbolo de la herencia del liderazgo de un individuo a otro. Les pido que, por favor, lo confirmen ustedes mismos examinando el sello del lacre.{n}{n}En cuanto al escondite del oro, Kinzo‐sama ya lo ha decretado en el epitafio bajo mi retrato.{n}Las reglas aplican invariablemente para todos quienes puedan leerlo.{n}Si consiguen encontrar el oro, les devolveré todo con absoluta seguridad.{n}Esta noche, espero disfruten al máximo su lucha de ingenio junto a Kinzo‐sama.{n}Rezo desde el fondo de mi corazón para que esta noche derive en una intelectual y elegante velada.`{n}{n}—{f:5:Beatrice} la Dorada}",
       "inline_tags": [
         "{n}",
         "{f:5:Beatrice}",
@@ -431,7 +431,7 @@
     {
       "id": "stralias.tips_2_3_1",
       "kind": "stralias",
-      "line_number": 544189,
+      "line_number": 544190,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -459,7 +459,7 @@
     {
       "id": "stralias.tips_2_4_1",
       "kind": "stralias",
-      "line_number": 544190,
+      "line_number": 544191,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -471,7 +471,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Miembros de la familia Ushiromiya. Me pregunto si sus intentos de resolver el acertijo del epitafio para conseguir el oro han rendido frutos.{n}Resolver el acertijo del epitafio es el único método para detenerme.{n}No podrán detenerme, ni detener la ceremonia, por ningún otro método.{n}Les pido a todos ustedes que no se confundan de objetivo.{n}Intentar encontrarme es inútil. Intentar escapar de mí es inútil.{n}Intentar negarme también es inútil.{n}{n}—{f:5:Beatrice} la Dorada{n}{n}P.D. Tomé prestados los dos cuerpos para el ritual.{n}Los devolveré más tarde, así que por favor acepten mis disculpas.{n}Además, como estas llaves les pertenecen a ustedes, se las devolveré.}",
+      "text": "{p:5:Miembros de la familia Ushiromiya. Me pregunto si sus intentos de resolver el acertijo del epitafio para conseguir el oro han rendido frutos.{n}Resolver el acertijo del epitafio es el único método para detenerme.{n}No podrán detenerme, ni detener la ceremonia, por ningún otro método.{n}Les pido a todos ustedes que no se confundan de objetivo.{n}Intentar encontrarme es inútil. Intentar escapar de mí es inútil.{n}Intentar negarme también es inútil.{n}{n}—{f:5:Beatrice} la Dorada{n}{n}P.D. Tomé prestados los dos cuerpos para el ritual.{n}Los devolveré más tarde, así que, por favor, acepten mis disculpas.{n}Además, como estas llaves les pertenecen a ustedes, se las devolveré.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -495,7 +495,7 @@
     {
       "id": "stralias.tips_2_5_1",
       "kind": "stralias",
-      "line_number": 544191,
+      "line_number": 544192,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -521,7 +521,7 @@
     {
       "id": "stralias.tips_2_6_1",
       "kind": "stralias",
-      "line_number": 544192,
+      "line_number": 544193,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -533,7 +533,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Ushiromiya Krauss{n}Murió en el primer crepúsculo.{n}Elegido como llave a la Tierra Dorada y sacrificado.{n}{n}Ushiromiya Natsuhi{n}Murió en el primer crepúsculo.{n}Elegida como llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Eva{n}Murió en el primer crepúsculo.{n}Elegida como llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Hideyoshi{n}Murió en el primer crepúsculo.{n}Elegido como llave a la Tierra Dorada y sacrificado.{n}{n}Ushiromiya Rudolf{n}Murió en el primer crepúsculo.{n}Elegido como llave a la Tierra Dorada y sacrificado.{n}{n}Ushiromiya Kyrie{n}Murió en el primer crepúsculo.{n}Elegida como llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Jessica{n}Murió en el segundo crepúsculo. {n}Espalda perforada por la “Estaca de Asmodeus”.{n}{n}Sirviente, Kanon{n}Murió en el segundo crepúsculo.{n}Pecho perforado por la “Estaca de Satán”.{n}{n}Sirviente, Shannon{n}Murió en el cuarto crepúsculo.{n}Frente atravesada por la “Estaca de Mammón”.{n}{n}Sirviente, Gohda{n}Murió en el quinto crepúsculo.{n}Pecho atravesado por la “Estaca de Beelzebub”.{n}{n}Ushiromiya George{n}Murió en el sexto crepúsculo.{n}Estómago atravesado por la “Estaca de Lucifer”.{n}{n}Médico Tratante, Nanjo{n}Murió en el séptimo crepúsculo.{n}Rodilla atravesada por la “Estaca de Belphegor”.{n}{n}Sirviente, Kumasawa{n}Murió en el octavo crepúsculo.{n}Pierna atravesada por la “Estaca de Leviathan”.{n}{n}La Bruja {f:5:Beatrice}{n}Revivió en el noveno crepúsculo.{n}Ella finalmente abrirá la puerta a la Tierra Dorada.{n}{n}Ushiromiya Kinzo{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja, se postró ante ella, y fue invitado a la Tierra Dorada.{n}{n}Ushiromiya Rosa{n}Desapareció en el décimo crepúsculo.{n}Negó la existencia de la bruja, y no fue invitada a la Tierra Dorada.{n}{n}Ushiromiya María{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja, se postró ante ella, y fue invitada a la Tierra Dorada.{n}{n}Sirviente, Genji{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja, se postró ante ella, y fue invitado a la Tierra Dorada.{n}{n}Ushiromiya Battler{n}Desapareció en el décimo crepúsculo.{n}¿Aceptará a la bruja y será invitado a la Tierra Dorada?}",
+      "text": "{p:5:Ushiromiya Krauss{n}Murió en el primer crepúsculo.{n}Elegido como llave a la Tierra Dorada y sacrificado.{n}{n}Ushiromiya Natsuhi{n}Murió en el primer crepúsculo.{n}Elegida como llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Eva{n}Murió en el primer crepúsculo.{n}Elegida como llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Hideyoshi{n}Murió en el primer crepúsculo.{n}Elegido como llave a la Tierra Dorada y sacrificado.{n}{n}Ushiromiya Rudolf{n}Murió en el primer crepúsculo.{n}Elegido como llave a la Tierra Dorada y sacrificado.{n}{n}Ushiromiya Kyrie{n}Murió en el primer crepúsculo.{n}Elegida como llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Jessica{n}Murió en el segundo crepúsculo. {n}Espalda perforada por la “Estaca de Asmodeus”.{n}{n}Sirviente, Kanon{n}Murió en el segundo crepúsculo.{n}Pecho perforado por la “Estaca de Satán”.{n}{n}Sirviente, Shannon{n}Murió en el cuarto crepúsculo.{n}Frente atravesada por la “Estaca de Mammón”.{n}{n}Sirviente, Gohda{n}Murió en el quinto crepúsculo.{n}Pecho atravesado por la “Estaca de Beelzebub”.{n}{n}Ushiromiya George{n}Murió en el sexto crepúsculo.{n}Estómago atravesado por la “Estaca de Lucifer”.{n}{n}Médico Tratante, Nanjo{n}Murió en el séptimo crepúsculo.{n}Rodilla atravesada por la “Estaca de Belfegor”.{n}{n}Sirviente, Kumasawa{n}Murió en el octavo crepúsculo.{n}Pierna atravesada por la “Estaca de Leviatán”.{n}{n}La Bruja {f:5:Beatrice}{n}Revivió en el noveno crepúsculo.{n}Ella finalmente abrirá la puerta a la Tierra Dorada.{n}{n}Ushiromiya Kinzo{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja, se postró ante ella, y fue invitado a la Tierra Dorada.{n}{n}Ushiromiya Rosa{n}Desapareció en el décimo crepúsculo.{n}Negó la existencia de la bruja, y no fue invitada a la Tierra Dorada.{n}{n}Ushiromiya María{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja, se postró ante ella, y fue invitada a la Tierra Dorada.{n}{n}Sirviente, Genji{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja, se postró ante ella, y fue invitado a la Tierra Dorada.{n}{n}Ushiromiya Battler{n}Desapareció en el décimo crepúsculo.{n}¿Aceptará a la bruja y será invitado a la Tierra Dorada?}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -620,7 +620,7 @@
     {
       "id": "stralias.tips_2_7_1",
       "kind": "stralias",
-      "line_number": 544193,
+      "line_number": 544194,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -650,7 +650,7 @@
     {
       "id": "stralias.tips_3_1_1",
       "kind": "stralias",
-      "line_number": 544196,
+      "line_number": 544197,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -702,7 +702,7 @@
     {
       "id": "stralias.tips_3_2_1",
       "kind": "stralias",
-      "line_number": 544197,
+      "line_number": 544198,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -737,7 +737,7 @@
     {
       "id": "stralias.tips_3_3_1",
       "kind": "stralias",
-      "line_number": 544198,
+      "line_number": 544199,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -749,7 +749,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Ushiromiya Kinzo{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Genji{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Shannon{n}Murió en el primer crepúsculo.{n}Elegida por la llave a la Tierra Dorada y sacrificada.{n}{n}Sirviente, Kanon{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Gohda{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Kumasawa{n}Murió en el primer crepúsculo.{n}Elegida por la llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Rosa{n}Murió en el segundo crepúsculo.{n}Sacrificada por el bien de la nueva bruja.{n}{n}Ushiromiya Maria{n}Murió en el segundo crepúsculo.{n}Sacrificada por el bien de la nueva bruja.{n}{n}Ushiromiya Rudolf{n}Murió en el cuarto crepúsculo.{n}Atravesada en la frente por la “Estaca de Asmodeus”.{n}{n}Ushiromiya Hideyoshi{n}Murió en el quinto crepúsculo.{n}Atravesado en el pecho por la “Estaca de Beelzebub”.{n}{n}Ushiromiya Kyrie{n}Murió en el sexto crepúsculo.{n}Atravesada en el estómago por la “Estaca de Mammón”.{n}{n}Ushiromiya Krauss{n}Murió en el séptimo crepúsculo.{n}Atravesado en la rodilla por la “Estaca de Lucifer”.{n}{n}Ushiromiya Natsuhi{n}Murió en el octavo crepúsculo.{n}Atravesada en la pierna por la “Estaca de Satán”.{n}{n}La Bruja, {f:5:Beatrice}{n}Revivió en el noveno crepúsculo.{n}Ella finalmente despertará como la verdadera Bruja Dorada.{n}{n}Ushiromiya George{n}Murió en el noveno crepúsculo.{n}La nueva bruja no dejará a nadie con vida.{n}{n}Doctor particular, Nanjo{n}Murió en el noveno crepúsculo.{n}La nueva bruja no dejará a nadie con vida.{n}{n}Ushiromiya Battler{n}Murió en el noveno crepúsculo.{n}La nueva bruja no dejará a nadie con vida.{n}{n}Ushiromiya Jessica{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitada a la Tierra Dorada.{n}{n}Ushiromiya Eva{n}Resolvió el acertijo del epitafio. Regresó de Rokkenjima con vida.{n}La bruja alabó su victoria, y le concedió todo su oro y magia.}",
+      "text": "{p:5:Ushiromiya Kinzo{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Genji{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Shannon{n}Murió en el primer crepúsculo.{n}Elegida por la llave a la Tierra Dorada y sacrificada.{n}{n}Sirviente, Kanon{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Gohda{n}Murió en el primer crepúsculo.{n}Elegido por la llave a la Tierra Dorada y sacrificado.{n}{n}Sirviente, Kumasawa{n}Murió en el primer crepúsculo.{n}Elegida por la llave a la Tierra Dorada y sacrificada.{n}{n}Ushiromiya Rosa{n}Murió en el segundo crepúsculo.{n}Sacrificada por el bien de la nueva bruja.{n}{n}Ushiromiya María{n}Murió en el segundo crepúsculo.{n}Sacrificada por el bien de la nueva bruja.{n}{n}Ushiromiya Rudolf{n}Murió en el cuarto crepúsculo.{n}Atravesado en la frente por la “Estaca de Asmodeus”.{n}{n}Ushiromiya Hideyoshi{n}Murió en el quinto crepúsculo.{n}Atravesado en el pecho por la “Estaca de Beelzebub”.{n}{n}Ushiromiya Kyrie{n}Murió en el sexto crepúsculo.{n}Atravesada en el estómago por la “Estaca de Mammón”.{n}{n}Ushiromiya Krauss{n}Murió en el séptimo crepúsculo.{n}Atravesado en la rodilla por la “Estaca de Lucifer”.{n}{n}Ushiromiya Natsuhi{n}Murió en el octavo crepúsculo.{n}Atravesada en la pierna por la “Estaca de Satán”.{n}{n}La Bruja, {f:5:Beatrice}{n}Revivió en el noveno crepúsculo.{n}Ella finalmente despertará como la verdadera Bruja Dorada.{n}{n}Ushiromiya George{n}Murió en el noveno crepúsculo.{n}La nueva bruja no dejará a nadie con vida.{n}{n}Doctor particular, Nanjo{n}Murió en el noveno crepúsculo.{n}La nueva bruja no dejará a nadie con vida.{n}{n}Ushiromiya Battler{n}Murió en el noveno crepúsculo.{n}La nueva bruja no dejará a nadie con vida.{n}{n}Ushiromiya Jessica{n}Desapareció en el décimo crepúsculo.{n}Aceptó a la bruja y se postró ante ella. Fue invitada a la Tierra Dorada.{n}{n}Ushiromiya Eva{n}Resolvió el acertijo del epitafio. Regresó de Rokkenjima con vida.{n}La bruja alabó su victoria, y le concedió todo su oro y magia.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -836,7 +836,7 @@
     {
       "id": "stralias.tips_3_4_1",
       "kind": "stralias",
-      "line_number": 544199,
+      "line_number": 544200,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -866,7 +866,7 @@
     {
       "id": "stralias.tips_3_5_1",
       "kind": "stralias",
-      "line_number": 544200,
+      "line_number": 544201,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -878,7 +878,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Una de las piezas del equipo de francotiradores pertenecientes al a Guardia Imperial de las Hermanas Siesta.{n}La trayectoria del arco puede ser controlada a voluntad, pero se requiere tener talento y atravesar un entrenamiento especial para perfeccionar su verdadero potencial. Por lo tanto, el equipamiento en sí mismo es una muestra de prestigio que solo puede ser manipulado por un francotirador de gran clase.{n}Este arco francotirador anti-armadura es una obra maestra, sus disparos son capaces de penetrar una gran variedad de armaduras y barreras, y puede utilizarse una gran variedad de munición como ojiva de la flecha.{n}{n}Además, la munición utilizada durante la historia fueron balas perforantes guidas por cable.{n}Como son guiadas por cable, son capaces de realizar disparos de precisión a larga distancia altamente engañosos en batallas complicadas en terrenos cerrados.}",
+      "text": "{p:5:Una de las piezas del equipo de francotiradores pertenecientes a la Guardia Imperial de las Hermanas Siesta.{n}La trayectoria del arco puede ser controlada a voluntad, pero se requiere tener talento y atravesar un entrenamiento especial para perfeccionar su verdadero potencial. Por lo tanto, el equipamiento en sí mismo es una muestra de prestigio que solo puede ser manipulado por un francotirador de gran clase.{n}Este arco francotirador antiarmadura es una obra maestra. Sus disparos son capaces de penetrar una gran variedad de armaduras y barreras, y puede utilizarse una gran variedad de munición como ojiva de la flecha.{n}{n}Además, durante la historia se utilizaron balas perforantes guiadas por cable.{n}Como son guiadas por cable, son capaces de realizar disparos de precisión a larga distancia altamente engañosos en batallas complicadas en terrenos cerrados.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -895,7 +895,7 @@
     {
       "id": "stralias.tips_3_6_1",
       "kind": "stralias",
-      "line_number": 544201,
+      "line_number": 544202,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -907,7 +907,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:En las familias nobles de brujas, los secretos familiares son normalmente confiados a un único heredero, para prevenir la propagación no supervisada de artes ocultas y para evitar la perdida de calidad de las mismas.{n}Ocurre lo mismo con las Brujas Interminables, donde su arte oculta más grande es entregada a una única heredera, y su predecesora se retira luego de entregarla, protegiendo fuertemente esta arte oculta contra la difusión no deseada.{n}{n}Las costumbres dictan que una bruja de otra secta debe dar su recomendación para la sucesión.{n}Quien recomendó a {f:5:Eva} fue {f:5:Lambdadelta}.{n}Quien recomendó a {f:5:Ange} fue {f:5:Bernkastel}.{n}Se desconoce quien recomendó a Beato.{n}{n}Además, durante la historia, {f:5:Beatrice} también entregó su nombre, pero esta costumbre solo comenzó recientemente.{n}El nombre original de su predecesora era {f:5:Beatrice}, y todas las Brujas Interminables antes de ella tenían nombres diferentes.{n}Después de eso, se volvió costumbre que el nombre también fuera heradado, y {f:5:Eva}, siguiendo esa tradición, le entregó a {f:5:Ange} el nombre de {f:5:Beatrice}.}",
+      "text": "{p:5:En las familias nobles de brujas, los secretos familiares son normalmente confiados a un único heredero, para prevenir la propagación no supervisada de artes ocultas y para evitar la pérdida de calidad de las mismas.{n}Ocurre lo mismo con las Brujas Interminables, donde su arte oculta más grande es entregada a una única heredera, y su predecesora se retira luego de entregarla, protegiendo fuertemente esta arte oculta contra la difusión no deseada.{n}{n}Las costumbres dictan que una bruja de otra secta debe dar su recomendación para la sucesión.{n}Quien recomendó a {f:5:Eva} fue {f:5:Lambdadelta}.{n}Quien recomendó a {f:5:Ange} fue {f:5:Bernkastel}.{n}Se desconoce quién recomendó a Beato.{n}{n}Además, durante la historia, {f:5:Beatrice} también entregó su nombre, pero esta costumbre solo comenzó recientemente.{n}El nombre original de su predecesora era {f:5:Beatrice}, y todas las Brujas Interminables antes de ella tenían nombres diferentes.{n}Después de eso, se volvió costumbre que el nombre también fuera heredado, y {f:5:Eva}, siguiendo esa tradición, le entregó a {f:5:Ange} el nombre de {f:5:Beatrice}.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -938,7 +938,7 @@
     {
       "id": "stralias.tips_4_1_1",
       "kind": "stralias",
-      "line_number": 544204,
+      "line_number": 544205,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -950,7 +950,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Alianza de brujas conformada por Lady {f:5:María} (La Bruja de los Orígenes) y Lady {f:5:Beatrice} (La Bruja Interminable).{n}Ellas crearon un sistema mágico totalmente nuevo, otorgando así a {f:5:Beatrice} —cuyo poder mágico había comenzado a debilitarse— un inmenso nuevo poder mágico.{n}{n}Podría decirse que fue a través de la formación de esta alianza que {f:5:Beatrice} obtuvo el Poder Interminable en un sentido verdadero.{n}{n}El artículo 1 requiere a los miembros aceptarse entre sí como brujas, y respetar la magia de cada uno.{n}Ange fue invitada a la alianza en un punto de su niñez, pero posteriormente fue excomulgada.}",
+      "text": "{p:5:Alianza de brujas conformada por Lady {f:5:María} (La Bruja de los Orígenes) y Lady {f:5:Beatrice} (La Bruja Interminable).{n}Ellas crearon un sistema mágico totalmente nuevo, otorgando así a {f:5:Beatrice} —cuyo poder mágico había comenzado a debilitarse— un inmenso nuevo poder mágico.{n}{n}Podría decirse que fue a través de la formación de esta alianza que {f:5:Beatrice} obtuvo el Poder Interminable en un sentido verdadero.{n}{n}El artículo 1 exige a los miembros que se acepten entre sí como brujas y respeten la magia de cada uno.{n}Ange fue invitada a la alianza en un punto de su niñez, pero posteriormente fue excomulgada.}",
       "inline_tags": [
         "{f:5:María}",
         "{f:5:Beatrice}",
@@ -972,7 +972,7 @@
     {
       "id": "stralias.tips_4_2_1",
       "kind": "stralias",
-      "line_number": 544205,
+      "line_number": 544206,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -984,7 +984,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Una base sobre la cual crear magia.{n}Particularmente, se refiere a un sistema que mediante su uso compartido, permite obtener un gran poder mágico sin un esfuerzo consciente.{n}Podría decirse que escribir su propio sistema mágico para las futuras generaciones es una de las tareas de la vida de una Bruja.{n}{n}Sin embargo, los sistemas que otorgan un inmenso poder mágico son, en consecuencia, dificiles de comprender, y hacer un uso compartido de ellos será complicado. Como resultado, nadie podría soportar la carga.{n}{n}Si el poder de un sistema mágico es simple, no será difícil compartirlo, pero en consecuencia, el sistema verá sus efectos reducidos al nivel de un simple hechizo de buena suerte, y terminará siendo olvidado.{n}{n}Pasar un sistema mágico a las próximas generaciones que sea capaz de mantener ese equilibrio es el verdadero placer de la brujería.}",
+      "text": "{p:5:Una base sobre la cual crear magia.{n}Particularmente, se refiere a un sistema que, mediante su uso compartido, permite obtener un gran poder mágico sin un esfuerzo consciente.{n}Podría decirse que escribir su propio sistema mágico para las futuras generaciones es una de las tareas de la vida de una Bruja.{n}{n}Sin embargo, los sistemas que otorgan un inmenso poder mágico son, en consecuencia, difíciles de comprender, y hacer un uso compartido de ellos será complicado. Como resultado, nadie podría soportar la carga.{n}{n}Si el poder de un sistema mágico es simple, no será difícil compartirlo, pero, en consecuencia, el sistema verá sus efectos reducidos al nivel de un simple hechizo de buena suerte, y terminará siendo olvidado.{n}{n}Pasar a las próximas generaciones un sistema mágico que sea capaz de mantener ese equilibrio es el verdadero placer de la brujería.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -1004,7 +1004,7 @@
     {
       "id": "stralias.tips_4_3_1",
       "kind": "stralias",
-      "line_number": 544206,
+      "line_number": 544207,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1032,7 +1032,7 @@
     {
       "id": "stralias.tips_4_4_1",
       "kind": "stralias",
-      "line_number": 544207,
+      "line_number": 544208,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1044,7 +1044,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Como bruja, {f:5:Beatrice} posee los títulos de “Interminable” y “Dorada”. Como esos dos títulos son originalmente de sistemas separados, se puede decir que ella posee dos sistemas.{n}{n}La Bruja Interminable tiene sus bases en la “Creación Interminable”, y es el origen de su incomparable poder mágico interminable.{n}La Bruja Dorada tiene sus bases en la “Realización Mágica”, y su poder mágico para hacer que metales preciosos de fantasía se manifiesten en la realidad otorga el milagro de manifestación a todas las formas débiles de magia.{n}{n}Ambos fueron perfeccionados a través de Mariage Sorcière, elevándolos a un nuevo sistema mágico llamado “Realización Interminable”.{n}{n}Visto de ese modo, ella no debería ser llamada Bruja Interminable ni Bruja Dorada, si no por un nuevo título que sea fusión de los dos.}",
+      "text": "{p:5:Como bruja, {f:5:Beatrice} posee los títulos de “Interminable” y “Dorada”. Como esos dos títulos son originalmente de sistemas separados, se puede decir que ella posee dos sistemas.{n}{n}La Bruja Interminable tiene sus bases en la “Creación Interminable”, y es el origen de su incomparable poder mágico interminable.{n}La Bruja Dorada tiene sus bases en la “Realización Mágica”, y su poder mágico para hacer que metales preciosos de fantasía se manifiesten en la realidad otorga el milagro de manifestación a todas las formas débiles de magia.{n}{n}Ambos fueron perfeccionados a través de Mariage Sorcière, elevándolos a un nuevo sistema mágico llamado “Realización Interminable”.{n}{n}Visto de ese modo, ella no debería ser llamada Bruja Interminable ni Bruja Dorada, sino por un nuevo título que sea la fusión de los dos.}",
       "inline_tags": [
         "{f:5:Beatrice}",
         "{n}",
@@ -1064,7 +1064,7 @@
     {
       "id": "stralias.tips_4_5_1",
       "kind": "stralias",
-      "line_number": 544208,
+      "line_number": 544209,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1076,7 +1076,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:La definición de una bruja es vaga, pero la teoría más aceptada es que una persona es una bruja cuando obtiene un poder que sobrepase al poder humano, y sea capaz de usarlo libremente.{n}{n}Y al mundo —o posible Fragmento— en el que son capaces de usar libremente ese poder, es llamado su “territorio”.{n}La mayoría de las brujas no pueden abandonar su territorio, pero aquellas que son capacez de trascender ese límite a voluntad y viajar entre los diferentes Fragmentos son llamadas “viajeras”.{n}{n}En la historia, {f:5:Bernkastel} y {f:5:Lambdadelta} son este tipo de bruja.}",
+      "text": "{p:5:La definición de una bruja es vaga, pero la teoría más aceptada es que una persona es una bruja cuando obtiene un poder superior al humano y es capaz de usarlo libremente.{n}{n}Y el mundo —o posible Fragmento— en el que son capaces de usar libremente ese poder es llamado su “territorio”.{n}La mayoría de las brujas no pueden abandonar su territorio, pero aquellas que son capaces de trascender ese límite a voluntad y viajar entre los diferentes Fragmentos son llamadas “viajeras”.{n}{n}En la historia, {f:5:Bernkastel} y {f:5:Lambdadelta} son este tipo de bruja.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -1095,7 +1095,7 @@
     {
       "id": "stralias.tips_4_6_1",
       "kind": "stralias",
-      "line_number": 544209,
+      "line_number": 544210,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1126,7 +1126,7 @@
     {
       "id": "stralias.tips_4_7_1",
       "kind": "stralias",
-      "line_number": 544210,
+      "line_number": 544211,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1138,12 +1138,12 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Las Creadoras son seres sagrados que crean un 1 a partir del mar de la nada.{n}Ellas pueden crear un 1 a partir de 0, pueden crear lo Interminable, y pueden devolver todo a 0 en un instante. Ellas no tienen restricciones, y las viajeras en ocasiones se refieren a ellas como dioses.{n}{n}En ese sentido, quizás la Bruja de los Orígenes, {f:5:Maria}, quien se dijo podría convertirse en una Creadora, podría llamarsele una “elegida”...{n}{n}Las Viajeras temen que el final de si viaje sea convertirse en Creadora. Sobre por qué temerían evolucionar a una existencia de orden superior, es algo que nadie además que ellas mismas podría entender.}",
+      "text": "{p:5:Las Creadoras son seres sagrados que crean un 1 a partir del mar de la nada.{n}Ellas pueden crear un 1 a partir de 0, pueden crear lo Interminable, y pueden devolver todo a 0 en un instante. Ellas no tienen restricciones, y las viajeras en ocasiones se refieren a ellas como dioses.{n}{n}En ese sentido, quizás a la Bruja de los Orígenes, {f:5:María}, de quien se dijo que podría convertirse en una Creadora, se la podría llamar “elegida”...{n}{n}Las Viajeras temen que al final de su viaje se conviertan en Creadoras. Por qué temerían evolucionar a una existencia de orden superior es algo que nadie más que ellas mismas podría entender.}",
       "inline_tags": [
         "{n}",
         "{n}",
         "{n}",
-        "{f:5:Maria}",
+        "{f:5:María}",
         "{n}",
         "{n}"
       ],
@@ -1156,7 +1156,7 @@
     {
       "id": "stralias.tips_5_1_1",
       "kind": "stralias",
-      "line_number": 544213,
+      "line_number": 544214,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1168,7 +1168,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Eiserne Jungfrau{n}{n}Una de las Agencias de Aplicación del Arrepentimiento supervisadas por la Gran Corte del Cielo. Su área de jurisdicción es el séptimo distrito.{n}Dirigida por la Arzobispo de primera clase, Dlanor, está compuesta de siete inquisidores y varios asistentes inquisidores.{n}La unidad tiene la tarea de realizar interrogatorios de herejía, llevar a cabo ejecuciones, y en ocasiones, otorgar la redención.{n}No obstante, en la mayoría de casos, la Gran Corte del Cielo solo considera enviarlas una vez ya se ha realizado un interrogatorio preliminar y obtenido un veredicto provisional de culpabilidad, por lo que en la práctica, no son diferentes a un escuadrón de ejecución.{n}{n}Tienen numerosos logros espectaculares, y son muy bien conocidas, incluso en otras agencias.{n}Otra de las agencias de aplicación famosa es el “SSVD” del octavo distrito.{n} Se dice que su líder, el Cazador de Magos Wright, también conocido como las veinte cuñas, es incluso más poderoso que Dlanor.}",
+      "text": "{p:5:Eiserne Jungfrau{n}{n}Una de las Agencias de Aplicación del Arrepentimiento supervisadas por la Gran Corte del Cielo. Su área de jurisdicción es el séptimo distrito.{n}Dirigida por la Arzobispa de primera clase, Dlanor, está compuesta de siete inquisidores y varios asistentes inquisidores.{n}La unidad tiene la tarea de realizar interrogatorios de herejía, llevar a cabo ejecuciones y, en ocasiones, otorgar la redención.{n}No obstante, en la mayoría de casos, la Gran Corte del Cielo solo considera enviarlas una vez que ya se ha realizado un interrogatorio preliminar y obtenido un veredicto provisional de culpabilidad, por lo que, en la práctica, no son diferentes a un escuadrón de ejecución.{n}{n}Tienen numerosos logros espectaculares, y son muy bien conocidas, incluso en otras agencias.{n}Otra de las agencias de aplicación famosas es la “SSVD” del octavo distrito.{n}Se dice que su líder, el Cazador de Magos Wright, también conocido como las veinte cuñas, es incluso más poderoso que Dlanor.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -1189,7 +1189,7 @@
     {
       "id": "stralias.tips_5_2_1",
       "kind": "stralias",
-      "line_number": 544214,
+      "line_number": 544215,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1201,7 +1201,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:La Llave Roja{n}{n}Un arma de emergencias usada por Inquisidores oficiales pertenecientes al Eiserne Jungfrau. Es el arma principal de Dlanor.{n}A diferencia de las armas normales, cuyo propósito es causar daño físico, esta herramienta especial es un arma conceptual, y es usada para negar la existencia de conceptos.{n}{n}Es imposible para el objetivo usar conceptos defensivos, ya sean físicos, mentales o conceptuales, para bloquear un ataque de este arma, esto incluye conceptos como barreras físicas, aislamiento mental, y herencia conceptual.{n}Ya que el arma niega los conceptos en sí mismos, incluso el concepto de resistir un ataque sería superado, y es imposible para el objetivo sobrevivir sin importar su resistencia.{n}De forma similar, toda forma sobrenatural que pudiera usar para sobrevivir se hacen imposibles, incluyendo la transferencia, inversión de tiempo, recurrencia y herencia. Como el negado conceptual está conformado por el veredicto dictado por la Gran Corte, cualquier concepto futuro que emplee métodos supralegales también serán negados inmediatamente cuando aparezcan.{n}Adicionalmente, cuando la Llave Roja forme una barrera completa, ningún concepto de evasión tendrá exito.{n}La defensa es imposible, la evasión es imposible, la persistencia es imposible. Esta arma conceptual definitiva es la encarnación de estas tres imposibilidades.{n}{n}La estricta supervisión de la Gran Corte del Cielo es requerida para usar la Llave Roja.{n}Por esto, el simple acto de desplegar a Dlanor, quién maneja este arma, es el equivalente a dictar una sentencia de muerte.{n}{n}En este mundo, la senadora {f:5:Lambdadelta} ha puesto restricciones en su uso y poder.}",
+      "text": "{p:5:La Llave Roja{n}{n}Un arma de emergencias usada por Inquisidores oficiales pertenecientes al Eiserne Jungfrau. Es el arma principal de Dlanor.{n}A diferencia de las armas normales, cuyo propósito es causar daño físico, esta herramienta especial es un arma conceptual, y es usada para negar la existencia de conceptos.{n}{n}Es imposible para el objetivo usar conceptos defensivos, ya sean físicos, mentales o conceptuales, para bloquear un ataque de esta arma. Esto incluye conceptos como barreras físicas, aislamiento mental, y herencia conceptual.{n}Ya que el arma niega los conceptos en sí mismos, incluso el concepto de resistir un ataque sería superado, y es imposible para el objetivo sobrevivir sin importar su resistencia.{n}De forma similar, toda forma sobrenatural que pudiera usar para sobrevivir se hace imposible, incluyendo la transferencia, inversión de tiempo, recurrencia y herencia. Como la negación conceptual está conformada por el veredicto dictado por la Gran Corte, cualquier concepto futuro que emplee métodos supralegales también será negado inmediatamente cuando aparezca.{n}Adicionalmente, cuando la Llave Roja forme una barrera completa, ningún concepto de evasión tendrá éxito.{n}La defensa es imposible, la evasión es imposible, la persistencia es imposible. Esta arma conceptual definitiva es la encarnación de estas tres imposibilidades.{n}{n}La estricta supervisión de la Gran Corte del Cielo es requerida para usar la Llave Roja.{n}Por esto, el simple acto de desplegar a Dlanor, quien maneja esta arma, es el equivalente a dictar una sentencia de muerte.{n}{n}En este mundo, la senadora {f:5:Lambdadelta} ha puesto restricciones en su uso y poder.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -1228,7 +1228,7 @@
     {
       "id": "stralias.tips_5_3_1",
       "kind": "stralias",
-      "line_number": 544215,
+      "line_number": 544216,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1240,7 +1240,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:La llave Azul{n}{n}Es el arma principal usada por Inquisidores oficiales pertenecientes al Eiserne Jungfrau.{n}Como la Llave Roja, es un arma conceptual, pero en vez de negar la existencia de conceptos, es usada para crear dudas en uno mismo para forzar al objetivo a negarse a sí mismo.{n}Por esta razón, es conocida como la Llave Azul de la Reflección, en contraste con la Llave Roja del Juicio.{n}{n}A diferencia de la Llave Roja, es posible evadir y defenderse de la Llave Azul. No obstante, mientras la Llave Roja posee restricciones severas sobre cómo puede ser usada, la Llave Azul puede ser manipulada a voluntad con gran facilidad en cualquier situación.{n}{n}Además, la forma de estas armas conceptuales es meramente conceptual, por lo que su apariencia puede variar dependiendo de cada Inquisidor{n}En el caso de Dlanor, estas toman la forma de una espada larga y una espada corta, pero algunos otros las usan en forma de lanzas o armas de fuego, mientras que otros las manifiestan en forma de fenómenos como la magia o los milagros. Los encantamientos rojos y azules usados por Gertrude y Cornelia son otra de las formas que toman estas llaves.}",
+      "text": "{p:5:La Llave Azul{n}{n}Es el arma principal usada por Inquisidores oficiales pertenecientes al Eiserne Jungfrau.{n}Como la Llave Roja, es un arma conceptual, pero en vez de negar la existencia de conceptos, es usada para crear dudas en uno mismo para forzar al objetivo a negarse a sí mismo.{n}Por esta razón, es conocida como la Llave Azul de la Reflexión, en contraste con la Llave Roja del Juicio.{n}{n}A diferencia de la Llave Roja, es posible evadir la Llave Azul y defenderse de ella. No obstante, mientras la Llave Roja posee restricciones severas sobre cómo puede ser usada, la Llave Azul puede ser manipulada a voluntad con gran facilidad en cualquier situación.{n}{n}Además, la forma de estas armas conceptuales es meramente conceptual, por lo que su apariencia puede variar dependiendo de cada Inquisidor.{n}En el caso de Dlanor, estas toman la forma de una espada larga y una espada corta, pero algunos otros las usan en forma de lanzas o armas de fuego, mientras que otros las manifiestan en forma de fenómenos como la magia o los milagros. Los encantamientos rojos y azules usados por Gertrude y Cornelia son otra de las formas que toman estas llaves.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -1261,7 +1261,7 @@
     {
       "id": "stralias.tips_5_4_1",
       "kind": "stralias",
-      "line_number": 544216,
+      "line_number": 544217,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1273,7 +1273,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Decálogo de Knox{n}{n}Los diez mandamientos creados por el padre de Dlanor {nobr:A. Knox}, y son usados en juicios de la herejía.{n}{n}{e/080/Knox n.° 1: El culpable debe ser alguien mencionado al principio de la historia.{n}Knox n.° 2: Queda prohibido que entidades sobrenaturales sean empleadas como técnica del detective.{n}Knox n.° 3: Queda prohibida la existencia de pasadizos secretos.{n}Knox n.° 4: Queda prohibido el uso de drogas desconocidas o artefactos científicos difíciles de entender.{n}Knox n.° 5: {i:(No incluida)}{n}Knox n.° 6: Queda prohibido que la intuición o eventos fortuitos sean empleados como técnica del detective.{n}Knox n.° 7: Queda prohibido que el detective sea el culpable.{n}Knox n.° 8: Queda prohibido que el caso sea resuelto con pruebas no presentadas.{n}Knox n.° 9: Está permitido que los observadores den sus propias conclusiones e interpretaciones.{n}Knox n.° 10: Queda prohibido que un personaje se disfrace de otro sin ninguna pista.}{n}{n}El debate sobre la interpretación de estas reglas continua incluso a día de hoy, y se ha convertido en la fuente de incontables e injustas controversias. Mientras los fundamentalistas condenan cualquier infracción de estos mandamientos, los revisionistas señalan que múltiples genios canonizados han violado dichas reglas.}",
+      "text": "{p:5:Decálogo de Knox{n}{n}Los diez mandamientos creados por el padre de Dlanor {nobr:A. Knox} se usan en juicios por herejía.{n}{n}{e/080/Knox n.º 1: El culpable debe ser alguien mencionado al principio de la historia.{n}Knox n.º 2: Queda prohibido que entidades sobrenaturales sean empleadas como técnica del detective.{n}Knox n.º 3: Queda prohibida la existencia de pasadizos secretos.{n}Knox n.º 4: Queda prohibido el uso de drogas desconocidas o artefactos científicos difíciles de entender.{n}Knox n.º 5: {i:(No incluida)}{n}Knox n.º 6: Queda prohibido que la intuición o eventos fortuitos sean empleados como técnica del detective.{n}Knox n.º 7: Queda prohibido que el detective sea el culpable.{n}Knox n.º 8: Queda prohibido que el caso sea resuelto con pruebas no presentadas.{n}Knox n.º 9: Está permitido que los observadores den sus propias conclusiones e interpretaciones.{n}Knox n.º 10: Queda prohibido que un personaje se disfrace de otro sin ninguna pista.}{n}{n}El debate sobre la interpretación de estas reglas continúa incluso a día de hoy, y se ha convertido en la fuente de incontables e injustas controversias. Mientras los fundamentalistas condenan cualquier infracción de estos mandamientos, los revisionistas señalan que múltiples genios canonizados han violado dichas reglas.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -1302,7 +1302,7 @@
     {
       "id": "stralias.tips_6_1_1",
       "kind": "stralias",
-      "line_number": 544219,
+      "line_number": 544220,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1334,7 +1334,7 @@
     {
       "id": "stralias.tips_6_2_1",
       "kind": "stralias",
-      "line_number": 544220,
+      "line_number": 544221,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1367,7 +1367,7 @@
     {
       "id": "stralias.tips_7_1_1",
       "kind": "stralias",
-      "line_number": 544223,
+      "line_number": 544224,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1399,7 +1399,7 @@
     {
       "id": "stralias.tips_8_1_1",
       "kind": "stralias",
-      "line_number": 544226,
+      "line_number": 544227,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1424,7 +1424,7 @@
     {
       "id": "stralias.tips_8_2_1",
       "kind": "stralias",
-      "line_number": 544227,
+      "line_number": 544228,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1449,7 +1449,7 @@
     {
       "id": "stralias.tips_8_3_1",
       "kind": "stralias",
-      "line_number": 544228,
+      "line_number": 544229,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1474,7 +1474,7 @@
     {
       "id": "stralias.tips_hint_text",
       "kind": "stralias",
-      "line_number": 545458,
+      "line_number": 545457,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",

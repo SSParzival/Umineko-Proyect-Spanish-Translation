@@ -959,13 +959,13 @@
         },
         {
           "index": 2,
-          "text": " Si María dice que se lo dio {f:5:Beatrice}, ¿no podemos dejarlo así?...\"",
+          "text": " Si María dice que se la dio {f:5:Beatrice}, ¿no podemos dejarlo así?...\"",
           "inline_tags": [
             "{f:5:Beatrice}"
           ]
         }
       ],
-      "text": "\"George nii‐san.  No debes seguir preguntando eso.  Si María dice que se lo dio {f:5:Beatrice}, ¿no podemos dejarlo así?...\"",
+      "text": "\"George nii‐san.  No debes seguir preguntando eso.  Si María dice que se la dio {f:5:Beatrice}, ¿no podemos dejarlo así?...\"",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -1083,11 +1083,11 @@
         },
         {
           "index": 2,
-          "text": " honestamente no parece nada realista.\"",
+          "text": " honestamente, no parece nada realista.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"En esta isla ahora solo hay 18 personas.  La idea de que una 19.ª persona desconocida le haya entregado la carta a María‐chan y ahora se encuentre escondida en algún lugar en medio de esta tormenta,  honestamente no parece nada realista.\"",
+      "text": "\"En esta isla ahora solo hay 18 personas.  La idea de que una 19.ª persona desconocida le haya entregado la carta a María‐chan y ahora se encuentre escondida en algún lugar en medio de esta tormenta,  honestamente, no parece nada realista.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -1117,11 +1117,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Es probable que... Shannon o alguien se haya puesto el vestido de ese retrato, y hábilmente planeó esto de antemano con María.\"",
+          "text": "\"Es probable que... Shannon o alguien se haya puesto el vestido de ese retrato, y haya planeado hábilmente esto de antemano con María.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Es probable que... Shannon o alguien se haya puesto el vestido de ese retrato, y hábilmente planeó esto de antemano con María.\"",
+      "text": "\"Es probable que... Shannon o alguien se haya puesto el vestido de ese retrato, y haya planeado hábilmente esto de antemano con María.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -1151,13 +1151,13 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"... Aunque, por supuesto, en cuanto María vio ese vestido, podría haber sido suficiente para convencerla de que era {f:5:Beatrice}.\"",
+          "text": "\"... Aunque, por supuesto, a María podría haberle bastado con ver ese vestido para convencerse de que era {f:5:Beatrice}.\"",
           "inline_tags": [
             "{f:5:Beatrice}"
           ]
         }
       ],
-      "text": "\"... Aunque, por supuesto, en cuanto María vio ese vestido, podría haber sido suficiente para convencerla de que era {f:5:Beatrice}.\"",
+      "text": "\"... Aunque, por supuesto, a María podría haberle bastado con ver ese vestido para convencerse de que era {f:5:Beatrice}.\"",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -1345,7 +1345,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"En serio, cómo se atreve a jugar con el corazón puro de María...",
+          "text": "\"En serio, ¿cómo se atreve a jugar con el corazón puro de María?...",
           "inline_tags": []
         },
         {
@@ -1361,7 +1361,7 @@
           ]
         }
       ],
-      "text": "\"En serio, cómo se atreve a jugar con el corazón puro de María...  No importa quién le entregó la carta.  María dice que se la dio {f:5:Beatrice}, dejémoslo así.\"",
+      "text": "\"En serio, ¿cómo se atreve a jugar con el corazón puro de María?...  No importa quién le entregó la carta.  María dice que se la dio {f:5:Beatrice}, dejémoslo así.\"",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -1449,7 +1449,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Tanto si se trata de una inexistente 19.ª persona o de Santa Claus,",
+          "text": "\"Tanto si se trata de una inexistente 19.ª persona como si se trata de Santa Claus,",
           "inline_tags": []
         },
         {
@@ -1463,7 +1463,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Tanto si se trata de una inexistente 19.ª persona o de Santa Claus,  mientras aceptemos que existen, al menos \"existirán\" dentro de María...  Comprendo que es importante mentirle a un niño para proteger sus sueños.\"",
+      "text": "\"Tanto si se trata de una inexistente 19.ª persona como si se trata de Santa Claus,  mientras aceptemos que existen, al menos \"existirán\" dentro de María...  Comprendo que es importante mentirle a un niño para proteger sus sueños.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2079,11 +2079,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Sin embargo, habían algunos puntos que les preocupaban.",
+          "text": "Sin embargo, había algunos puntos que les preocupaban.",
           "inline_tags": []
         }
       ],
-      "text": "Sin embargo, habían algunos puntos que les preocupaban.",
+      "text": "Sin embargo, había algunos puntos que les preocupaban.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2207,11 +2207,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "En ese sentido, definitivamente no era una situación en la que se pudiera bajar la guardia, ni siquiera los hermanos que no fueran Krauss.",
+          "text": "En ese sentido, ni siquiera los hermanos de Krauss podían permitirse bajar la guardia.",
           "inline_tags": []
         }
       ],
-      "text": "En ese sentido, definitivamente no era una situación en la que se pudiera bajar la guardia, ni siquiera los hermanos que no fueran Krauss.",
+      "text": "En ese sentido, ni siquiera los hermanos de Krauss podían permitirse bajar la guardia.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2287,11 +2287,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "... Pero podían decir una cosa son seguridad.",
+          "text": "... Pero podían decir una cosa con seguridad.",
           "inline_tags": []
         }
       ],
-      "text": "... Pero podían decir una cosa son seguridad.",
+      "text": "... Pero podían decir una cosa con seguridad.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2401,11 +2401,11 @@
         },
         {
           "index": 1,
-          "text": " ¿O tal vez, es una persona desconocida?",
+          "text": " ¿O tal vez es una persona desconocida?",
           "inline_tags": []
         }
       ],
-      "text": "... ¿Fue esa persona enviada por Kinzo? ¿Fue enviada por uno de los cuatro hermanos?  ¿O tal vez, es una persona desconocida?",
+      "text": "... ¿Fue esa persona enviada por Kinzo? ¿Fue enviada por uno de los cuatro hermanos?  ¿O tal vez es una persona desconocida?",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2913,11 +2913,11 @@
         },
         {
           "index": 1,
-          "text": " Entonces pidió lo que Rudolf le dijo a la persona al otro lado del teléfono.",
+          "text": " Entonces le pidió a la persona al otro lado del teléfono lo que le había dicho Rudolf.",
           "inline_tags": []
         }
       ],
-      "text": "Rosa se dirigió a la extensión telefónica en una esquina de la habitación y llamó a la habitación de sirvientes.  Entonces pidió lo que Rudolf le dijo a la persona al otro lado del teléfono.",
+      "text": "Rosa se dirigió a la extensión telefónica en una esquina de la habitación y llamó a la habitación de sirvientes.  Entonces le pidió a la persona al otro lado del teléfono lo que le había dicho Rudolf.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -3192,11 +3192,11 @@
         },
         {
           "index": 1,
-          "text": " Podría ser capaz evitar la lluvia, pero haría bastante frío.\"",
+          "text": " Podría ser capaz de evitar la lluvia, pero haría bastante frío.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"... Quién sabe...  Podría ser capaz evitar la lluvia, pero haría bastante frío.\"",
+      "text": "\"... Quién sabe...  Podría ser capaz de evitar la lluvia, pero haría bastante frío.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -3240,11 +3240,11 @@
         },
         {
           "index": 2,
-          "text": " Normalmente, en esa clase de historias, es casi seguro que esa persona no exista, y que uno de los dieciocho 'tá haciéndose pasar por ella.\"",
+          "text": " Normalmente, en esa clase de historias, es casi seguro que esa persona no existe y que uno de los dieciocho 'tá haciéndose pasar por ella.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"... Una visitante misteriosa.  Suena bastante interesante, justo como en una novela de misterio.  Normalmente, en esa clase de historias, es casi seguro que esa persona no exista, y que uno de los dieciocho 'tá haciéndose pasar por ella.\"",
+      "text": "\"... Una visitante misteriosa.  Suena bastante interesante, justo como en una novela de misterio.  Normalmente, en esa clase de historias, es casi seguro que esa persona no existe y que uno de los dieciocho 'tá haciéndose pasar por ella.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -3281,11 +3281,11 @@
         },
         {
           "index": 1,
-          "text": " Deberíamos haber encontrado cualquier excusa para despedir a todos los sirvientes con el águila de una ala.\"",
+          "text": " Deberíamos haber encontrado cualquier excusa para despedir a todos los sirvientes con el Águila de un Ala.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"... Yo sospecho de Genji y los demás sirvientes.  Deberíamos haber encontrado cualquier excusa para despedir a todos los sirvientes con el águila de una ala.\"",
+      "text": "\"... Yo sospecho de Genji y los demás sirvientes.  Deberíamos haber encontrado cualquier excusa para despedir a todos los sirvientes con el Águila de un Ala.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -3849,11 +3849,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "En una situación normal, no debería haber ningún huésped en esta pequeña isla aislada que no hubiese sido invitado.",
+          "text": "En una situación normal, no debería haber en esta pequeña isla aislada ningún huésped que no hubiese sido invitado.",
           "inline_tags": []
         }
       ],
-      "text": "En una situación normal, no debería haber ningún huésped en esta pequeña isla aislada que no hubiese sido invitado.",
+      "text": "En una situación normal, no debería haber en esta pequeña isla aislada ningún huésped que no hubiese sido invitado.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -4250,13 +4250,13 @@
         },
         {
           "index": 3,
-          "text": " {f:5:Beatrice} podría en verdad existir en esta isla.\"",
+          "text": " {f:5:Beatrice}, podría en verdad existir en esta isla.\"",
           "inline_tags": [
             "{f:5:Beatrice}"
           ]
         }
       ],
-      "text": "\"Jajajajajajaja.  Por supuesto, nadie cree en una bruja montando su escoba y volando por el cielo...  Pero... la mujer de ese retrato,  {f:5:Beatrice} podría en verdad existir en esta isla.\"",
+      "text": "\"Jajajajajajaja.  Por supuesto, nadie cree en una bruja montando su escoba y volando por el cielo...  Pero... la mujer de ese retrato,  {f:5:Beatrice}, podría en verdad existir en esta isla.\"",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -4765,7 +4765,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"... En cualquier caso, padre hizo correr el rumor de que una gran cantidad de oro estaba escondido en algún lugar por algún mecanismo.",
+          "text": "\"... En cualquier caso, padre hizo correr el rumor de que una gran cantidad de oro estaba escondida en algún lugar por algún mecanismo.",
           "inline_tags": []
         },
         {
@@ -4774,7 +4774,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"... En cualquier caso, padre hizo correr el rumor de que una gran cantidad de oro estaba escondido en algún lugar por algún mecanismo.  No me sorprendería si existiese alguna habitación escondida dentro de esta mansión que ninguno de nosotros conozca aún.\"",
+      "text": "\"... En cualquier caso, padre hizo correr el rumor de que una gran cantidad de oro estaba escondida en algún lugar por algún mecanismo.  No me sorprendería si existiese alguna habitación escondida dentro de esta mansión que ninguno de nosotros conozca aún.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5113,7 +5113,7 @@
         },
         {
           "index": 1,
-          "text": " Nii-san y yo pensamos que tal vez, por coincidencia, viste a la amante de padre, quien había estado viviendo en secreto en esta isla, mientras salía por una caminata cuando nadie la veía.",
+          "text": " Nii-san y yo pensamos que tal vez, por coincidencia, viste a la amante de padre, quien había estado viviendo en secreto en esta isla, mientras salía a pasear cuando nadie la veía.",
           "inline_tags": []
         },
         {
@@ -5122,7 +5122,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"... Sí.  Nii-san y yo pensamos que tal vez, por coincidencia, viste a la amante de padre, quien había estado viviendo en secreto en esta isla, mientras salía por una caminata cuando nadie la veía.  Por supuesto, madre lo pensó también.\"",
+      "text": "\"... Sí.  Nii-san y yo pensamos que tal vez, por coincidencia, viste a la amante de padre, quien había estado viviendo en secreto en esta isla, mientras salía a pasear cuando nadie la veía.  Por supuesto, madre lo pensó también.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5549,11 +5549,11 @@
         },
         {
           "index": 1,
-          "text": " era natural que a esto le siga un cierto grado de incomodidad...",
+          "text": " era natural que a esto le siguiera un cierto grado de incomodidad...",
           "inline_tags": []
         }
       ],
-      "text": "Y como esta persona podría haber estado planeando algo malo para ellos,  era natural que a esto le siga un cierto grado de incomodidad...",
+      "text": "Y como esta persona podría haber estado planeando algo malo para ellos,  era natural que a esto le siguiera un cierto grado de incomodidad...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5597,11 +5597,11 @@
         },
         {
           "index": 2,
-          "text": " No hubiese sido fuera de lo ordinario para él encerrarse en algún archivo después de proponerse no decirle a nadie a donde iba.\"",
+          "text": " No era raro que se encerrara en algún archivo después de proponerse no decirle a nadie adónde iba.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"... En el pasado, padre a veces desaparecía repentinamente sin decirle a nadie hacia dónde iba.  Después de todo, es una persona que aprecia el silencio.  No hubiese sido fuera de lo ordinario para él encerrarse en algún archivo después de proponerse no decirle a nadie a donde iba.\"",
+      "text": "\"... En el pasado, padre a veces desaparecía repentinamente sin decirle a nadie hacia dónde iba.  Después de todo, es una persona que aprecia el silencio.  No era raro que se encerrara en algún archivo después de proponerse no decirle a nadie adónde iba.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5813,7 +5813,7 @@
         },
         {
           "index": 1,
-          "text": " Nunca llegaron a encontrar a padre, y mucho menos descubrir las habitaciones secretas de las que se hablaba.",
+          "text": " Nunca llegaron a encontrar a padre, y mucho menos a descubrir las habitaciones secretas de las que se hablaba.",
           "inline_tags": []
         },
         {
@@ -5827,7 +5827,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"No.  Nunca llegaron a encontrar a padre, y mucho menos descubrir las habitaciones secretas de las que se hablaba.  Y cada vez, después de mucho tiempo, él aparecía de repente en alguna parte.  Entonces decía que había estado tomando una siesta en algún archivo o que el viento lo había llamado para salir a dar una caminata por la playa.\"",
+      "text": "\"No.  Nunca llegaron a encontrar a padre, y mucho menos a descubrir las habitaciones secretas de las que se hablaba.  Y cada vez, después de mucho tiempo, él aparecía de repente en alguna parte.  Entonces decía que había estado tomando una siesta en algún archivo o que el viento lo había llamado para salir a dar una caminata por la playa.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5939,11 +5939,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Así que en resumen, padre frecuentemente desaparecía, y nadie sabía hacia dónde había ido.\"",
+          "text": "\"Así que, en resumen, padre frecuentemente desaparecía, y nadie sabía hacia dónde había ido.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Así que en resumen, padre frecuentemente desaparecía, y nadie sabía hacia dónde había ido.\"",
+      "text": "\"Así que, en resumen, padre frecuentemente desaparecía, y nadie sabía hacia dónde había ido.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -6087,11 +6087,11 @@
         },
         {
           "index": 1,
-          "text": " Estaba tan empañado en descubrir el amorío de padre que, una vez, lo seguí cuando salió.\"",
+          "text": " Estaba tan empeñado en descubrir el amorío de padre que, una vez, lo seguí cuando salió.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"... Yo era joven en ese entonces.  Estaba tan empañado en descubrir el amorío de padre que, una vez, lo seguí cuando salió.\"",
+      "text": "\"... Yo era joven en ese entonces.  Estaba tan empeñado en descubrir el amorío de padre que, una vez, lo seguí cuando salió.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -7065,11 +7065,11 @@
         },
         {
           "index": 2,
-          "text": " A juzgar por todo ese problema y confusión de lo que hablábamos antes, parece que no has no has podido llevarlo a cabo, ¿verdad?\"",
+          "text": " A juzgar por todo ese lío del que hablábamos antes, parece que no has podido llevarlo a cabo, ¿verdad?\"",
           "inline_tags": []
         }
       ],
-      "text": "\"No te hagas el tonto...  Sabemos que, aunque dices que estás abriendo un complejo turístico, realmente has estado planeando investigar la isla entera, ¿verdad?  A juzgar por todo ese problema y confusión de lo que hablábamos antes, parece que no has no has podido llevarlo a cabo, ¿verdad?\"",
+      "text": "\"No te hagas el tonto...  Sabemos que, aunque dices que estás abriendo un complejo turístico, realmente has estado planeando investigar la isla entera, ¿verdad?  A juzgar por todo ese lío del que hablábamos antes, parece que no has podido llevarlo a cabo, ¿verdad?\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -7272,11 +7272,11 @@
         },
         {
           "index": 1,
-          "text": " eso era prueba suficiente para que el resto de los hermanos de estuvieran seguros también...",
+          "text": " eso era prueba suficiente para que el resto de los hermanos estuvieran seguros también...",
           "inline_tags": []
         }
       ],
-      "text": "... A pesar de ello, si Krauss con toda su astucia estaba seguro,  eso era prueba suficiente para que el resto de los hermanos de estuvieran seguros también...",
+      "text": "... A pesar de ello, si Krauss con toda su astucia estaba seguro,  eso era prueba suficiente para que el resto de los hermanos estuvieran seguros también...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -7782,7 +7782,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Y probablemente necesitaría tener:",
+          "text": "\"Y probablemente necesitaría tener",
           "inline_tags": []
         },
         {
@@ -7811,7 +7811,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Y probablemente necesitaría tener:  electricidad,  gas  y cañerías en buen estado.  También algunas personas para ayudarle.  Incluso proporcionarle comida sería bastante difícil.\"",
+      "text": "\"Y probablemente necesitaría tener  electricidad,  gas  y cañerías en buen estado.  También algunas personas para ayudarle.  Incluso proporcionarle comida sería bastante difícil.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -7855,11 +7855,11 @@
         },
         {
           "index": 2,
-          "text": " ¿Sería posible mantener todo eso sin que nadie de la familia o los sirvientes se dieran cuenta?\"",
+          "text": " ¿Sería posible mantener todo eso sin que nadie de la familia ni del servicio se diera cuenta?\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Ella necesitaría ropa y maquillaje, las necesidades diarias...  Las necesidades de una mujer no son simples...  ¿Sería posible mantener todo eso sin que nadie de la familia o los sirvientes se dieran cuenta?\"",
+      "text": "\"Ella necesitaría ropa y maquillaje, las necesidades diarias...  Las necesidades de una mujer no son simples...  ¿Sería posible mantener todo eso sin que nadie de la familia ni del servicio se diera cuenta?\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -7980,7 +7980,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Si había algo importante que padre quisiera conseguir, lo conseguiaría sin importar qué...",
+          "text": "\"Si había algo importante que padre quisiera conseguir, lo conseguiría sin importar qué...",
           "inline_tags": []
         },
         {
@@ -7989,7 +7989,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Si había algo importante que padre quisiera conseguir, lo conseguiaría sin importar qué...  Lo que para una persona normal sería difícil o incluso imposible... para padre, no lo sería.\"",
+      "text": "\"Si había algo importante que padre quisiera conseguir, lo conseguiría sin importar qué...  Lo que para una persona normal sería difícil o incluso imposible... para padre, no lo sería.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -8065,13 +8065,13 @@
       "segments": [
         {
           "index": 0,
-          "text": "No me sorprendería de {i:ese} Ushiromiya Kinzo.",
+          "text": "No me sorprendería tratándose de {i:ese} Ushiromiya Kinzo.",
           "inline_tags": [
             "{i:ese}"
           ]
         }
       ],
-      "text": "No me sorprendería de {i:ese} Ushiromiya Kinzo.",
+      "text": "No me sorprendería tratándose de {i:ese} Ushiromiya Kinzo.",
       "inline_tags": [
         "{i:ese}"
       ],
@@ -8101,11 +8101,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "... Siempre que usaba esa frase con su nombre, cualquier historia ganaría una considerable cantidad de credibilidad, sin importar qué tan absurda fuese.",
+          "text": "... Siempre que se usaba esa expresión con su nombre, cualquier historia ganaba una considerable cantidad de credibilidad, sin importar qué tan absurda fuese.",
           "inline_tags": []
         }
       ],
-      "text": "... Siempre que usaba esa frase con su nombre, cualquier historia ganaría una considerable cantidad de credibilidad, sin importar qué tan absurda fuese.",
+      "text": "... Siempre que se usaba esa expresión con su nombre, cualquier historia ganaba una considerable cantidad de credibilidad, sin importar qué tan absurda fuese.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -8479,11 +8479,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Krauss rió, como si estuviera ciego de sus propios defectos.",
+          "text": "Krauss rio, como si estuviera ciego ante sus propios defectos.",
           "inline_tags": []
         }
       ],
-      "text": "Krauss rió, como si estuviera ciego de sus propios defectos.",
+      "text": "Krauss rio, como si estuviera ciego ante sus propios defectos.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -8804,18 +8804,18 @@
       "segments": [
         {
           "index": 0,
-          "text": "... Y por su encuentro con la Bruja de Dorada {f:5:Beatrice} en aquellos infelices días,",
+          "text": "... Y por su encuentro con la Bruja Dorada {f:5:Beatrice} en aquellos infelices días,",
           "inline_tags": [
             "{f:5:Beatrice}"
           ]
         },
         {
           "index": 1,
-          "text": " la leyenda del oro de Kinzo estuvo de pronto adornada en algo dramático.",
+          "text": " la leyenda del oro de Kinzo adquirió de pronto tintes dramáticos.",
           "inline_tags": []
         }
       ],
-      "text": "... Y por su encuentro con la Bruja de Dorada {f:5:Beatrice} en aquellos infelices días,  la leyenda del oro de Kinzo estuvo de pronto adornada en algo dramático.",
+      "text": "... Y por su encuentro con la Bruja Dorada {f:5:Beatrice} en aquellos infelices días,  la leyenda del oro de Kinzo adquirió de pronto tintes dramáticos.",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -8961,11 +8961,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"... Caso en el cual, ella puede sentirse confia'a alegando no solo en los derechos sobre sus bienes, sino también en la batalla sobre la herencia.\"",
+          "text": "\"... En ese caso, ella puede sentirse confia'a al reclamar sus derechos sobre los bienes y también al participar en la batalla por la herencia.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"... Caso en el cual, ella puede sentirse confia'a alegando no solo en los derechos sobre sus bienes, sino también en la batalla sobre la herencia.\"",
+      "text": "\"... En ese caso, ella puede sentirse confia'a al reclamar sus derechos sobre los bienes y también al participar en la batalla por la herencia.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -9586,7 +9586,7 @@
         },
         {
           "index": 2,
-          "text": " Ella seguro aparecerá bruscamente y dirá \"Oigan, aquí 'tá la respuesta, ahora tomaré la herencia\",",
+          "text": " Ella seguro aparecerá bruscamente y dirá 'Oigan, aquí 'tá la respuesta, ahora tomaré la herencia',",
           "inline_tags": []
         },
         {
@@ -9595,7 +9595,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Qué broma más pesada es e'ta.  ¡Es como si ella nos dijese un enigma del que también conoce la respuesta!  Ella seguro aparecerá bruscamente y dirá \"Oigan, aquí 'tá la respuesta, ahora tomaré la herencia\",  ¡y nos arrebatará to'!\"",
+      "text": "\"Qué broma más pesada es e'ta.  ¡Es como si ella nos dijese un enigma del que también conoce la respuesta!  Ella seguro aparecerá bruscamente y dirá 'Oigan, aquí 'tá la respuesta, ahora tomaré la herencia',  ¡y nos arrebatará to'!\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -9800,7 +9800,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "Si el epitafio mostraba el camino hacia donde estaba escondido el oro, ¿por qué ella les retaría a tratar de resolverlo?",
+          "text": "Si el epitafio mostraba el camino hacia donde estaba escondido el oro, ¿por qué ella los retaría a tratar de resolverlo?",
           "inline_tags": []
         },
         {
@@ -9809,7 +9809,7 @@
           "inline_tags": []
         }
       ],
-      "text": "Si el epitafio mostraba el camino hacia donde estaba escondido el oro, ¿por qué ella les retaría a tratar de resolverlo?  Si ellos de verdad lo resolvieran, ¿no sería todo el oro robado?...",
+      "text": "Si el epitafio mostraba el camino hacia donde estaba escondido el oro, ¿por qué ella los retaría a tratar de resolverlo?  Si ellos de verdad lo resolvieran, ¿no sería todo el oro robado?...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -9839,12 +9839,12 @@
       "segments": [
         {
           "index": 0,
-          "text": "¿Podría ser que esta persona estaba tratando de incitar a los hermanos a resolver el epitafio,",
+          "text": "¿Podría ser que esta persona estuviera tratando de incitar a los hermanos a resolver el epitafio,",
           "inline_tags": []
         },
         {
           "index": 1,
-          "text": " para luego arrebatárselos justo antes de que lo resolvieran?...",
+          "text": " para luego arrebatárselo justo antes de que lo resolvieran?...",
           "inline_tags": []
         },
         {
@@ -9853,7 +9853,7 @@
           "inline_tags": []
         }
       ],
-      "text": "¿Podría ser que esta persona estaba tratando de incitar a los hermanos a resolver el epitafio,  para luego arrebatárselos justo antes de que lo resolvieran?...  Esa era una idea bastante razonable.",
+      "text": "¿Podría ser que esta persona estuviera tratando de incitar a los hermanos a resolver el epitafio,  para luego arrebatárselo justo antes de que lo resolvieran?...  Esa era una idea bastante razonable.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -9967,7 +9967,7 @@
         },
         {
           "index": 1,
-          "text": " Kyrie, por favor continúa.",
+          "text": " Kyrie, por favor, continúa.",
           "inline_tags": []
         },
         {
@@ -9976,7 +9976,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"... Espera, Aneki...  Kyrie, por favor continúa.  ¿Por qué piensas eso?\"",
+      "text": "\"... Espera, Aneki...  Kyrie, por favor, continúa.  ¿Por qué piensas eso?\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -10627,7 +10627,7 @@
         },
         {
           "index": 1,
-          "text": " ¿Cerca de cuanta riqueza tiene la gloriosa familia Ushiromiya en este momento?",
+          "text": " ¿Cerca de cuánta riqueza tiene la gloriosa familia Ushiromiya en este momento?",
           "inline_tags": []
         },
         {
@@ -10636,7 +10636,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"... Escucha sin enojarte...  ¿Cerca de cuanta riqueza tiene la gloriosa familia Ushiromiya en este momento?  ¿Realmente somos tan ricos?\"",
+      "text": "\"... Escucha sin enojarte...  ¿Cerca de cuánta riqueza tiene la gloriosa familia Ushiromiya en este momento?  ¿Realmente somos tan ricos?\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -10819,11 +10819,11 @@
         },
         {
           "index": 1,
-          "text": " Yo he oído que tu situación financiera es aún mas desfavorable, en realidad.\"",
+          "text": " Yo he oído que tu situación financiera es aún más desfavorable, en realidad.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"¿Oh, en serio?  Yo he oído que tu situación financiera es aún mas desfavorable, en realidad.\"",
+      "text": "\"¿Oh, en serio?  Yo he oído que tu situación financiera es aún más desfavorable, en realidad.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -11026,7 +11026,7 @@
         },
         {
           "index": 1,
-          "text": " Los negocios no son algo que pueda ser juzgado basado simplemente en su progreso.",
+          "text": " No se pueden juzgar los negocios basándose únicamente en su progreso.",
           "inline_tags": []
         },
         {
@@ -11040,7 +11040,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"... Parece que estás cometiendo un pequeño error.  Los negocios no son algo que pueda ser juzgado basado simplemente en su progreso.  Para alguien con una visión a largo plazo de los negocios como yo,  a simple vista, algunas veces puede parecer que he sufrido pérdidas significativas a corto plazo.\"",
+      "text": "\"... Parece que estás cometiendo un pequeño error.  No se pueden juzgar los negocios basándose únicamente en su progreso.  Para alguien con una visión a largo plazo de los negocios como yo,  a simple vista, algunas veces puede parecer que he sufrido pérdidas significativas a corto plazo.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -11347,11 +11347,11 @@
         },
         {
           "index": 2,
-          "text": " solo porque tienen algo de dinero guardado...\"",
+          "text": " solo porque tiene algo de dinero guardado...\"",
           "inline_tags": []
         }
       ],
-      "text": "\"... E-Esto no es gracioso...  El pensar que le daríamos la herencia a una mujer de origen dudoso...  solo porque tienen algo de dinero guardado...\"",
+      "text": "\"... E-Esto no es gracioso...  El pensar que le daríamos la herencia a una mujer de origen dudoso...  solo porque tiene algo de dinero guardado...\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -11764,7 +11764,7 @@
         },
         {
           "index": 2,
-          "text": " Si la bruja pacta con nosotros el 10% de esas 10 toneladas...",
+          "text": " Si la bruja pacta con nosotros el 10 % de esas 10 toneladas...",
           "inline_tags": []
         },
         {
@@ -11773,7 +11773,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"... Esta es una propuesta vertiginosa...  Nosotros estábamos planeando obtener cada uno 250 millones de yenes de Aniki.  Si la bruja pacta con nosotros el 10% de esas 10 toneladas...  ummm—\"",
+      "text": "\"... Esta es una propuesta vertiginosa...  Nosotros estábamos planeando obtener cada uno 250 millones de yenes de Aniki.  Si la bruja pacta con nosotros el 10 % de esas 10 toneladas...  ummm—\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -11903,7 +11903,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Incluso si 10 toneladas pueden ser una figura optimista...",
+          "text": "\"Incluso si 10 toneladas pueden ser una cifra optimista...",
           "inline_tags": []
         },
         {
@@ -11919,7 +11919,7 @@
           ]
         }
       ],
-      "text": "\"Incluso si 10 toneladas pueden ser una figura optimista...  no dejaría de ser un prospecto fascinante para nosotros, ya veo...  Nosotros estuvimos tratando de formar una alianza junto con los hermanos para deshacernos de esta extraña llamada {f:5:Beatrice}.\"",
+      "text": "\"Incluso si 10 toneladas pueden ser una cifra optimista...  no dejaría de ser un prospecto fascinante para nosotros, ya veo...  Nosotros estuvimos tratando de formar una alianza junto con los hermanos para deshacernos de esta extraña llamada {f:5:Beatrice}.\"",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -12014,13 +12014,13 @@
         },
         {
           "index": 1,
-          "text": " se les pagara suficiente dinero para satisfacerles, ellos felizmente aceptarían a {f:5:Beatrice} como la próxima líder.",
+          "text": " se les pagara suficiente dinero para satisfacerlos, ellos felizmente aceptarían a {f:5:Beatrice} como la próxima líder.",
           "inline_tags": [
             "{f:5:Beatrice}"
           ]
         }
       ],
-      "text": "Si a los tres hermanos menores, que nunca habían tenido nada que ver con la herencia,  se les pagara suficiente dinero para satisfacerles, ellos felizmente aceptarían a {f:5:Beatrice} como la próxima líder.",
+      "text": "Si a los tres hermanos menores, que nunca habían tenido nada que ver con la herencia,  se les pagara suficiente dinero para satisfacerlos, ellos felizmente aceptarían a {f:5:Beatrice} como la próxima líder.",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -12050,11 +12050,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Y así se quitaría todos los obstáculos para obtener el liderazgo, con la excepción de Krauss.",
+          "text": "Y así se eliminarían todos los obstáculos para obtener el liderazgo, con la excepción de Krauss.",
           "inline_tags": []
         }
       ],
-      "text": "Y así se quitaría todos los obstáculos para obtener el liderazgo, con la excepción de Krauss.",
+      "text": "Y así se eliminarían todos los obstáculos para obtener el liderazgo, con la excepción de Krauss.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -12120,13 +12120,13 @@
         },
         {
           "index": 1,
-          "text": "{n}... Fanfarroneó frente a sus hermanos, pero por dentro, él estaba pensando que podría estar bien entrar en negociaciones dependiendo la suma de dinero involucrada.",
+          "text": "{n}... Fanfarroneó frente a sus hermanos, pero por dentro, él estaba pensando que podría estar bien entrar en negociaciones dependiendo de la suma de dinero involucrada.",
           "inline_tags": [
             "{n}"
           ]
         }
       ],
-      "text": "Él trataba de lucir fuerte, pero la situación financiera y política de Krauss era extremadamente débil. {n}... Fanfarroneó frente a sus hermanos, pero por dentro, él estaba pensando que podría estar bien entrar en negociaciones dependiendo la suma de dinero involucrada.",
+      "text": "Él trataba de lucir fuerte, pero la situación financiera y política de Krauss era extremadamente débil. {n}... Fanfarroneó frente a sus hermanos, pero por dentro, él estaba pensando que podría estar bien entrar en negociaciones dependiendo de la suma de dinero involucrada.",
       "inline_tags": [
         "{n}"
       ],
@@ -12188,11 +12188,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Por lo tanto, cuando Kinzo muera y la herencia fuese distribuida, Krauss tendría que responder por eso.",
+          "text": "Por lo tanto, cuando Kinzo muriera y la herencia fuese distribuida, Krauss tendría que responder por eso.",
           "inline_tags": []
         }
       ],
-      "text": "Por lo tanto, cuando Kinzo muera y la herencia fuese distribuida, Krauss tendría que responder por eso.",
+      "text": "Por lo tanto, cuando Kinzo muriera y la herencia fuese distribuida, Krauss tendría que responder por eso.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -12326,11 +12326,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Para este momento, cada uno tiene su propia familia, su propia fortuna, y sus propias vidas.",
+          "text": "Para este momento, cada uno tiene su propia familia, su propia fortuna y su propia vida.",
           "inline_tags": []
         }
       ],
-      "text": "Para este momento, cada uno tiene su propia familia, su propia fortuna, y sus propias vidas.",
+      "text": "Para este momento, cada uno tiene su propia familia, su propia fortuna y su propia vida.",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -12555,13 +12555,13 @@
       "segments": [
         {
           "index": 0,
-          "text": "En otras palabras, esto es menos que un juego y más como la declaración de victoria de {f:5:Beatrice}...",
+          "text": "En otras palabras, esto, más que un juego, parece la declaración de victoria de {f:5:Beatrice}...",
           "inline_tags": [
             "{f:5:Beatrice}"
           ]
         }
       ],
-      "text": "En otras palabras, esto es menos que un juego y más como la declaración de victoria de {f:5:Beatrice}...",
+      "text": "En otras palabras, esto, más que un juego, parece la declaración de victoria de {f:5:Beatrice}...",
       "inline_tags": [
         "{f:5:Beatrice}"
       ],
@@ -12660,7 +12660,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "Y aun así, ha pasado por todos estos problemas, diciéndole a los hermanos que traten de resolver el epitafio.",
+          "text": "Y aun así, ha pasado por todos estos problemas, diciéndoles a los hermanos que traten de resolver el epitafio.",
           "inline_tags": []
         },
         {
@@ -12669,7 +12669,7 @@
           "inline_tags": []
         }
       ],
-      "text": "Y aun así, ha pasado por todos estos problemas, diciéndole a los hermanos que traten de resolver el epitafio.  ¿Para qué tuvo ella que preparar este \"nuevo juego\" accediendo a entregar todo el oro a la persona que resolviese el epitafio?",
+      "text": "Y aun así, ha pasado por todos estos problemas, diciéndoles a los hermanos que traten de resolver el epitafio.  ¿Para qué tuvo ella que preparar este \"nuevo juego\" accediendo a entregar todo el oro a la persona que resolviese el epitafio?",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -12921,16 +12921,16 @@
         },
         {
           "index": 1,
-          "text": " El interrogador unió a cuatro familiares de sangre que, si tratasen frenéticamente de trabajar juntos y evadir que esos bienes les fuesen robados,",
+          "text": " El interrogador unió a cuatro familiares de sangre que, si tratasen frenéticamente de trabajar juntos y evitar que esos bienes les fuesen robados,",
           "inline_tags": []
         },
         {
           "index": 2,
-          "text": " pueden llegar de casualidad a la respuesta del enigma.\"",
+          "text": " podrían llegar de casualidad a la respuesta del enigma.\"",
           "inline_tags": []
         }
       ],
-      "text": "\"Después de todo, tenemos aquí a cuatro de los hijos de sangre de padre, ¿cierto?  El interrogador unió a cuatro familiares de sangre que, si tratasen frenéticamente de trabajar juntos y evadir que esos bienes les fuesen robados,  pueden llegar de casualidad a la respuesta del enigma.\"",
+      "text": "\"Después de todo, tenemos aquí a cuatro de los hijos de sangre de padre, ¿cierto?  El interrogador unió a cuatro familiares de sangre que, si tratasen frenéticamente de trabajar juntos y evitar que esos bienes les fuesen robados,  podrían llegar de casualidad a la respuesta del enigma.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -13071,7 +13071,7 @@
         },
         {
           "index": 1,
-          "text": " pero si esa era su única meta, ¿por qué tomaría ese riesgo, por mas pequeño que pudiese ser?...",
+          "text": " pero si esa era su única meta, ¿por qué tomaría ese riesgo, por más pequeño que pudiese ser?...",
           "inline_tags": []
         },
         {
@@ -13080,7 +13080,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"... Por supuesto, pudo haber tenido el objetivo de separar la alianza de los hermanos,  pero si esa era su única meta, ¿por qué tomaría ese riesgo, por mas pequeño que pudiese ser?...  Creo que eso es imprudente.\"",
+      "text": "\"... Por supuesto, pudo haber tenido el objetivo de separar la alianza de los hermanos,  pero si esa era su única meta, ¿por qué tomaría ese riesgo, por más pequeño que pudiese ser?...  Creo que eso es imprudente.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -13417,7 +13417,7 @@
       "segments": [
         {
           "index": 0,
-          "text": "\"Ella está tratando de subir la balanza al darnos ventaja, mirándonos con desprecio, como si no hubiera manera que pudiéramos resolver tan difícil epitafio...",
+          "text": "\"Ella está tratando de subir la balanza al darnos ventaja, mirándonos con desprecio, como si no hubiera manera de que pudiéramos resolver tan difícil epitafio...",
           "inline_tags": []
         },
         {
@@ -13426,7 +13426,7 @@
           "inline_tags": []
         }
       ],
-      "text": "\"Ella está tratando de subir la balanza al darnos ventaja, mirándonos con desprecio, como si no hubiera manera que pudiéramos resolver tan difícil epitafio...  Incluso podría ser posible, aunque sorprendente, que el epitafio no haya sido escrito por padre, sino por ella.\"",
+      "text": "\"Ella está tratando de subir la balanza al darnos ventaja, mirándonos con desprecio, como si no hubiera manera de que pudiéramos resolver tan difícil epitafio...  Incluso podría ser posible, aunque sorprendente, que el epitafio no haya sido escrito por padre, sino por ella.\"",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -13589,11 +13589,11 @@
       "segments": [
         {
           "index": 0,
-          "text": "Lo resolveré yo misma, y entonces probaré que soy la única adecuada para suceder a la familia Ushiromiya...",
+          "text": "Lo resolveré yo misma, y entonces probaré que soy la única adecuada para suceder al líder de la familia Ushiromiya...",
           "inline_tags": []
         }
       ],
-      "text": "Lo resolveré yo misma, y entonces probaré que soy la única adecuada para suceder a la familia Ushiromiya...",
+      "text": "Lo resolveré yo misma, y entonces probaré que soy la única adecuada para suceder al líder de la familia Ushiromiya...",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,

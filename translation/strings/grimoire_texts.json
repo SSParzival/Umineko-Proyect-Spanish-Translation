@@ -12,7 +12,7 @@
     {
       "id": "stralias.r_grim1_1",
       "kind": "stralias",
-      "line_number": 543939,
+      "line_number": 543940,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -38,7 +38,7 @@
     {
       "id": "stralias.r_grim1_2",
       "kind": "stralias",
-      "line_number": 543940,
+      "line_number": 543941,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -64,7 +64,7 @@
     {
       "id": "stralias.r_grim1_3",
       "kind": "stralias",
-      "line_number": 543941,
+      "line_number": 543942,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -76,7 +76,7 @@
       "sprite_prefix": ":s;#C7C7C7#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:13:{fit}{w:700:}Carácteres Chinos (kanji)}",
+      "text": "{p:13:{fit}{w:700:}Caracteres chinos (kanji)}",
       "inline_tags": [
         "{fit}",
         "{w:700:}"
@@ -90,7 +90,7 @@
     {
       "id": "stralias.r_grim1_4",
       "kind": "stralias",
-      "line_number": 543942,
+      "line_number": 543943,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -116,7 +116,7 @@
     {
       "id": "stralias.r_grim1_5",
       "kind": "stralias",
-      "line_number": 543943,
+      "line_number": 543944,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -142,7 +142,7 @@
     {
       "id": "stralias.r_grim1_6",
       "kind": "stralias",
-      "line_number": 543944,
+      "line_number": 543945,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -168,7 +168,7 @@
     {
       "id": "stralias.r_grim1_7",
       "kind": "stralias",
-      "line_number": 543945,
+      "line_number": 543946,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -194,7 +194,7 @@
     {
       "id": "stralias.r_grim1_8",
       "kind": "stralias",
-      "line_number": 543946,
+      "line_number": 543947,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -220,7 +220,7 @@
     {
       "id": "stralias.r_grim1_9",
       "kind": "stralias",
-      "line_number": 543947,
+      "line_number": 543948,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -232,7 +232,7 @@
       "sprite_prefix": ":s;#C7C7C7#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:13:{fit}{w:700:}Números Japoneses grandes}",
+      "text": "{p:13:{fit}{w:700:}Números japoneses grandes}",
       "inline_tags": [
         "{fit}",
         "{w:700:}"
@@ -246,7 +246,7 @@
     {
       "id": "stralias.r_grim1_10",
       "kind": "stralias",
-      "line_number": 543948,
+      "line_number": 543949,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -272,7 +272,7 @@
     {
       "id": "stralias.r_grim2_1",
       "kind": "stralias",
-      "line_number": 543951,
+      "line_number": 543952,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -298,7 +298,7 @@
     {
       "id": "stralias.r_grim2_2",
       "kind": "stralias",
-      "line_number": 543952,
+      "line_number": 543953,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -324,7 +324,7 @@
     {
       "id": "stralias.r_grim2_3",
       "kind": "stralias",
-      "line_number": 543953,
+      "line_number": 543954,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -350,7 +350,7 @@
     {
       "id": "stralias.r_grim2_4",
       "kind": "stralias",
-      "line_number": 543954,
+      "line_number": 543955,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -376,7 +376,7 @@
     {
       "id": "stralias.r_grim2_5",
       "kind": "stralias",
-      "line_number": 543955,
+      "line_number": 543956,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -399,7 +399,7 @@
     {
       "id": "stralias.r_grim2_6",
       "kind": "stralias",
-      "line_number": 543956,
+      "line_number": 543957,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -422,7 +422,7 @@
     {
       "id": "stralias.r_grim2_7",
       "kind": "stralias",
-      "line_number": 543957,
+      "line_number": 543958,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -445,7 +445,7 @@
     {
       "id": "stralias.r_grim2_8",
       "kind": "stralias",
-      "line_number": 543958,
+      "line_number": 543959,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -468,7 +468,7 @@
     {
       "id": "stralias.r_grim2_9",
       "kind": "stralias",
-      "line_number": 543959,
+      "line_number": 543960,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -491,7 +491,7 @@
     {
       "id": "stralias.r_grim2_10",
       "kind": "stralias",
-      "line_number": 543960,
+      "line_number": 543961,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -514,7 +514,7 @@
     {
       "id": "stralias.r_grim3_1",
       "kind": "stralias",
-      "line_number": 543963,
+      "line_number": 543964,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -540,7 +540,7 @@
     {
       "id": "stralias.r_grim3_2",
       "kind": "stralias",
-      "line_number": 543964,
+      "line_number": 543965,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -566,7 +566,7 @@
     {
       "id": "stralias.r_grim3_3",
       "kind": "stralias",
-      "line_number": 543965,
+      "line_number": 543966,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -592,7 +592,7 @@
     {
       "id": "stralias.r_grim3_4",
       "kind": "stralias",
-      "line_number": 543966,
+      "line_number": 543967,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -618,7 +618,7 @@
     {
       "id": "stralias.r_grim3_5",
       "kind": "stralias",
-      "line_number": 543967,
+      "line_number": 543968,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -641,7 +641,7 @@
     {
       "id": "stralias.r_grim3_6",
       "kind": "stralias",
-      "line_number": 543968,
+      "line_number": 543969,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -664,7 +664,7 @@
     {
       "id": "stralias.r_grim3_7",
       "kind": "stralias",
-      "line_number": 543969,
+      "line_number": 543970,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -687,7 +687,7 @@
     {
       "id": "stralias.r_grim3_8",
       "kind": "stralias",
-      "line_number": 543970,
+      "line_number": 543971,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -710,7 +710,7 @@
     {
       "id": "stralias.r_grim3_9",
       "kind": "stralias",
-      "line_number": 543971,
+      "line_number": 543972,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -733,7 +733,7 @@
     {
       "id": "stralias.r_grim3_10",
       "kind": "stralias",
-      "line_number": 543972,
+      "line_number": 543973,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -756,7 +756,7 @@
     {
       "id": "stralias.r_grim4_1",
       "kind": "stralias",
-      "line_number": 543975,
+      "line_number": 543976,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -782,7 +782,7 @@
     {
       "id": "stralias.r_grim4_2",
       "kind": "stralias",
-      "line_number": 543976,
+      "line_number": 543977,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -808,7 +808,7 @@
     {
       "id": "stralias.r_grim4_3",
       "kind": "stralias",
-      "line_number": 543977,
+      "line_number": 543978,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -834,7 +834,7 @@
     {
       "id": "stralias.r_grim4_4",
       "kind": "stralias",
-      "line_number": 543978,
+      "line_number": 543979,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -860,7 +860,7 @@
     {
       "id": "stralias.r_grim4_5",
       "kind": "stralias",
-      "line_number": 543979,
+      "line_number": 543980,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -886,7 +886,7 @@
     {
       "id": "stralias.r_grim4_6",
       "kind": "stralias",
-      "line_number": 543980,
+      "line_number": 543981,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -912,7 +912,7 @@
     {
       "id": "stralias.r_grim4_7",
       "kind": "stralias",
-      "line_number": 543981,
+      "line_number": 543982,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -938,7 +938,7 @@
     {
       "id": "stralias.r_grim4_8",
       "kind": "stralias",
-      "line_number": 543982,
+      "line_number": 543983,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -964,7 +964,7 @@
     {
       "id": "stralias.r_grim4_9",
       "kind": "stralias",
-      "line_number": 543983,
+      "line_number": 543984,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -990,7 +990,7 @@
     {
       "id": "stralias.r_grim4_10",
       "kind": "stralias",
-      "line_number": 543984,
+      "line_number": 543985,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1013,7 +1013,7 @@
     {
       "id": "stralias.r_grim5_1",
       "kind": "stralias",
-      "line_number": 543987,
+      "line_number": 543988,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1039,7 +1039,7 @@
     {
       "id": "stralias.r_grim5_2",
       "kind": "stralias",
-      "line_number": 543988,
+      "line_number": 543989,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1065,7 +1065,7 @@
     {
       "id": "stralias.r_grim5_3",
       "kind": "stralias",
-      "line_number": 543989,
+      "line_number": 543990,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1091,7 +1091,7 @@
     {
       "id": "stralias.r_grim5_4",
       "kind": "stralias",
-      "line_number": 543990,
+      "line_number": 543991,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1117,7 +1117,7 @@
     {
       "id": "stralias.r_grim5_5",
       "kind": "stralias",
-      "line_number": 543991,
+      "line_number": 543992,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1143,7 +1143,7 @@
     {
       "id": "stralias.r_grim5_6",
       "kind": "stralias",
-      "line_number": 543992,
+      "line_number": 543993,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1166,7 +1166,7 @@
     {
       "id": "stralias.r_grim5_7",
       "kind": "stralias",
-      "line_number": 543993,
+      "line_number": 543994,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1189,7 +1189,7 @@
     {
       "id": "stralias.r_grim5_8",
       "kind": "stralias",
-      "line_number": 543994,
+      "line_number": 543995,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1212,7 +1212,7 @@
     {
       "id": "stralias.r_grim5_9",
       "kind": "stralias",
-      "line_number": 543995,
+      "line_number": 543996,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1235,7 +1235,7 @@
     {
       "id": "stralias.r_grim5_10",
       "kind": "stralias",
-      "line_number": 543996,
+      "line_number": 543997,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1258,7 +1258,7 @@
     {
       "id": "stralias.r_grim6_1",
       "kind": "stralias",
-      "line_number": 543999,
+      "line_number": 544000,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1284,7 +1284,7 @@
     {
       "id": "stralias.r_grim6_2",
       "kind": "stralias",
-      "line_number": 544000,
+      "line_number": 544001,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1310,7 +1310,7 @@
     {
       "id": "stralias.r_grim6_3",
       "kind": "stralias",
-      "line_number": 544001,
+      "line_number": 544002,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1333,7 +1333,7 @@
     {
       "id": "stralias.r_grim6_4",
       "kind": "stralias",
-      "line_number": 544002,
+      "line_number": 544003,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1356,7 +1356,7 @@
     {
       "id": "stralias.r_grim6_5",
       "kind": "stralias",
-      "line_number": 544003,
+      "line_number": 544004,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1379,7 +1379,7 @@
     {
       "id": "stralias.r_grim6_6",
       "kind": "stralias",
-      "line_number": 544004,
+      "line_number": 544005,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1402,7 +1402,7 @@
     {
       "id": "stralias.r_grim6_7",
       "kind": "stralias",
-      "line_number": 544005,
+      "line_number": 544006,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1425,7 +1425,7 @@
     {
       "id": "stralias.r_grim6_8",
       "kind": "stralias",
-      "line_number": 544006,
+      "line_number": 544007,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1448,7 +1448,7 @@
     {
       "id": "stralias.r_grim6_9",
       "kind": "stralias",
-      "line_number": 544007,
+      "line_number": 544008,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1471,7 +1471,7 @@
     {
       "id": "stralias.r_grim6_10",
       "kind": "stralias",
-      "line_number": 544008,
+      "line_number": 544009,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1494,7 +1494,7 @@
     {
       "id": "stralias.r_grim7_1",
       "kind": "stralias",
-      "line_number": 544011,
+      "line_number": 544012,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1520,7 +1520,7 @@
     {
       "id": "stralias.r_grim7_2",
       "kind": "stralias",
-      "line_number": 544012,
+      "line_number": 544013,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1546,7 +1546,7 @@
     {
       "id": "stralias.r_grim7_3",
       "kind": "stralias",
-      "line_number": 544013,
+      "line_number": 544014,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1569,7 +1569,7 @@
     {
       "id": "stralias.r_grim7_4",
       "kind": "stralias",
-      "line_number": 544014,
+      "line_number": 544015,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1592,7 +1592,7 @@
     {
       "id": "stralias.r_grim7_5",
       "kind": "stralias",
-      "line_number": 544015,
+      "line_number": 544016,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1615,7 +1615,7 @@
     {
       "id": "stralias.r_grim7_6",
       "kind": "stralias",
-      "line_number": 544016,
+      "line_number": 544017,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1638,7 +1638,7 @@
     {
       "id": "stralias.r_grim7_7",
       "kind": "stralias",
-      "line_number": 544017,
+      "line_number": 544018,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1661,7 +1661,7 @@
     {
       "id": "stralias.r_grim7_8",
       "kind": "stralias",
-      "line_number": 544018,
+      "line_number": 544019,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1684,7 +1684,7 @@
     {
       "id": "stralias.r_grim7_9",
       "kind": "stralias",
-      "line_number": 544019,
+      "line_number": 544020,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1707,7 +1707,7 @@
     {
       "id": "stralias.r_grim7_10",
       "kind": "stralias",
-      "line_number": 544020,
+      "line_number": 544021,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1730,7 +1730,7 @@
     {
       "id": "stralias.r_grim8_1",
       "kind": "stralias",
-      "line_number": 544023,
+      "line_number": 544024,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1756,7 +1756,7 @@
     {
       "id": "stralias.r_grim8_2",
       "kind": "stralias",
-      "line_number": 544024,
+      "line_number": 544025,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1782,7 +1782,7 @@
     {
       "id": "stralias.r_grim8_3",
       "kind": "stralias",
-      "line_number": 544025,
+      "line_number": 544026,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1805,7 +1805,7 @@
     {
       "id": "stralias.r_grim8_4",
       "kind": "stralias",
-      "line_number": 544026,
+      "line_number": 544027,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1828,7 +1828,7 @@
     {
       "id": "stralias.r_grim8_5",
       "kind": "stralias",
-      "line_number": 544027,
+      "line_number": 544028,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1851,7 +1851,7 @@
     {
       "id": "stralias.r_grim8_6",
       "kind": "stralias",
-      "line_number": 544028,
+      "line_number": 544029,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1874,7 +1874,7 @@
     {
       "id": "stralias.r_grim8_7",
       "kind": "stralias",
-      "line_number": 544029,
+      "line_number": 544030,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1897,7 +1897,7 @@
     {
       "id": "stralias.r_grim8_8",
       "kind": "stralias",
-      "line_number": 544030,
+      "line_number": 544031,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1920,7 +1920,7 @@
     {
       "id": "stralias.r_grim8_9",
       "kind": "stralias",
-      "line_number": 544031,
+      "line_number": 544032,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1943,7 +1943,7 @@
     {
       "id": "stralias.r_grim8_10",
       "kind": "stralias",
-      "line_number": 544032,
+      "line_number": 544033,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1966,7 +1966,7 @@
     {
       "id": "stralias.grim_1_1_1",
       "kind": "stralias",
-      "line_number": 544231,
+      "line_number": 544232,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1978,7 +1978,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:El Japonés tiene sufijos llamados “honoríficos”, los cuales se agregan a los nombres de las personas para mostrar respeto y transmitir otros matices de la relación entre el hablante y la persona nombrada. Algunos de ellos, como {i:sensei}, pueden (y deben) traducirse dependiendo del contexto en que se usan, como “doctor”, “profesor”, “maestra”, u otros términos semejantes. Otros no pueden ser traducidos con consistencia, por lo que se dejan como estaban originalmente. Este último tipo incluye:{n}{n}{i:san}: término neutro que muestra respeto y cortesía. {n}No honorífico: demuestra una relación muy cercana, como podrían ser buenos amigos, familiares o amantes. {n}{i:sama}: demuestra un alto nivel de respeto. {n}{i:kun}: demuestra una relación amistosa, generalmente se usa para referirse a un hombre joven o para mostrar respeto a un subordinado. {n}{i:chan}: enfatiza la feminidad, la ternura o la infancia. {n}{n}Para más detalles, busque en Wikipedia, “Honoríficos japoneses”.}",
+      "text": "{p:5:El japonés tiene sufijos llamados “honoríficos”, los cuales se agregan a los nombres de las personas para mostrar respeto y transmitir otros matices de la relación entre el hablante y la persona nombrada. Algunos de ellos, como {i:sensei}, pueden (y deben) traducirse dependiendo del contexto en que se usan, como “doctor”, “profesor”, “maestra” u otros términos semejantes. Otros no pueden ser traducidos con consistencia, por lo que se dejan como estaban originalmente. Este último tipo incluye:{n}{n}{i:san}: término neutro que muestra respeto y cortesía. {n}No honorífico: demuestra una relación muy cercana, como la que puede haber entre buenos amigos, familiares o amantes. {n}{i:sama}: demuestra un alto nivel de respeto. {n}{i:kun}: demuestra una relación amistosa. Generalmente se usa para referirse a un hombre joven o para mostrar respeto a un subordinado. {n}{i:chan}: enfatiza la feminidad, la ternura o la infancia. {n}{n}Para más detalles, busque en Wikipedia “Honoríficos japoneses”.}",
       "inline_tags": [
         "{i:sensei}",
         "{n}",
@@ -2003,7 +2003,7 @@
     {
       "id": "stralias.grim_1_2_1",
       "kind": "stralias",
-      "line_number": 544232,
+      "line_number": 544233,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2015,7 +2015,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Los siguientes términos familiares son usados en sus formas originales. En ocasiones son usados por sí solos, sin ser vinculados a ningún nombre en particular.{n}{n}{i:(o)nii‐(san, chan...)}: hermano mayor, o un jovencito.{n}{i:(o)nee‐(san, chan...)}: hermana mayor, o jovencita.{n}{i:aniki}: “hermano”; hermano mayor o hombre mayor al hablante.{n}{i:aneki}: “hermana”; hermana mayor o mujer mayor al hablante.{n}{n}Normalmente a los hermanos menores solo se les llama por su nombre.}",
+      "text": "{p:5:Los siguientes términos familiares son usados en sus formas originales. En ocasiones son usados por sí solos, sin ser vinculados a ningún nombre en particular.{n}{n}{i:(o)nii‐(san, chan...)}: hermano mayor o un jovencito.{n}{i:(o)nee‐(san, chan...)}: hermana mayor o jovencita.{n}{i:aniki}: “hermano”; hermano mayor u hombre mayor que el hablante.{n}{i:aneki}: “hermana”; hermana mayor o mujer mayor que el hablante.{n}{n}Normalmente a los hermanos menores solo se les llama por su nombre.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -2038,7 +2038,7 @@
     {
       "id": "stralias.grim_1_3_1",
       "kind": "stralias",
-      "line_number": 544233,
+      "line_number": 544234,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2050,7 +2050,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Además de sus propios dos alfabetos, el Japonés también hace uso de los carácteres Chinos, los cuales se llaman {i:kanji}. Cada kanji tiene varios “significados” asociados a él, y se pueden juntar varios kanjis para formar diferentes palabras.{n} Muchos kanjis pueden ser pronunciados o “leídos” de diferentes maneras, y usualmente solo una de esas lecturas es correcta para una palabra en particular.{n}Por ejemplo, “Tokio” ({p:4:東京}) tiene los kanjis {p:4:東} ({f:5:este}, tou) y {p:4:京} ({f:5:capital}, kyou). {p:4:東} también puede leerse como “higashi”, pero “Higashikyou” no tendría ningún significado; la palabra {p:4:東京} debe leerse como “tou‐kyou”.{n}{n}No obstante, en ocasiones, la lecturas de los kanjis debe ignorarse, ya que la palabra tiene una pronunciación única o especial.{n}{n}Por ejemplo, el nombre de Battler es {p:4:戦人}.{n}{p:4:戦} significa {f:5:batalla} y sus lecturas son {i:sen}, {i:ikusa}, y {i:tataka(u)}.{n}{p:4:人} significa {f:5:persona} y sus lecturas son {i:jin}, {i:nin}, {i:hito}, {i:ri}, y {i:to}.{n}Cualquier persona que se encontrara un nombre tan único como {p:4:戦人} probablemente trataría de leerlo como “Sento”. ¡Nadie podría suponer que se llama “Battler”!{n}Y no solo la lectura de su nombre es imposible de suponer, si no que también es una palabra en inglés, y no suena para nada como un nombre japonés.}",
+      "text": "{p:5:Además de sus propios dos alfabetos, el japonés también hace uso de los caracteres chinos, los cuales se llaman {i:kanji}. Cada kanji tiene varios “significados” asociados a él, y se pueden juntar varios kanjis para formar diferentes palabras.{n}Muchos kanjis pueden ser pronunciados o “leídos” de diferentes maneras, y usualmente solo una de esas lecturas es correcta para una palabra en particular.{n}Por ejemplo, “Tokio” ({p:4:東京}) tiene los kanjis {p:4:東} ({f:5:este}, tou) y {p:4:京} ({f:5:capital}, kyou). {p:4:東} también puede leerse como “higashi”, pero “Higashikyou” no tendría ningún significado; la palabra {p:4:東京} debe leerse como “tou‐kyou”.{n}{n}No obstante, en ocasiones, las lecturas de los kanjis deben ignorarse, ya que la palabra tiene una pronunciación única o especial.{n}{n}Por ejemplo, el nombre de Battler es {p:4:戦人}.{n}{p:4:戦} significa {f:5:batalla} y sus lecturas son {i:sen}, {i:ikusa} y {i:tataka(u)}.{n}{p:4:人} significa {f:5:persona} y sus lecturas son {i:jin}, {i:nin}, {i:hito}, {i:ri} y {i:to}.{n}Cualquier persona que se encontrara un nombre tan único como {p:4:戦人} probablemente trataría de leerlo como “Sento”. ¡Nadie podría suponer que se llama “Battler”!{n}Y no solo la lectura de su nombre es imposible de suponer, sino que también es una palabra en inglés, y no suena para nada como un nombre japonés.}",
       "inline_tags": [
         "{i:kanji}",
         "{n}",
@@ -2094,7 +2094,7 @@
     {
       "id": "stralias.grim_1_4_1",
       "kind": "stralias",
-      "line_number": 544234,
+      "line_number": 544235,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2106,7 +2106,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Derivado de “Namu Amida Butsu”, una oración budista; literalmente significa “Creo en el Amida Buddha”. También se le conoce como “nembutsu”.{n}En ocasiones se usa sus formas acortadas “nanmaida” o “namunamu”, es recitada para expresar devoción a Buddha.{n}Luego de la muerte de un conocido, este sutra es recitado para expresar agradecimiento y para reconocer que el fallecido ha sido aceptado en la Tierra Pura de Amida (el paraíso).{n}{n}La mayor parte de los funerales japoneses son conducidos como ceremonias Budistas, y la cultura japonesa está repleta de rituales y religiones personalizadas, pero es común participar en esas tradiciones sin importar si no compartes las mismas creencias religiosas. El país es mayormente secular.}",
+      "text": "{p:5:Derivado de “Namu Amida Butsu”, una oración budista; literalmente significa “Creo en el Amida Buddha”. También se le conoce como “nembutsu”.{n}En ocasiones se usan sus formas acortadas “nanmaida” o “namunamu”. Se recita para expresar devoción a Buddha.{n}Luego de la muerte de un conocido, este sutra es recitado para expresar agradecimiento y para reconocer que el fallecido ha sido aceptado en la Tierra Pura de Amida (el paraíso).{n}{n}La mayor parte de los funerales japoneses son conducidos como ceremonias budistas, y la cultura japonesa está repleta de rituales y religiones personalizadas, pero es común participar en esas tradiciones sin importar si no compartes las mismas creencias religiosas. El país es mayormente secular.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -2122,7 +2122,7 @@
     {
       "id": "stralias.grim_1_5_1",
       "kind": "stralias",
-      "line_number": 544235,
+      "line_number": 544236,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2134,7 +2134,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:En el japonés, tradicionalmente (o quizás estereotípicamente) hombres y mujeres hablan de forma diferente, y está diferencia es mucho más grande de lo que puede encontrarse en el español. {n}{n}Jessica habla de forma masculina, es decir, de forma contundente, casual y asertiva. {n}En japonés, esto es bastante evidente en cada una de sus líneas, ya que usa partículas asertivas que son tradicionalmente “masculinas” como {p:4:ぜ} ({i:ze}), como jergas y abreviaturas casuales. Esto no puede traducirse correctamente al español en todas las situaciones.}",
+      "text": "{p:5:En el japonés, tradicionalmente (o quizás estereotípicamente) hombres y mujeres hablan de forma diferente, y esta diferencia es mucho más grande de lo que puede encontrarse en el español. {n}{n}Jessica habla de forma masculina, es decir, de forma contundente, casual y asertiva. {n}En japonés, esto es bastante evidente en cada una de sus líneas, ya que usa partículas asertivas que son tradicionalmente “masculinas” como {p:4:ぜ} ({i:ze}), así como jergas y abreviaturas casuales. Esto no puede traducirse correctamente al español en todas las situaciones.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -2151,7 +2151,7 @@
     {
       "id": "stralias.grim_1_6_1",
       "kind": "stralias",
-      "line_number": 544236,
+      "line_number": 544237,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2163,7 +2163,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Un torii es una entrada ceremonial a un santuario sintoísta. Generalmente es rojo y tiene una forma cuadrada muy prominente y fácilmente reconocible ({f:0:{d:30:⛩}}), está formado por dos pilares verticales o ligeramente inclinados hacia adentro, los cuales están unidos por dos barras horizontales alargadas, una coronando los pilares y la otra justo debajo. A veces se utilizan muchos torii en serie a lo largo de un camino.}",
+      "text": "{p:5:Un torii es una entrada ceremonial a un santuario sintoísta. Generalmente es rojo y tiene una forma cuadrada muy prominente y fácilmente reconocible ({f:0:{d:30:⛩}}). Está formado por dos pilares verticales o ligeramente inclinados hacia adentro, los cuales están unidos por dos barras horizontales alargadas, una coronando los pilares y la otra justo debajo. A veces se utilizan muchos torii en serie a lo largo de un camino.}",
       "inline_tags": [
         "{d:30:⛩}"
       ],
@@ -2176,7 +2176,7 @@
     {
       "id": "stralias.grim_1_7_1",
       "kind": "stralias",
-      "line_number": 544237,
+      "line_number": 544238,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2188,7 +2188,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:En japonés, María habla de sí misma en tercera persona en lugar de usar “yo”. Esto es llamado “ileísmo”, y es común entre los niños japoneses. Suena infantil y lindo en japonés, y puede ser usado por jóvenes señoritas para replicar el mismo efecto. {n}{n}Incluso el resto de personajes tienen diferentes maneras de referirse a sí mismos, ya que el japonés tiene más de una forma de decir “yo”. {n}Kinzo, Nanjo, Eva, Jessica, y muchos otros personajes usan {i:watashi}, que es una forma neutral de decir “yo”.{n}Battler usa {i:ore}, que es una forma masculina, acertiva y muy casual de decirlo. {n}George usa {i:boku}, que da un aire juvenil, casual y humilde.{n}Hideyoshi usa {i:washi}, que va acorde a su extraño acento y que lo hace sonar más viejo. {n}Del mismo modo, hay muchas otras formas de decirlo. {n}{n}No obstante, no siempre escucharás que usen esas palabras, del mismo modo que no siempre escucharás a María usar su propio nombre, ya que al igual que en el español, en el japonés palabras como “yo”, “tú”, “eso”, y similares son omitidas cuando es obvio de quién o de qué se está hablando.}",
+      "text": "{p:5:En japonés, María habla de sí misma en tercera persona en lugar de usar “yo”. Esto es llamado “ileísmo”, y es común entre los niños japoneses. Suena infantil y lindo en japonés, y puede ser usado por jóvenes señoritas para replicar el mismo efecto. {n}{n}Incluso el resto de personajes tienen diferentes maneras de referirse a sí mismos, ya que el japonés tiene más de una forma de decir “yo”. {n}Kinzo, Nanjo, Eva, Jessica y muchos otros personajes usan {i:watashi}, que es una forma neutral de decir “yo”.{n}Battler usa {i:ore}, que es una forma masculina, asertiva y muy casual de decirlo. {n}George usa {i:boku}, que da un aire juvenil, casual y humilde.{n}Hideyoshi usa {i:washi}, que va acorde a su extraño acento y que lo hace sonar más viejo. {n}Del mismo modo, hay muchas otras formas de decirlo. {n}{n}No obstante, no siempre escucharás que usen esas palabras, del mismo modo que no siempre escucharás a María usar su propio nombre, ya que, al igual que en español, en japonés palabras como “yo”, “tú”, “eso” y similares son omitidas cuando es obvio de quién o de qué se está hablando.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -2213,7 +2213,7 @@
     {
       "id": "stralias.grim_1_8_1",
       "kind": "stralias",
-      "line_number": 544238,
+      "line_number": 544239,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2225,7 +2225,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Un kotatsu es un híbrido entre tabla y manta, y es comunmente usado como una forma barata de mantener el calor durante el invierno.{n}Consiste en una tabla pequeña, diseñada para sentarse en el suelo, la cual tiene una fuente de calor integrada en la parte inferior del armazón. Se cubre con una manta gruesa para atrapar el calor, y encima de esta se coloca la tabla de una mesa.{n}La manta puede removerse para que el kotatsu pueda usarse como una mesa normal.}",
+      "text": "{p:5:Un kotatsu es un híbrido entre tabla y manta, y es comúnmente usado como una forma barata de mantener el calor durante el invierno.{n}Consiste en una tabla pequeña, diseñada para sentarse en el suelo, la cual tiene una fuente de calor integrada en la parte inferior del armazón. Se cubre con una manta gruesa para atrapar el calor, y encima de esta se coloca la tabla de una mesa.{n}La manta puede removerse para que el kotatsu pueda usarse como una mesa normal.}",
       "inline_tags": [
         "{n}",
         "{n}"
@@ -2239,7 +2239,7 @@
     {
       "id": "stralias.grim_1_9_1",
       "kind": "stralias",
-      "line_number": 544239,
+      "line_number": 544240,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2251,7 +2251,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:{p:4:阿僧祇} ({i:asougi}) y {p:4:那由他} ({i:nayuta}) son números japoneses antiguos que son muy grandes. En el japonés moderno los números de esta magnitud suelen expresarse con potencias de 10, justo como en los idiomas occidentales.{n}En la escala númerica corta, usada en el sistema inglés, los números se expresan mediante un sistema basado en los miles (mil ×1000 = millón, ×1000 = billón, ×1000 = trillón...), pero el japonés utiliza un sistema basado en los diezmiles, lo que puede hacer que la conversión entre ambos sea bastante confusa.{n}{n}Desde el 1 hasta nayuta, va:{n}{p:4:一}, {i:ichi}, 1 (uno){n}{p:4:万}, {i:man}, 10000 = 10⁴ (diez mil){n}{p:4:億}, {i:oku}, 10000² = 10⁸ (cien millones){n}{p:4:兆}, {i:chou}, 10000³ = 10¹² (un trillón){n}{p:4:京}, {i:kei}, 10000⁴ = 10¹⁶ (diez cuatrillones){n}{p:4:垓}, {i:gai}, 10000⁵ = 10²⁰ (cien quintillones){n}(A partir de aquí, los números no son de conocimiento común.){n}{p:4:𥝱}, {i:jo}, 10000⁶ = 10²⁴ (un septillón){n}{p:4:穣}, {i:jou}, 10000⁷ = 10²⁸ (diez octillones){n}{p:4:溝}, {i:kou}, 10000⁸ = 10³² (cien nonillones){n}{p:4:澗}, {i:kan}, 10000⁹ = 10³⁶ (un undecillón){n}{p:4:正}, {i:sei}, 10000¹⁰ = 10⁴⁰ (diez duodecillones){n}{p:4:載}, {i:sai}, 10000¹¹ = 10⁴⁴ (cien tredecilillones){n}{p:4:極}, {i:goku}, 10000¹² = 10⁴⁸ (un quindecillón){n}{p:4:恒河沙}, {i:gougasha}, 10000¹³ = 10⁵² (diez sexdecillones){n}{p:4:阿僧祇}, {i:asougi}, 10000¹⁴ = 10⁵⁶ (cien septecillones){n}{p:4:那由他}, {i:nayuta}, 10000¹⁵ = 10⁶⁰ (un novemdecillón){n}{n}¡Si multiplicas asougi y nayuta obtendras un número tan grande que ni siquiera tiene un nombre en el japonés!}",
+      "text": "{p:5:{p:4:阿僧祇} ({i:asougi}) y {p:4:那由他} ({i:nayuta}) son números japoneses antiguos que son muy grandes. En el japonés moderno los números de esta magnitud suelen expresarse con potencias de 10, justo como en los idiomas occidentales.{n}En la escala numérica corta, usada en el sistema inglés, los números se expresan mediante un sistema basado en los miles (mil ×1000 = millón, ×1000 = billón, ×1000 = trillón...), pero el japonés utiliza un sistema basado en grupos de diez mil, lo que puede hacer que la conversión entre ambos sea bastante confusa.{n}{n}Del 1 a nayuta:{n}{p:4:一}, {i:ichi}, 1 (uno){n}{p:4:万}, {i:man}, 10000 = 10⁴ (diez mil){n}{p:4:億}, {i:oku}, 10000² = 10⁸ (cien millones){n}{p:4:兆}, {i:chou}, 10000³ = 10¹² (un trillón){n}{p:4:京}, {i:kei}, 10000⁴ = 10¹⁶ (diez cuatrillones){n}{p:4:垓}, {i:gai}, 10000⁵ = 10²⁰ (cien quintillones){n}(A partir de aquí, los números no son de conocimiento común.){n}{p:4:𥝱}, {i:jo}, 10000⁶ = 10²⁴ (un septillón){n}{p:4:穣}, {i:jou}, 10000⁷ = 10²⁸ (diez octillones){n}{p:4:溝}, {i:kou}, 10000⁸ = 10³² (cien nonillones){n}{p:4:澗}, {i:kan}, 10000⁹ = 10³⁶ (un undecillón){n}{p:4:正}, {i:sei}, 10000¹⁰ = 10⁴⁰ (diez duodecillones){n}{p:4:載}, {i:sai}, 10000¹¹ = 10⁴⁴ (cien tredecillones){n}{p:4:極}, {i:goku}, 10000¹² = 10⁴⁸ (un quindecillón){n}{p:4:恒河沙}, {i:gougasha}, 10000¹³ = 10⁵² (diez sexdecillones){n}{p:4:阿僧祇}, {i:asougi}, 10000¹⁴ = 10⁵⁶ (cien septendecillones){n}{p:4:那由他}, {i:nayuta}, 10000¹⁵ = 10⁶⁰ (un novemdecillón){n}{n}¡Si multiplicas asougi y nayuta, obtendrás un número tan grande que ni siquiera tiene un nombre en japonés!}",
       "inline_tags": [
         "{p:4:阿僧祇}",
         "{i:asougi}",
@@ -2321,7 +2321,7 @@
     {
       "id": "stralias.grim_1_10_1",
       "kind": "stralias",
-      "line_number": 544240,
+      "line_number": 544241,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2350,7 +2350,7 @@
     {
       "id": "stralias.grim_2_1_1",
       "kind": "stralias",
-      "line_number": 544244,
+      "line_number": 544245,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2362,7 +2362,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:{p:4:正座} ({i:seiza}) es una forma tradicional japonesa de sentarse, utilizada en ocasiones formales en las que se exige respeto.{n}{n}Para sentarte en estilo seiza, tienes que arrodillarte en el suelo o sobre un cojín, con las piernas dobladas bajo los muslos, y sentarse sobre los talones, con la parte superior de los pies completamente plana contra el suelo, y los dedos gordos superpuestos.{n}{n}La posición puede ser bastante incómoda de mantener durante largos periodos de tiempo, especialmente para aquellos que no están acostumbrados a ella.}",
+      "text": "{p:5:{p:4:正座} ({i:seiza}) es una forma tradicional japonesa de sentarse, utilizada en ocasiones formales en las que se exige respeto.{n}{n}Para sentarte en estilo seiza, tienes que arrodillarte en el suelo o sobre un cojín, con las piernas dobladas bajo los muslos, y sentarte sobre los talones, con la parte superior de los pies completamente plana contra el suelo, y los dedos gordos superpuestos.{n}{n}La posición puede ser bastante incómoda de mantener durante largos periodos de tiempo, especialmente para aquellos que no están acostumbrados a ella.}",
       "inline_tags": [
         "{p:4:正座}",
         "{i:seiza}",
@@ -2380,7 +2380,7 @@
     {
       "id": "stralias.grim_2_2_1",
       "kind": "stralias",
-      "line_number": 544245,
+      "line_number": 544246,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2392,7 +2392,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:El color {p:4:青} ({i:ao}) en japonés tiene varios significados, incluyendo “pálido”, “fresco”, “joven”, “ingenuo”, y los colores “azul” y “verde”, en una palabra. El mar y el cielo son ao, el césped es ao, y también para la luz verde de un semáforo.{n}{n}Hoy en día, la lengua japonesa tiene la palabra nativa {i:midori} para el color verde, pero el uso de la palabra “ao” sigue siendo muy común, y este es el color que Shannon utiliza para referirse al mar.{n}{n}Kanon se pregunta si ella está usando “ao” para referirse a algo distinto al azul.}",
+      "text": "{p:5:El color {p:4:青} ({i:ao}) en japonés tiene varios significados, incluyendo “pálido”, “fresco”, “joven”, “ingenuo” y los colores “azul” y “verde”, en una palabra. El mar y el cielo son ao, el césped es ao y también lo es la luz verde de un semáforo.{n}{n}Hoy en día, la lengua japonesa tiene la palabra nativa {i:midori} para el color verde, pero el uso de la palabra “ao” sigue siendo muy común, y este es el color que Shannon utiliza para referirse al mar.{n}{n}Kanon se pregunta si ella está usando “ao” para referirse a algo distinto al azul.}",
       "inline_tags": [
         "{p:4:青}",
         "{i:ao}",
@@ -2411,7 +2411,7 @@
     {
       "id": "stralias.grim_2_3_1",
       "kind": "stralias",
-      "line_number": 544246,
+      "line_number": 544247,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2423,7 +2423,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:{i:Tsundora} es la palabra “tundra” convertida al lenguaje japonés. Se utiliza como juego de palabras y referencia para el término {i:tsundere}, que es un rasgo de personalidad muy conocido en las obras de ficción japonesas.{n}{n}{i:Tsundere} se compone de dos palabras, {i:tsuntsun} y {i:deredere}, que significan respectivamente “distante o malhumorado” y “cariñoso”.{n}Se utiliza para describir a los personajes que demuestran un comportamiento agresivo y/o frío (tsuntsun) pero luego se vuelven todo cariñosos (deredere) en algunas circunstancias.}",
+      "text": "{p:5:{i:Tsundora} es la palabra “tundra” convertida al lenguaje japonés. Se utiliza como juego de palabras y referencia para el término {i:tsundere}, que es un rasgo de personalidad muy conocido en las obras de ficción japonesas.{n}{n}{i:Tsundere} se compone de dos palabras, {i:tsuntsun} y {i:deredere}, que significan respectivamente “distante o malhumorado” y “cariñoso”.{n}Se utiliza para describir a los personajes que demuestran un comportamiento agresivo y/o frío (tsuntsun), pero luego se vuelven todo cariñosos (deredere) en algunas circunstancias.}",
       "inline_tags": [
         "{i:Tsundora}",
         "{i:tsundere}",
@@ -2443,7 +2443,7 @@
     {
       "id": "stralias.grim_2_4_1",
       "kind": "stralias",
-      "line_number": 544247,
+      "line_number": 544248,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2455,7 +2455,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:El pato y las cebollas verdes son los ingredientes principales de un guiso de pato, y esto dio lugar a la frase japonesa “un pato viene con cebollas verdes”, en la que un pato se acerca llevando su propio condimento, listo para ser comido.{n}Esto se refiere metafóricamente a una situación en la que una serie de coincidencias afortunadas te benefician a ti, o también, en la que una persona ingenua te entrega lo que querías sin ser consciente de la desventaja que supone para él mismo. {n}Tal vez sea por esto que a una “presa fácil” o a un “iluso” en términos de estafas se le suele llamar “pato” en japonés.}",
+      "text": "{p:5:El pato y las cebollas verdes son los ingredientes principales de un guiso de pato, y esto dio lugar a la frase japonesa “un pato viene con cebollas verdes”, en la que un pato se acerca llevando su propio condimento, listo para ser comido.{n}Esto se refiere metafóricamente a una situación en la que una serie de coincidencias afortunadas te benefician a ti o también a una en la que una persona ingenua te entrega lo que querías sin ser consciente de la desventaja que supone para ella misma. {n}Tal vez sea por esto que a una “presa fácil” o a un “iluso” en términos de estafas se le suele llamar “pato” en japonés.}",
       "inline_tags": [
         "{n}",
         "{n}"
@@ -2469,7 +2469,7 @@
     {
       "id": "stralias.grim_2_5_1",
       "kind": "stralias",
-      "line_number": 544248,
+      "line_number": 544249,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2492,7 +2492,7 @@
     {
       "id": "stralias.grim_2_6_1",
       "kind": "stralias",
-      "line_number": 544249,
+      "line_number": 544250,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2515,7 +2515,7 @@
     {
       "id": "stralias.grim_2_7_1",
       "kind": "stralias",
-      "line_number": 544250,
+      "line_number": 544251,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2538,7 +2538,7 @@
     {
       "id": "stralias.grim_2_8_1",
       "kind": "stralias",
-      "line_number": 544251,
+      "line_number": 544252,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2561,7 +2561,7 @@
     {
       "id": "stralias.grim_2_9_1",
       "kind": "stralias",
-      "line_number": 544252,
+      "line_number": 544253,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2584,7 +2584,7 @@
     {
       "id": "stralias.grim_2_10_1",
       "kind": "stralias",
-      "line_number": 544253,
+      "line_number": 544254,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2607,7 +2607,7 @@
     {
       "id": "stralias.grim_3_1_1",
       "kind": "stralias",
-      "line_number": 544256,
+      "line_number": 544257,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2632,7 +2632,7 @@
     {
       "id": "stralias.grim_3_2_1",
       "kind": "stralias",
-      "line_number": 544257,
+      "line_number": 544258,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2657,7 +2657,7 @@
     {
       "id": "stralias.grim_3_3_1",
       "kind": "stralias",
-      "line_number": 544258,
+      "line_number": 544259,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2669,7 +2669,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:El Katakana es una de las escrituras fonéticas utilizadas en la escritura japonesa, siendo uno de sus usos la escritura de palabras extranjeras.{n}Cuando las palabras extranjeras son escritas en katakana, son forzadas a utilizar el sistema de pronunciación japonés, así que “Beatrice”, que en katakana es ({p:4:ベアトリーチェ}), termina siendo pronunciado como “Beatoriiche”. Esta pronunciación japonesa es lo que da origen a su apodo “Beato”.{n}{n}En esta escena, Battler sugiere que ella debió escribir su nombre en su hermosa forma original en vez de en su versión japonesa.{n}Sin embargo, como ya vimos con {f:5:María}, un nombre escrito en katakana —lo cual nosotros representamos usando versalillas— puede ser una elección deliberada para ciertos personajes, particularmente en las brujas.{n}{n}En el original japonés, muchos personajes, incluídos personajes del mundo real como Kumasawa “Chiyo” ({p:4:チヨ}), al igual que Ronove, las Siestas, y todas las estacas, tienen sus nombres escritos en katakana. Para facilitar la lectura, decidimos limitar el uso de las versalillas a los nombres completos de las brujas, donde el uso del katakana parece tener un significado especial.}",
+      "text": "{p:5:El katakana es una de las escrituras fonéticas utilizadas en la escritura japonesa, siendo uno de sus usos la escritura de palabras extranjeras.{n}Cuando las palabras extranjeras son escritas en katakana, son forzadas a utilizar el sistema de pronunciación japonés, así que “Beatrice”, que en katakana es ({p:4:ベアトリーチェ}), termina siendo pronunciado como “Beatoriiche”. Esta pronunciación japonesa es lo que da origen a su apodo “Beato”.{n}{n}En esta escena, Battler sugiere que ella debió escribir su nombre en su hermosa forma original en vez de en su versión japonesa.{n}Sin embargo, como ya vimos con {f:5:María}, un nombre escrito en katakana —lo cual nosotros representamos usando versalillas— puede ser una elección deliberada para ciertos personajes, particularmente en las brujas.{n}{n}En el original japonés, muchos personajes, incluidos personajes del mundo real como Kumasawa “Chiyo” ({p:4:チヨ}), al igual que Ronove, las Siestas y todas las estacas, tienen sus nombres escritos en katakana. Para facilitar la lectura, decidimos limitar el uso de las versalillas a los nombres completos de las brujas, donde el uso del katakana parece tener un significado especial.}",
       "inline_tags": [
         "{n}",
         "{p:4:ベアトリーチェ}",
@@ -2690,7 +2690,7 @@
     {
       "id": "stralias.grim_3_4_1",
       "kind": "stralias",
-      "line_number": 544259,
+      "line_number": 544260,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2702,9 +2702,9 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Abreviación para “gal games” (“juegos de chicas”). El término describe novelas visuales no-adultas que presentan a chicas atractivas como enganche principal, esto incluye, pero no está limitado a juegos de citas. La definición del término es difusa, y puede ser llegar a ser utilizado en un sentido más amplio, incluyendo a los juegos para adultos.}",
+      "text": "{p:5:Abreviación para “gal games” (“juegos de chicas”). El término describe novelas visuales no adultas que presentan a chicas atractivas como enganche principal. Esto incluye los juegos de citas, pero no se limita a ellos. La definición del término es difusa, y puede llegar a ser utilizado en un sentido más amplio, incluyendo a los juegos para adultos.}",
       "inline_tags": [
-        "{p:5:Abreviación para “gal games” (“juegos de chicas”). El término describe novelas visuales no-adultas que presentan a chicas atractivas como enganche principal, esto incluye, pero no está limitado a juegos de citas. La definición del término es difusa, y puede ser llegar a ser utilizado en un sentido más amplio, incluyendo a los juegos para adultos.}"
+        "{p:5:Abreviación para “gal games” (“juegos de chicas”). El término describe novelas visuales no adultas que presentan a chicas atractivas como enganche principal. Esto incluye los juegos de citas, pero no se limita a ellos. La definición del término es difusa, y puede llegar a ser utilizado en un sentido más amplio, incluyendo a los juegos para adultos.}"
       ],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -2715,7 +2715,7 @@
     {
       "id": "stralias.grim_3_5_1",
       "kind": "stralias",
-      "line_number": 544260,
+      "line_number": 544261,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2738,7 +2738,7 @@
     {
       "id": "stralias.grim_3_6_1",
       "kind": "stralias",
-      "line_number": 544261,
+      "line_number": 544262,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2761,7 +2761,7 @@
     {
       "id": "stralias.grim_3_7_1",
       "kind": "stralias",
-      "line_number": 544262,
+      "line_number": 544263,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2784,7 +2784,7 @@
     {
       "id": "stralias.grim_3_8_1",
       "kind": "stralias",
-      "line_number": 544263,
+      "line_number": 544264,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2807,7 +2807,7 @@
     {
       "id": "stralias.grim_3_9_1",
       "kind": "stralias",
-      "line_number": 544264,
+      "line_number": 544265,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2830,7 +2830,7 @@
     {
       "id": "stralias.grim_3_10_1",
       "kind": "stralias",
-      "line_number": 544265,
+      "line_number": 544266,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2853,7 +2853,7 @@
     {
       "id": "stralias.grim_4_1_1",
       "kind": "stralias",
-      "line_number": 544268,
+      "line_number": 544269,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2865,7 +2865,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:La compañía confitera Glico, famosa por producir los Pocky, comenzó sus operaciones en 1922 con cajas de caramelos Glico, las cuales presentaban el arte de un hombre corriendo, de forma triunfante mientras sonreía, con sus brazos levantados. El marketing indicaba que un simple caramelo te daría la energía necesaria para correr {nobr:300 m}.{n}{n}El corredor Glico se convirtió en una marca y mascota icónica para la compañía que se sigue usando a día de hoy.}",
+      "text": "{p:5:La compañía confitera Glico, famosa por producir los Pocky, comenzó sus operaciones en 1922 con cajas de caramelos Glico, las cuales presentaban el arte de un hombre corriendo de forma triunfante mientras sonreía, con sus brazos levantados. El marketing indicaba que un simple caramelo te daría la energía necesaria para correr {nobr:300 m}.{n}{n}El corredor Glico se convirtió en una marca y mascota icónica para la compañía que se sigue usando a día de hoy.}",
       "inline_tags": [
         "{nobr:300 m}",
         "{n}",
@@ -2880,7 +2880,7 @@
     {
       "id": "stralias.grim_4_2_1",
       "kind": "stralias",
-      "line_number": 544269,
+      "line_number": 544270,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2906,7 +2906,7 @@
     {
       "id": "stralias.grim_4_3_1",
       "kind": "stralias",
-      "line_number": 544270,
+      "line_number": 544271,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2935,7 +2935,7 @@
     {
       "id": "stralias.grim_4_4_1",
       "kind": "stralias",
-      "line_number": 544271,
+      "line_number": 544272,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2962,7 +2962,7 @@
     {
       "id": "stralias.grim_4_5_1",
       "kind": "stralias",
-      "line_number": 544272,
+      "line_number": 544273,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2974,7 +2974,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Shiritori es un juego de palabras japonés. En este los jugadores toman turnos para decir palabras, y cada palabra debe comenzar con el último carácter japonés de la palabra anterior, formando una cadena.{n}{n}Solo está permitido decir sustantivos, y decir accidentalmente una palabra que termine con el carácter “n” ({p:4:ん}) te hace perder el juego, porque ninguna palabra japonesa comienza con “n” (Una palabra como “ninja”, por ejemplo, empieza con “ni” ({p:4:に}), no con “n”).{n}{n}Las reglas exactas sobre qué está permitido y qué constituye “el último carácter” suelen variar y necesitan aclararse.}",
+      "text": "{p:5:Shiritori es un juego de palabras japonés. En este, los jugadores toman turnos para decir palabras, y cada palabra debe comenzar con el último carácter japonés de la palabra anterior, formando una cadena.{n}{n}Solo está permitido decir sustantivos, y decir accidentalmente una palabra que termine con el carácter “n” ({p:4:ん}) te hace perder el juego, porque ninguna palabra japonesa comienza con “n” (una palabra como “ninja”, por ejemplo, empieza con “ni” ({p:4:に}), no con “n”).{n}{n}Las reglas exactas sobre qué está permitido y qué constituye “el último carácter” suelen variar y necesitan aclararse.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -2992,7 +2992,7 @@
     {
       "id": "stralias.grim_4_6_1",
       "kind": "stralias",
-      "line_number": 544273,
+      "line_number": 544274,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3004,7 +3004,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:“Udaikan” lectura errónea del kanji “Ushiromiya” ({p:4:右代宮}).{n}{n}El oficial confundió el último kanji {p:4:宮} ({i:miya}) con {p:4:官} ({i:kan}).{n}{n}Lo que le hizo elegir la lectura equivocada de {p:4:代} debido a la existencia de la palabra {p:4:代官} ({i:daikan}, magistrado).}",
+      "text": "{p:5:“Udaikan” es una lectura errónea de los kanjis de “Ushiromiya” ({p:4:右代宮}).{n}{n}El oficial confundió el último kanji {p:4:宮} ({i:miya}) con {p:4:官} ({i:kan}).{n}{n}Esto le hizo elegir la lectura equivocada de {p:4:代} debido a la existencia de la palabra {p:4:代官} ({i:daikan}, magistrado).}",
       "inline_tags": [
         "{p:4:右代宮}",
         "{n}",
@@ -3028,7 +3028,7 @@
     {
       "id": "stralias.grim_4_7_1",
       "kind": "stralias",
-      "line_number": 544274,
+      "line_number": 544275,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3040,7 +3040,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Un “folleto de comunicación” es un cuaderno que los estudiantes de primaria llevan al colegio, y es usado como una herramienta de comunicación entre representantes y maestros.{n}{n}Por ejemplo, a los estudiantes se les puede decir que escriban en él información que sus representantes necesiten saber sobre el próximo día de clases; los representantes pueden usarlos para mantener a los maestros informados sobre objetos perdidos, problemas de salud, o solicitudes para que sus hijos se salten la clase de deporte; y como los niños suelen ir a la escuela en grupos, también pueden escribirse avisos de ausencia o retardo en los folletos, los cuales se les entrega al grupo para que lo lleven al maestro.}",
+      "text": "{p:5:Un “folleto de comunicación” es un cuaderno que los estudiantes de primaria llevan al colegio, y es usado como una herramienta de comunicación entre representantes y maestros.{n}{n}Por ejemplo, a los estudiantes se les puede decir que escriban en él información que sus representantes necesiten saber sobre el próximo día de clases; los representantes pueden usarlos para mantener a los maestros informados sobre objetos perdidos, problemas de salud o solicitudes para que sus hijos se salten la clase de deporte; y como los niños suelen ir a la escuela en grupos, también pueden escribirse avisos de ausencia o retardo en los folletos, los cuales se entregan al grupo para que los lleve al maestro.}",
       "inline_tags": [
         "{n}",
         "{n}"
@@ -3054,7 +3054,7 @@
     {
       "id": "stralias.grim_4_8_1",
       "kind": "stralias",
-      "line_number": 544275,
+      "line_number": 544276,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3066,7 +3066,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Son referencia a las subculturas de la moda japonesa moderna.{n}{n}“Alicia y el cementerio” referencia a “Alice y los piratas”, una marca de moda lolita gótica/pirata-punk.{n}{n}“666” referencia al famoso departamento y tienda de moda “109” en Shibuya, el popular distrito de cultura juvenil de Japón.{n}{n}Por último, “belleza diabólica” referencia a “belleza angelical”, una marca de moda lolita dulce muy famosa.}",
+      "text": "{p:5:Son referencias a las subculturas de la moda japonesa moderna.{n}{n}“Alicia y el cementerio” hace referencia a “Alice y los piratas”, una marca de moda lolita gótica/pirata-punk.{n}{n}“666” hace referencia al famoso departamento y tienda de moda “109” en Shibuya, el popular distrito de cultura juvenil de Japón.{n}{n}Por último, “belleza diabólica” hace referencia a “belleza angelical”, una marca de moda lolita dulce muy famosa.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -3084,7 +3084,7 @@
     {
       "id": "stralias.grim_4_9_1",
       "kind": "stralias",
-      "line_number": 544276,
+      "line_number": 544277,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3096,7 +3096,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:El término “flag” es utilizado aquí para describir un valor de estado invisible en la codificación de un juego, el cual se dice es “conseguido” o “activado” cuando un jugador realiza cierta acción que influencia eventos futuros.{n}El momento en el que la flag se consigue normalmente no es visible, y solo puede detectarse por cambios en diálogos o eventos posteriores que le indican al jugador que alteraron los eventos o cambiaron de ruta.{n}{n}En el uso casual del término, y especialmente cuando se aplica el concepto a un medio no interactivo, estos momentos que indican claramente a los conocedores del género que los eventos se están desarrollando inexorablemente de cierta manera se denominan {i:en sí mismos} “flags”, y en este sentido de la palabra, “flag de perdedor” es usado para referirse a la ocurrencia de un cliché que casi siempre es seguido de la derrota total de un personaje en una historia.}",
+      "text": "{p:5:El término “flag” es utilizado aquí para describir un valor de estado invisible en la codificación de un juego, que se dice que es “conseguido” o “activado” cuando un jugador realiza cierta acción que influencia eventos futuros.{n}El momento en el que la flag se consigue normalmente no es visible, y solo puede detectarse por cambios en diálogos o eventos posteriores que le indican al jugador que alteró los eventos o cambió de ruta.{n}{n}En el uso casual del término, y especialmente cuando se aplica el concepto a un medio no interactivo, estos momentos que indican claramente a los conocedores del género que los eventos se están desarrollando inexorablemente de cierta manera se denominan {i:en sí mismos} “flags”, y, en este sentido de la palabra, “flag de perdedor” es usado para referirse a la ocurrencia de un cliché que casi siempre es seguido de la derrota total de un personaje en una historia.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -3112,7 +3112,7 @@
     {
       "id": "stralias.grim_4_10_1",
       "kind": "stralias",
-      "line_number": 544277,
+      "line_number": 544278,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3135,7 +3135,7 @@
     {
       "id": "stralias.grim_5_1_1",
       "kind": "stralias",
-      "line_number": 544280,
+      "line_number": 544281,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3147,7 +3147,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:{p:4:丼} ({i:Donburi}) Simplemente es “comida servida sobre el arroz en un plato hondo”. Al plato también se le conoce como “donburi”, de ahí el nombre.{n}{n}Muchos tipos de comida pueden ser servidos al estilo donburi, incluyendo curry ({i:karee‐don}), carne de res ({i:gyuu‐don}), o pollo y huevos ({i:oyako‐don}, que significa “donburi de padre e hijo”).}",
+      "text": "{p:5:{p:4:丼} ({i:Donburi}) simplemente es “comida servida sobre el arroz en un plato hondo”. Al plato también se le conoce como “donburi”, de ahí el nombre.{n}{n}Muchos tipos de comida pueden ser servidos al estilo donburi, incluyendo curry ({i:karee‐don}), carne de res ({i:gyuu‐don}) o pollo y huevos ({i:oyako‐don}, que significa “donburi de padre e hijo”).}",
       "inline_tags": [
         "{p:4:丼}",
         "{i:Donburi}",
@@ -3166,7 +3166,7 @@
     {
       "id": "stralias.grim_5_2_1",
       "kind": "stralias",
-      "line_number": 544281,
+      "line_number": 544282,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3197,7 +3197,7 @@
     {
       "id": "stralias.grim_5_3_1",
       "kind": "stralias",
-      "line_number": 544282,
+      "line_number": 544283,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3209,7 +3209,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Ina Bauer (1941–2014) fue una campeona alemana de patinaje sobre hielo, cuyo nombre está asociado a un movimiento del patinaje artístico que se hizo famoso en Japón.{n}{n}No obstante, la referencia va más allá de eso. El actor de voz de Rudolf, Koyama Rikiya ({p:4:小山力也}), fue el actor de doblaje de Jack Bauer en la serie de televisión “24” (2001–2010).{n}“Nunca muere” es una referencia a un número cómico de un comercial de televisión japonés de 24, en el cual Koyama Rikiya canta: “Soy Jack Bauer, siempre en peligro / Soy Jack Bauer, Nunca muero”.}",
+      "text": "{p:5:Ina Bauer (1941–2014) fue una campeona alemana de patinaje sobre hielo, cuyo nombre está asociado a un movimiento del patinaje artístico que se hizo famoso en Japón.{n}{n}No obstante, la referencia va más allá de eso. El actor de voz de Rudolf, Koyama Rikiya ({p:4:小山力也}), fue el actor de doblaje de Jack Bauer en la serie de televisión “24” (2001–2010).{n}“Nunca muere” es una referencia a un número cómico de un comercial de televisión japonés de 24, en el cual Koyama Rikiya canta: “Soy Jack Bauer, siempre en peligro / Soy Jack Bauer, nunca muero”.}",
       "inline_tags": [
         "{n}",
         "{n}",
@@ -3225,7 +3225,7 @@
     {
       "id": "stralias.grim_5_4_1",
       "kind": "stralias",
-      "line_number": 544283,
+      "line_number": 544284,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3254,7 +3254,7 @@
     {
       "id": "stralias.grim_5_5_1",
       "kind": "stralias",
-      "line_number": 544284,
+      "line_number": 544285,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3266,9 +3266,9 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5: Es una referencia a una línea dicha por Kami/Shen en una pelea contra Yamcha en Dragón Ball que alcanzó el estatus de meme en japonés.}",
+      "text": "{p:5:Es una referencia a una línea dicha por Kami/Shen en una pelea contra Yamcha en Dragon Ball que alcanzó el estatus de meme en japonés.}",
       "inline_tags": [
-        "{p:5: Es una referencia a una línea dicha por Kami/Shen en una pelea contra Yamcha en Dragón Ball que alcanzó el estatus de meme en japonés.}"
+        "{p:5:Es una referencia a una línea dicha por Kami/Shen en una pelea contra Yamcha en Dragon Ball que alcanzó el estatus de meme en japonés.}"
       ],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -3279,7 +3279,7 @@
     {
       "id": "stralias.grim_5_6_1",
       "kind": "stralias",
-      "line_number": 544285,
+      "line_number": 544286,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3302,7 +3302,7 @@
     {
       "id": "stralias.grim_5_7_1",
       "kind": "stralias",
-      "line_number": 544286,
+      "line_number": 544287,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3325,7 +3325,7 @@
     {
       "id": "stralias.grim_5_8_1",
       "kind": "stralias",
-      "line_number": 544287,
+      "line_number": 544288,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3348,7 +3348,7 @@
     {
       "id": "stralias.grim_5_9_1",
       "kind": "stralias",
-      "line_number": 544288,
+      "line_number": 544289,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3371,7 +3371,7 @@
     {
       "id": "stralias.grim_5_10_1",
       "kind": "stralias",
-      "line_number": 544289,
+      "line_number": 544290,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3394,7 +3394,7 @@
     {
       "id": "stralias.grim_6_1_1",
       "kind": "stralias",
-      "line_number": 544292,
+      "line_number": 544293,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3421,7 +3421,7 @@
     {
       "id": "stralias.grim_6_2_1",
       "kind": "stralias",
-      "line_number": 544293,
+      "line_number": 544294,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3433,7 +3433,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:{p:4:妾} ({i:Warawa}) es el pronombre que {f:5:Beatrice} utilizó durante los Episodios 1 al 4 para referirse a sí misma.{n}{n}Históricamente, {i:warawa} (escrito {p:4:童}) era una palabra utilizada para referirse a doncellas, sirvientas y niños, incluidos recaderos y recaderas. El pronombre {i:warawa}, que deriva de estos significados, era por lo tanto un pronombre humilde, utilizado principalmente por mujeres.{n}{n}Sin embargo, en el contexto de la ficción moderna, el uso de {i:warawa} se asocia estereotípicamente con mujeres nobles de tiempos antiguos, y el anacronismo de esta elección de pronombre puede tener el efecto secundario de impartir un aire imperioso en el discurso de un personaje.{n}En este sentido, es una elección perfecta para {f:5:Beatrice}, y una parte importante del lenguaje característico que conforma su personaje.}",
+      "text": "{p:5:{p:4:妾} ({i:Warawa}) es el pronombre que {f:5:Beatrice} utilizó durante los episodios del 1 al 4 para referirse a sí misma.{n}{n}Históricamente, {i:warawa} (escrito {p:4:童}) era una palabra utilizada para referirse a doncellas, sirvientas y niños, incluidos recaderos y recaderas. El pronombre {i:warawa}, que deriva de estos significados, era, por lo tanto, un pronombre humilde, utilizado principalmente por mujeres.{n}{n}Sin embargo, en el contexto de la ficción moderna, el uso de {i:warawa} se asocia estereotípicamente con mujeres nobles de tiempos antiguos, y el anacronismo de esta elección de pronombre puede tener el efecto secundario de impartir un aire imperioso en el discurso de un personaje.{n}En este sentido, es una elección perfecta para {f:5:Beatrice}, y una parte importante del lenguaje característico que conforma su personaje.}",
       "inline_tags": [
         "{p:4:妾}",
         "{i:Warawa}",
@@ -3458,7 +3458,7 @@
     {
       "id": "stralias.grim_6_3_1",
       "kind": "stralias",
-      "line_number": 544294,
+      "line_number": 544295,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3481,7 +3481,7 @@
     {
       "id": "stralias.grim_6_4_1",
       "kind": "stralias",
-      "line_number": 544295,
+      "line_number": 544296,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3504,7 +3504,7 @@
     {
       "id": "stralias.grim_6_5_1",
       "kind": "stralias",
-      "line_number": 544296,
+      "line_number": 544297,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3527,7 +3527,7 @@
     {
       "id": "stralias.grim_6_6_1",
       "kind": "stralias",
-      "line_number": 544297,
+      "line_number": 544298,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3550,7 +3550,7 @@
     {
       "id": "stralias.grim_6_7_1",
       "kind": "stralias",
-      "line_number": 544298,
+      "line_number": 544299,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3573,7 +3573,7 @@
     {
       "id": "stralias.grim_6_8_1",
       "kind": "stralias",
-      "line_number": 544299,
+      "line_number": 544300,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3596,7 +3596,7 @@
     {
       "id": "stralias.grim_6_9_1",
       "kind": "stralias",
-      "line_number": 544300,
+      "line_number": 544301,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3619,7 +3619,7 @@
     {
       "id": "stralias.grim_6_10_1",
       "kind": "stralias",
-      "line_number": 544301,
+      "line_number": 544302,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3642,7 +3642,7 @@
     {
       "id": "stralias.grim_7_1_1",
       "kind": "stralias",
-      "line_number": 544305,
+      "line_number": 544306,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3654,7 +3654,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:En la leyenda de {p:4:七夕} (Tanabata), un festival japonés que se celebra el séptimo día del séptimo mes, {p:4:織姫} (Orihime) y {p:4:彦星} (Hikoboshi) son amantes celestiales representados por las estrellas Vega y Altair.{n}{n}La leyenda dice que Orihime y Hikoboshi fueron colocados en puntas opuestas del río celestial de la vía lactea, y se les prohibió reunirse. Los amantes solo tenían permitido verse una vez al año en Tanabata, momento en que las grullas crean un puente para permitirles cruzar el río.{n}Sin embargo, si llegaba a llover el día de Tanabata, la crecida del río haría imposible que los amantes se reunieran, y tendrían que esperar otro año más para hacerlo.}",
+      "text": "{p:5:En la leyenda de {p:4:七夕} (Tanabata), un festival japonés que se celebra el séptimo día del séptimo mes, {p:4:織姫} (Orihime) y {p:4:彦星} (Hikoboshi) son amantes celestiales representados por las estrellas Vega y Altair.{n}{n}La leyenda dice que Orihime y Hikoboshi fueron colocados en puntas opuestas del río celestial de la Vía Láctea, y se les prohibió reunirse. Los amantes solo tenían permitido verse una vez al año en Tanabata, momento en que las grullas crean un puente para permitirles cruzar el río.{n}Sin embargo, si llegaba a llover el día de Tanabata, la crecida del río haría imposible que los amantes se reunieran, y tendrían que esperar otro año más para hacerlo.}",
       "inline_tags": [
         "{p:4:七夕}",
         "{p:4:織姫}",
@@ -3672,7 +3672,7 @@
     {
       "id": "stralias.grim_7_2_1",
       "kind": "stralias",
-      "line_number": 544306,
+      "line_number": 544307,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3684,7 +3684,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:5:Un {p:4:三味線} ({i:shamisen}) es un instrumentos de cuerdas tradicional japonés similar a un banjo sin trastes. El nombre del instrumento viene de sus tres cuerdas.{n}{n}La membrana que se extiende sobre el cuerpo vacío del shamisen era, tradicionalmente, hecha con piel de gato.}",
+      "text": "{p:5:Un {p:4:三味線} ({i:shamisen}) es un instrumento de cuerda tradicional japonés similar a un banjo sin trastes. El nombre del instrumento viene de sus tres cuerdas.{n}{n}La membrana que se extiende sobre el cuerpo vacío del shamisen era, tradicionalmente, hecha con piel de gato.}",
       "inline_tags": [
         "{p:4:三味線}",
         "{i:shamisen}",
@@ -3700,7 +3700,7 @@
     {
       "id": "stralias.grim_7_3_1",
       "kind": "stralias",
-      "line_number": 544307,
+      "line_number": 544308,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3723,7 +3723,7 @@
     {
       "id": "stralias.grim_7_4_1",
       "kind": "stralias",
-      "line_number": 544308,
+      "line_number": 544309,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3746,7 +3746,7 @@
     {
       "id": "stralias.grim_7_5_1",
       "kind": "stralias",
-      "line_number": 544309,
+      "line_number": 544310,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3769,7 +3769,7 @@
     {
       "id": "stralias.grim_7_6_1",
       "kind": "stralias",
-      "line_number": 544310,
+      "line_number": 544311,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3792,7 +3792,7 @@
     {
       "id": "stralias.grim_7_7_1",
       "kind": "stralias",
-      "line_number": 544311,
+      "line_number": 544312,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3815,7 +3815,7 @@
     {
       "id": "stralias.grim_7_8_1",
       "kind": "stralias",
-      "line_number": 544312,
+      "line_number": 544313,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3838,7 +3838,7 @@
     {
       "id": "stralias.grim_7_9_1",
       "kind": "stralias",
-      "line_number": 544313,
+      "line_number": 544314,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3861,7 +3861,7 @@
     {
       "id": "stralias.grim_7_10_1",
       "kind": "stralias",
-      "line_number": 544314,
+      "line_number": 544315,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3884,7 +3884,7 @@
     {
       "id": "stralias.grim_8_1_1",
       "kind": "stralias",
-      "line_number": 544317,
+      "line_number": 544318,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3913,7 +3913,7 @@
     {
       "id": "stralias.grim_8_2_1",
       "kind": "stralias",
-      "line_number": 544318,
+      "line_number": 544319,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3941,7 +3941,7 @@
     {
       "id": "stralias.grim_8_3_1",
       "kind": "stralias",
-      "line_number": 544319,
+      "line_number": 544320,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3964,7 +3964,7 @@
     {
       "id": "stralias.grim_8_4_1",
       "kind": "stralias",
-      "line_number": 544320,
+      "line_number": 544321,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3987,7 +3987,7 @@
     {
       "id": "stralias.grim_8_5_1",
       "kind": "stralias",
-      "line_number": 544321,
+      "line_number": 544322,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4010,7 +4010,7 @@
     {
       "id": "stralias.grim_8_6_1",
       "kind": "stralias",
-      "line_number": 544322,
+      "line_number": 544323,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4033,7 +4033,7 @@
     {
       "id": "stralias.grim_8_7_1",
       "kind": "stralias",
-      "line_number": 544323,
+      "line_number": 544324,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4056,7 +4056,7 @@
     {
       "id": "stralias.grim_8_8_1",
       "kind": "stralias",
-      "line_number": 544324,
+      "line_number": 544325,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4079,7 +4079,7 @@
     {
       "id": "stralias.grim_8_9_1",
       "kind": "stralias",
-      "line_number": 544325,
+      "line_number": 544326,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4102,7 +4102,7 @@
     {
       "id": "stralias.grim_8_10_1",
       "kind": "stralias",
-      "line_number": 544326,
+      "line_number": 544327,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",

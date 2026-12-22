@@ -9,22 +9,22 @@
     "zlib_level": 6,
     "zlib_wbits": 15,
     "zlib_mem_level": 9,
-    "original_file_size": 4577201,
-    "original_comp_size": 4577185,
-    "original_uncomp_size": 19624486,
-    "original_sha256": "0c00c9cf156b6429e01e6f1d26a6ae655329ef8301b6719a1742834b524300e1",
-    "original_zlib_adler32": "00b2ab8f",
-    "plaintext_sha256": "226fbb7afefc44a42d1c656070f603813f46df58ab6a11dc65f68510282881d7",
+    "original_file_size": 4542986,
+    "original_comp_size": 4542970,
+    "original_uncomp_size": 19110650,
+    "original_sha256": "1ea1c0a303d5e25156fe8570526bac64992720ead8bcb56ff7e90518144073e6",
+    "original_zlib_adler32": "3cf021a2",
+    "plaintext_sha256": "97f28656517f8b378ccbeea7497acbcc84deb7322c68757665ee617efb26272e",
     "trailing_newline": true
   },
   "script_metadata": {
     "mode_directive": ";mode1920@2172,1222,value2500",
     "gameid": ";gameid UminekoPS3ficationEs",
     "version": "8.2b",
-    "releasedate": 1759200733,
+    "releasedate": 1771293296,
     "localisation": "es",
-    "total_lines": 585050,
-    "total_entries": 68651
+    "total_lines": 585051,
+    "total_entries": 68652
   },
   "catalog_files": [
     {
@@ -33,7 +33,7 @@
       "episode": "ep1",
       "section": "teatime_1",
       "entry_count": 266,
-      "sha256": "e2967dc46a6ea85964afbd35fe75facbfb29c984387973f9366684d737db8e00"
+      "sha256": "95c57c15fed933584f3ca94f9bbe6ee1108359f26235405d2b175f3044acd3d1"
     },
     {
       "path": "story/ep1/umi1_1.json",
@@ -41,7 +41,7 @@
       "episode": "ep1",
       "section": "umi1_1",
       "entry_count": 289,
-      "sha256": "a2f2a71b395eb42c1cd341b023557627d892620adb0646ae307ddfabc2e71cb1"
+      "sha256": "a31739a400a4c81e5461f862986ba1f20e8ff6a46a9c5500e943824a3d17b886"
     },
     {
       "path": "story/ep1/umi1_10.json",
@@ -49,7 +49,7 @@
       "episode": "ep1",
       "section": "umi1_10",
       "entry_count": 582,
-      "sha256": "59aeebaf91f8ff7462f583dd8e7925786f730b3169324583eb961e4f4de2af0f"
+      "sha256": "49dc835ccefea5da68bad05302ace5e010c0d1a8ecf401dc3df9dd0e9798067a"
     },
     {
       "path": "story/ep1/umi1_11.json",
@@ -57,7 +57,7 @@
       "episode": "ep1",
       "section": "umi1_11",
       "entry_count": 531,
-      "sha256": "54cfa6deb35634a07c47ebd2622d4d42dc8c40c2786de1392abf9ba27ba9a5cc"
+      "sha256": "82d169153af0433a3f102c9c5249800f7f1a853b4240008b05708603b86c2af4"
     },
     {
       "path": "story/ep1/umi1_12.json",
@@ -65,7 +65,7 @@
       "episode": "ep1",
       "section": "umi1_12",
       "entry_count": 599,
-      "sha256": "e84a89be4b706cf11370b16596b936763acddddd2ceaac904045004b6b4e7be3"
+      "sha256": "24c1b55bb2ebcd9460a37724cbb1652600208e777b37ed8b3de55b94dcc99192"
     },
     {
       "path": "story/ep1/umi1_13.json",
@@ -73,7 +73,7 @@
       "episode": "ep1",
       "section": "umi1_13",
       "entry_count": 316,
-      "sha256": "72a16d42a03115789edd0db97d2e93fed54632efcd5e13364eaeeec6fefdec86"
+      "sha256": "53aa9f2693dc34ed54638a93b19e670b10a4147a0f39e6c379f826fb3436d06a"
     },
     {
       "path": "story/ep1/umi1_14.json",
@@ -81,7 +81,7 @@
       "episode": "ep1",
       "section": "umi1_14",
       "entry_count": 302,
-      "sha256": "6207f60d5571674c1fe0ab46a48936814614f26aa8c4f7715dc37e4d55a64226"
+      "sha256": "f814fd977bf67cf988ad77b6a421b3d1a058b03ca8aae108b82cc8b2175a55ea"
     },
     {
       "path": "story/ep1/umi1_15.json",
@@ -89,7 +89,7 @@
       "episode": "ep1",
       "section": "umi1_15",
       "entry_count": 602,
-      "sha256": "938b0c1fb5bd2e499763ec15938429fdf475e3a0650e96d2f349f3442ee4dde6"
+      "sha256": "cc6f507e252f18d53961159749cce5c868cb0926ec561629a43d687db251b0b7"
     },
     {
       "path": "story/ep1/umi1_16.json",
@@ -97,7 +97,7 @@
       "episode": "ep1",
       "section": "umi1_16",
       "entry_count": 396,
-      "sha256": "23451fc677f870ee12d4fe52f9204299ff13d04ba9160d9cd8fcd1c5969705b1"
+      "sha256": "666fb3029d505592118eb65caea1ca3e7ba850da3b40890244d0e8dc363155a1"
     },
     {
       "path": "story/ep1/umi1_2.json",
@@ -105,7 +105,7 @@
       "episode": "ep1",
       "section": "umi1_2",
       "entry_count": 481,
-      "sha256": "0812b06b0db88d0c735ac978293bbbc1a1b2202f8f824677e064b52f19d66c1f"
+      "sha256": "08b54ddc3887d6631e30145a8fa91602cdb4396dc2bb9724b205db4cc83754f4"
     },
     {
       "path": "story/ep1/umi1_3.json",
@@ -113,7 +113,7 @@
       "episode": "ep1",
       "section": "umi1_3",
       "entry_count": 388,
-      "sha256": "a2038af616ca9735613cba638bebc1577e6cf4e981373ecdc3b5e78a88b38d07"
+      "sha256": "df4a6c381fa7bb57d876c27fba4e7616a78fef94d6169ca5009eb5fb85d10550"
     },
     {
       "path": "story/ep1/umi1_4.json",
@@ -121,7 +121,7 @@
       "episode": "ep1",
       "section": "umi1_4",
       "entry_count": 439,
-      "sha256": "6060a099f92b7874f655b668c3a8b896a5db29ac733b5a3d59c5b5eec6c7c744"
+      "sha256": "d96dcebc28209821458bf7bd7ccbd8542f11ad6f0e9bac9230416d31a976303b"
     },
     {
       "path": "story/ep1/umi1_5.json",
@@ -129,7 +129,7 @@
       "episode": "ep1",
       "section": "umi1_5",
       "entry_count": 446,
-      "sha256": "1e6da62eb1b1bf4fbb4ee8f625b9fcf6ae927be3f0a23303b12ef510071960b1"
+      "sha256": "cf225f3976b6557bd2219e55b256431d3de9c7852a4c32bb7bd9675d8fd516dc"
     },
     {
       "path": "story/ep1/umi1_6.json",
@@ -137,7 +137,7 @@
       "episode": "ep1",
       "section": "umi1_6",
       "entry_count": 340,
-      "sha256": "9f79a759ad9a8025742436fdde0e457200a2be5b0b4eca9fe9cb224b286315f8"
+      "sha256": "68021eb22bad89a8230bf49122f0cb404fa630330ee97dbecbf3ffa6fe9a5e41"
     },
     {
       "path": "story/ep1/umi1_7.json",
@@ -145,7 +145,7 @@
       "episode": "ep1",
       "section": "umi1_7",
       "entry_count": 460,
-      "sha256": "49343bea98d944260b8be1ef7f11c9c7235ebcdd1aed24f61e500f19fd9f51b2"
+      "sha256": "dd862f81721a0fe0cde70f5861fa15864deeb64bd75f3bf446a54c466dc9a6c6"
     },
     {
       "path": "story/ep1/umi1_8.json",
@@ -153,7 +153,7 @@
       "episode": "ep1",
       "section": "umi1_8",
       "entry_count": 600,
-      "sha256": "effa53b02afa1a78e51d2296f7af546e54eb77421167310170c218457d978357"
+      "sha256": "50a48cbbc077bb7ff48a3aa123fe5146fcd12a7d5bb8a36821bc55bb457567b0"
     },
     {
       "path": "story/ep1/umi1_9.json",
@@ -161,7 +161,7 @@
       "episode": "ep1",
       "section": "umi1_9",
       "entry_count": 38,
-      "sha256": "38692c9c87995f3b7a773092ed6f50399ca4865adc1336a6e7f81bed139b69e2"
+      "sha256": "ad4f49b5d910c342f9d81062880517fbf356c6aa454319b21d39e3fb98e71c1a"
     },
     {
       "path": "story/ep1/umi1_op.json",
@@ -169,7 +169,7 @@
       "episode": "ep1",
       "section": "umi1_op",
       "entry_count": 318,
-      "sha256": "b23e008c1f8699a187dd71dce87d5874e5ebf53ffd050fe389fc0d54677f295f"
+      "sha256": "514bd1a83a62abecbbd905ec96e37413147cff1b78c8e693492cdfdaf525d3e3"
     },
     {
       "path": "story/ep1/ura_teatime_1.json",
@@ -177,7 +177,7 @@
       "episode": "ep1",
       "section": "ura_teatime_1",
       "entry_count": 51,
-      "sha256": "f1f2e40f10ebe599a4d61126ed686b16dfa27a8091557d07f87ec41e71a89190"
+      "sha256": "284196a33ed5cbb0eb7ce993b85cd7ce4c5704e2d9cc4121d1605d81ecc80c75"
     },
     {
       "path": "story/ep2/teatime_2.json",
@@ -185,7 +185,7 @@
       "episode": "ep2",
       "section": "teatime_2",
       "entry_count": 185,
-      "sha256": "d99824a8242ab1d3752bd6a2867870dc786a78af72eab973ea1010f7f0cc8863"
+      "sha256": "cd14e26e555772d2dd83b323956c848abe06baf2afc0f69f60ef55fea0f66fe0"
     },
     {
       "path": "story/ep2/umi2_1.json",
@@ -193,7 +193,7 @@
       "episode": "ep2",
       "section": "umi2_1",
       "entry_count": 556,
-      "sha256": "7e34c0a999769f36b042ff0ac7a422082412dd5140271f8d02133e0c00062e65"
+      "sha256": "efd94a733ebe1fbc7bb74dd0e68a90852b823547cc82172a6e9663eac00b7581"
     },
     {
       "path": "story/ep2/umi2_10.json",
@@ -201,7 +201,7 @@
       "episode": "ep2",
       "section": "umi2_10",
       "entry_count": 363,
-      "sha256": "f9ea830c69fe19286e0e3f276c9eebb71d21601c5a49b5240c39d891eb3e70bd"
+      "sha256": "bc670e80a580b15d8ec86a1e7e4cbe216643da5a66feb16c024903e4bd22a042"
     },
     {
       "path": "story/ep2/umi2_11.json",
@@ -209,7 +209,7 @@
       "episode": "ep2",
       "section": "umi2_11",
       "entry_count": 314,
-      "sha256": "7a3f54534c3c9b0eef8176e18924cd14966d88b9a2b228475b59a18e4dc12125"
+      "sha256": "32c6da41d43e9c028c343d0a624af0ca5edaa25dae014031ed4a171fdfa2994f"
     },
     {
       "path": "story/ep2/umi2_12.json",
@@ -217,7 +217,7 @@
       "episode": "ep2",
       "section": "umi2_12",
       "entry_count": 555,
-      "sha256": "30323cf29a6722db671636aaf5077836e3b8549b80a85e2e70d0b7f23708b553"
+      "sha256": "3b720858d65599f960bd1792aed4b99bca5cbfde8002bf4b3ed048d62ce4d722"
     },
     {
       "path": "story/ep2/umi2_13.json",
@@ -225,7 +225,7 @@
       "episode": "ep2",
       "section": "umi2_13",
       "entry_count": 412,
-      "sha256": "5ee95f3d640c1612202addc2d84963d10b2aa07fd0d25ca8f9ceb9652c4cbc0e"
+      "sha256": "f37a375a526526063be8609a10a0c5b0481b7aa247d71d136872add3c2780eea"
     },
     {
       "path": "story/ep2/umi2_14.json",
@@ -233,7 +233,7 @@
       "episode": "ep2",
       "section": "umi2_14",
       "entry_count": 384,
-      "sha256": "3a8f609f6169186a5598f45ba5ab64d3cf0bfe360fe30937a1c109f9e0cb713c"
+      "sha256": "1c16bf874a38e63bcb34633b7eee89c770e695740cbab1d768ff1e44ba24d6f3"
     },
     {
       "path": "story/ep2/umi2_15.json",
@@ -241,7 +241,7 @@
       "episode": "ep2",
       "section": "umi2_15",
       "entry_count": 445,
-      "sha256": "46af95eb31c074c2d8dcd74a89c2413fd1cb0f9ab76e8d290b5d2d972b7e3194"
+      "sha256": "a594928aee2ce547587c52b596256c44987aca2118bbcd1a719fb46467faa73a"
     },
     {
       "path": "story/ep2/umi2_16.json",
@@ -249,7 +249,7 @@
       "episode": "ep2",
       "section": "umi2_16",
       "entry_count": 303,
-      "sha256": "f8da242f5a33d9c83b02841e5cf0a6506e97844802e4ee30d2fb0033d3e141f1"
+      "sha256": "b0dfca3314f88bfd4f9d6a278671d40aa3f21eb01a227c5e2d7d92a24590c9a9"
     },
     {
       "path": "story/ep2/umi2_17.json",
@@ -257,7 +257,7 @@
       "episode": "ep2",
       "section": "umi2_17",
       "entry_count": 97,
-      "sha256": "84123312975d95bc732209c9399a85eb088dcf1d8080c8c7723649dc17035a45"
+      "sha256": "0bcd751fc1899317ea689bb1a8e171f4cb4b82750f1a264ed656274a49d0a407"
     },
     {
       "path": "story/ep2/umi2_18.json",
@@ -265,7 +265,7 @@
       "episode": "ep2",
       "section": "umi2_18",
       "entry_count": 209,
-      "sha256": "f9ae7d0d324ee45aaf31d88fae13a9d26606b1f73a3d4227d324200af6e2947d"
+      "sha256": "a6ff84faf774ebe7dafad7526c81a06bccb4261315f84af01643a5a8454c9b09"
     },
     {
       "path": "story/ep2/umi2_2.json",
@@ -273,7 +273,7 @@
       "episode": "ep2",
       "section": "umi2_2",
       "entry_count": 319,
-      "sha256": "513f9e51a7c5b271210dfe15c861c72fa448ea6003df8edb1ef3a24d21fddb9f"
+      "sha256": "ee84b63d5c77d05128871509f229876087c4cbc24f3555d66542c5448dbdae3d"
     },
     {
       "path": "story/ep2/umi2_3.json",
@@ -281,7 +281,7 @@
       "episode": "ep2",
       "section": "umi2_3",
       "entry_count": 451,
-      "sha256": "22be2832523444e4993b7f2b9b65dc6442549545bac153895a1a369ee8d1da86"
+      "sha256": "c123e2778a56e8ffc79afd594605f7ad741e227b05d06502e05f219d90e6aaa7"
     },
     {
       "path": "story/ep2/umi2_4.json",
@@ -289,7 +289,7 @@
       "episode": "ep2",
       "section": "umi2_4",
       "entry_count": 380,
-      "sha256": "132afb261fbe341ae74510c42c01e4ec0f64a6d292e543ae6bc444fe885ba343"
+      "sha256": "fe7618a768473ccda5c4078ce58e55a87935aedc4f81f5d302f5f83dabf570ca"
     },
     {
       "path": "story/ep2/umi2_5.json",
@@ -297,7 +297,7 @@
       "episode": "ep2",
       "section": "umi2_5",
       "entry_count": 418,
-      "sha256": "31c96b14ee74a3909f17970cb663fafc39b6c89ebea4d932d4b2fd193049bb71"
+      "sha256": "98ec7b46a04698bf215d1030cafd1eab3e5637c5c013067b577e3b7386339c37"
     },
     {
       "path": "story/ep2/umi2_6.json",
@@ -305,7 +305,7 @@
       "episode": "ep2",
       "section": "umi2_6",
       "entry_count": 366,
-      "sha256": "fc020cb80ed64e86366c3699f6e15d327e548a43ec8259126e386d545069eba7"
+      "sha256": "e069b4f913cd24d015d363538c6aba3ca46638aa6ccd6a096a4f9974a88e3f72"
     },
     {
       "path": "story/ep2/umi2_7.json",
@@ -313,7 +313,7 @@
       "episode": "ep2",
       "section": "umi2_7",
       "entry_count": 460,
-      "sha256": "337e0b426f2e358c296cb50597c4c0e7fd3a7b9a427a74c831a09c421f0e27b4"
+      "sha256": "766a625f77dbb7b59e724fe9fb1f2014bddb0b1254de54353e0c58e755eeab6a"
     },
     {
       "path": "story/ep2/umi2_8.json",
@@ -321,7 +321,7 @@
       "episode": "ep2",
       "section": "umi2_8",
       "entry_count": 259,
-      "sha256": "670c8d214063a02c93d093c951f52215c54a65a11c11ffbe2ef59ff3a8f8ad97"
+      "sha256": "46887e3832ba8f12c59fb631266c022b083293637c0f2da91176a9e96113dc94"
     },
     {
       "path": "story/ep2/umi2_9.json",
@@ -329,7 +329,7 @@
       "episode": "ep2",
       "section": "umi2_9",
       "entry_count": 370,
-      "sha256": "22b3b4c84f8902f1355b3d546ddb4a1048c2a8d6fedbfb1b1995c6e036c173bc"
+      "sha256": "342969548ebb1a64b1c555c622f24dbc9ad950483dd192d69740f4ad5fe72996"
     },
     {
       "path": "story/ep2/umi2_op.json",
@@ -337,7 +337,7 @@
       "episode": "ep2",
       "section": "umi2_op",
       "entry_count": 214,
-      "sha256": "423c74d0ed0d819d4245cd61acafb07bf96a9e629498504bac9c89123e566a13"
+      "sha256": "612ded02457afb8b8e87eea3e472b4a46869f57088f189e7c617798d11b91bad"
     },
     {
       "path": "story/ep2/ura_teatime_2.json",
@@ -345,7 +345,7 @@
       "episode": "ep2",
       "section": "ura_teatime_2",
       "entry_count": 128,
-      "sha256": "410a4741a044925f87a35f72566514112c31b9d2eff24f47780db768bcf4f4ee"
+      "sha256": "9a28a2b1fe66f31369d9678db8a43ce05363f4c13a13f32c6e5ea576223e0cae"
     },
     {
       "path": "story/ep3/teatime_3.json",
@@ -353,7 +353,7 @@
       "episode": "ep3",
       "section": "teatime_3",
       "entry_count": 80,
-      "sha256": "cb34840f013240e36a388e83b831b25978b0828f94088baa7ec463d41522b4e4"
+      "sha256": "eb6254a2256853404dfa788cb6d10b4831884784c09ceab31e901d3154eb7279"
     },
     {
       "path": "story/ep3/umi3_1.json",
@@ -361,7 +361,7 @@
       "episode": "ep3",
       "section": "umi3_1",
       "entry_count": 306,
-      "sha256": "1b46dc7f8fce9872a9230513cf6836ee619bf8b0a5f039269c9f02eba75414f4"
+      "sha256": "1ed1c3b820cbc69f273ec5ce138b5450b4fe97a739a99a8b80bb643f5a7ae99c"
     },
     {
       "path": "story/ep3/umi3_10.json",
@@ -369,7 +369,7 @@
       "episode": "ep3",
       "section": "umi3_10",
       "entry_count": 312,
-      "sha256": "66820c0c8187689af1bba7e62d9d4a5dc1c4d1906f4f3bc525191e6cc8230b80"
+      "sha256": "2cd9b51a9406f26db3ff094159c87df1a8dace778f252a8529b6efd0802a378d"
     },
     {
       "path": "story/ep3/umi3_11.json",
@@ -377,7 +377,7 @@
       "episode": "ep3",
       "section": "umi3_11",
       "entry_count": 337,
-      "sha256": "e60d5d5ee27e8ee57e257db688fb83afaa32ad94863b06d2a9db2ad5d0b74651"
+      "sha256": "7294b796035af9063c6af32479acd8fdec061db5cdc1ff175b16261abc5abfae"
     },
     {
       "path": "story/ep3/umi3_12.json",
@@ -385,7 +385,7 @@
       "episode": "ep3",
       "section": "umi3_12",
       "entry_count": 474,
-      "sha256": "c0e3cd61dfc05966df44efc958f9070d21eb6cb7a4178c2ac0826cbcc94c8ecb"
+      "sha256": "2ddac7c30071d8b4409b72e92553ced3d9d9e5ce1a92eb2001ec9fc5ef986dd9"
     },
     {
       "path": "story/ep3/umi3_13.json",
@@ -393,7 +393,7 @@
       "episode": "ep3",
       "section": "umi3_13",
       "entry_count": 291,
-      "sha256": "0ecb643c3c71f063ec3c53cffa3daef4f7843e27587d5e7418d4201a01213cf8"
+      "sha256": "a61c6959ddc6d926092e2e4843fb74a78b7763cfe47a2131aabce1775a8ad5d8"
     },
     {
       "path": "story/ep3/umi3_14.json",
@@ -401,7 +401,7 @@
       "episode": "ep3",
       "section": "umi3_14",
       "entry_count": 575,
-      "sha256": "3341eae4500c5113a62e87ba4e36178f14cafd09215a419ebfce1d4bb141a6dd"
+      "sha256": "83b3a0bb21459a7b52011e3dca2fa2f3ac9bc04db25f52b5e6c82e74a9db0314"
     },
     {
       "path": "story/ep3/umi3_15.json",
@@ -409,7 +409,7 @@
       "episode": "ep3",
       "section": "umi3_15",
       "entry_count": 411,
-      "sha256": "01bbd868e18b27a3d9d30ca917355f2f04ac22267ae44a143cf97548ef1d11e9"
+      "sha256": "863e00a66c6e2662c1a737c67fd5351aea1840bfac77f3c81f9c77e075e40550"
     },
     {
       "path": "story/ep3/umi3_16.json",
@@ -417,7 +417,7 @@
       "episode": "ep3",
       "section": "umi3_16",
       "entry_count": 384,
-      "sha256": "e01cea464978d728364474ab9fa96d70e4862adb82e382b7cff6e64d704c8619"
+      "sha256": "f9b1ee66659c310a1358e6217f66b2f0039907dc6b4fad3df804db518fff4c62"
     },
     {
       "path": "story/ep3/umi3_17.json",
@@ -425,7 +425,7 @@
       "episode": "ep3",
       "section": "umi3_17",
       "entry_count": 1037,
-      "sha256": "73efab05a8d93ae8b80624302b133261ca1a230ccee74c6ca8abe88def6a43b1"
+      "sha256": "c3174d70737a67e3b10b4e444635d60b6bc8cb450107f46dabf6a07b180bbf1c"
     },
     {
       "path": "story/ep3/umi3_18.json",
@@ -433,7 +433,7 @@
       "episode": "ep3",
       "section": "umi3_18",
       "entry_count": 205,
-      "sha256": "f6c849b0277dff5ecb5e2f98e76c132449778a0c9c86454b0276f4c426240e27"
+      "sha256": "de675dd6bea395f11a965d00eb93573f166f986a73d7852c4faeba3e91ce9e9b"
     },
     {
       "path": "story/ep3/umi3_2.json",
@@ -441,7 +441,7 @@
       "episode": "ep3",
       "section": "umi3_2",
       "entry_count": 387,
-      "sha256": "47ef3d19a439a1fc79a100713858bf8e13c7fef93b8dc2b29f50ea1db6db1733"
+      "sha256": "5f9bfa87c412c8c5b71772053f26bd2ddb5f0062de0d390467675dc914f4c6d2"
     },
     {
       "path": "story/ep3/umi3_3.json",
@@ -449,7 +449,7 @@
       "episode": "ep3",
       "section": "umi3_3",
       "entry_count": 334,
-      "sha256": "7da953c61f756d7fe6c9fe1d174f4b48fbffe867ecadfe0cdc7dc3f6152c5583"
+      "sha256": "646f2bf73c636af4f25d617e04ec5a3ed8131ad6e9c7192de8db2c92309012c5"
     },
     {
       "path": "story/ep3/umi3_4.json",
@@ -457,7 +457,7 @@
       "episode": "ep3",
       "section": "umi3_4",
       "entry_count": 385,
-      "sha256": "0ee168521213ffc36d7c52c6edce1fc569baa1256f773bfdf5f2d61420c27480"
+      "sha256": "bf6dc3c3244ae922981c64405086928912a386d19f27dffe645c53ca913b0095"
     },
     {
       "path": "story/ep3/umi3_5.json",
@@ -465,7 +465,7 @@
       "episode": "ep3",
       "section": "umi3_5",
       "entry_count": 638,
-      "sha256": "aed0aad903e36634ad0b68b1aa1bca7032649bfc88ec5cad323f11515e5ccb46"
+      "sha256": "08deaf94d0bdaa599683d97fc669f0513d63b30e9b6dbe0cc48584a7c8ace130"
     },
     {
       "path": "story/ep3/umi3_6.json",
@@ -473,7 +473,7 @@
       "episode": "ep3",
       "section": "umi3_6",
       "entry_count": 453,
-      "sha256": "af38d3b649fd89bb9aae0e31b601f83edd780d03037b0d1a75eeedcd55191b39"
+      "sha256": "553caf758f33ab3ddac98ed3e90b72607c1769e981a0a6f9ba7ac4bb8b875a42"
     },
     {
       "path": "story/ep3/umi3_7.json",
@@ -481,7 +481,7 @@
       "episode": "ep3",
       "section": "umi3_7",
       "entry_count": 301,
-      "sha256": "4ffb2780099e4e876e0b4df2d097cb09ca898024874c66a4797d7b11ff53e578"
+      "sha256": "53fd8a2488e7e0d58f5afa7a749ffa3d92469c88177a79a3a1c5defafbfa647e"
     },
     {
       "path": "story/ep3/umi3_8.json",
@@ -489,7 +489,7 @@
       "episode": "ep3",
       "section": "umi3_8",
       "entry_count": 277,
-      "sha256": "2813e41629c5c31f620f8803190b2aba26897e82f0e1b693e079cdd83dca4c44"
+      "sha256": "418789ea8517e7920be272b4b0039b48c345fc05bedf0f3a5bf079bfd1830152"
     },
     {
       "path": "story/ep3/umi3_9.json",
@@ -497,7 +497,7 @@
       "episode": "ep3",
       "section": "umi3_9",
       "entry_count": 302,
-      "sha256": "29622003055db94573a9654b71ff8a0bb482ba21010a0740f1c356644e7fef32"
+      "sha256": "87b4d983943d0be2e633ef56325b03cbfb2514f6939e7660bbae6355fef55fef"
     },
     {
       "path": "story/ep3/umi3_op.json",
@@ -505,7 +505,7 @@
       "episode": "ep3",
       "section": "umi3_op",
       "entry_count": 172,
-      "sha256": "6f7af650cf60a6c6e63b8afa5e50e1e008b0ad5a968e82ba380168ce14e50e18"
+      "sha256": "3cdb89bb9692888e02e3e67b41b4ff900c11a956c1dc867ac02ddcd05215a266"
     },
     {
       "path": "story/ep3/ura_teatime_3.json",
@@ -513,7 +513,7 @@
       "episode": "ep3",
       "section": "ura_teatime_3",
       "entry_count": 233,
-      "sha256": "3313ea4809cc7f23896d530d7c80483589c264d421308d38af24bb041b906102"
+      "sha256": "c6ac7f3dfed91028e7ed8d613f877a6f140d2ed6194153421f8030c2ebce9d58"
     },
     {
       "path": "story/ep4/teatime_4.json",
@@ -521,7 +521,7 @@
       "episode": "ep4",
       "section": "teatime_4",
       "entry_count": 824,
-      "sha256": "b5237753e1c04e40fff55e3cbf6e1a5abdc29b20038b04f92b7ec014f70dc06d"
+      "sha256": "bb856b00f4ab4e064d5c6d9d7c229146e0a6ccc1f7b5e04a612c9a2b06f06a36"
     },
     {
       "path": "story/ep4/umi4_1.json",
@@ -529,7 +529,7 @@
       "episode": "ep4",
       "section": "umi4_1",
       "entry_count": 210,
-      "sha256": "61efe2ac3baa22882ebae279122be3a5365e58ffccba8539fadee4989b479600"
+      "sha256": "21454e2fc55d82740470fb80fd76a28597b5215d7da995cb3404fa5bd15244a4"
     },
     {
       "path": "story/ep4/umi4_10.json",
@@ -537,7 +537,7 @@
       "episode": "ep4",
       "section": "umi4_10",
       "entry_count": 338,
-      "sha256": "e6b0317ebbad8ce0d22581c025b8dc3ba52c40c69e53d57d88b57e7e996caccd"
+      "sha256": "8bca27fa449f541081072c7369b0728eb91f38f405e90f34f09c4e0592c74b10"
     },
     {
       "path": "story/ep4/umi4_11.json",
@@ -545,7 +545,7 @@
       "episode": "ep4",
       "section": "umi4_11",
       "entry_count": 599,
-      "sha256": "05721e7671c47ecac0dace97bbcbeb9f129c9883cf3f9a5bff98abc4b23e2570"
+      "sha256": "4bd5343aa5d15c59fb604696c84d7ff90173ec0d7f321702ecd30804c3454c42"
     },
     {
       "path": "story/ep4/umi4_12.json",
@@ -553,7 +553,7 @@
       "episode": "ep4",
       "section": "umi4_12",
       "entry_count": 374,
-      "sha256": "b0deed192b797936253a7dd2fb37e0165530b32fde476d54c30ad435dacba751"
+      "sha256": "a98bdedf493a190aada4da02595510e457a968a3558c604449a21ee3040046d2"
     },
     {
       "path": "story/ep4/umi4_13.json",
@@ -561,7 +561,7 @@
       "episode": "ep4",
       "section": "umi4_13",
       "entry_count": 500,
-      "sha256": "4dff887d29914da08016459e15b5b0f982fcbbb871da23c4cd399663d062ec89"
+      "sha256": "ed96a90d143dd4f87187a1749287d91b4c01c649838b78141efb88c31f5d65c0"
     },
     {
       "path": "story/ep4/umi4_14.json",
@@ -569,7 +569,7 @@
       "episode": "ep4",
       "section": "umi4_14",
       "entry_count": 364,
-      "sha256": "ded4ecfd4468844846c62e665155f8cd858ea1e79f8199242f016c76a47deda2"
+      "sha256": "5c2c90219c43a2d8e833dabeedf5e2fb4d23bf903656b43655b2237410432942"
     },
     {
       "path": "story/ep4/umi4_15.json",
@@ -577,7 +577,7 @@
       "episode": "ep4",
       "section": "umi4_15",
       "entry_count": 241,
-      "sha256": "68bf9ceb71750a4b6a2d8b59a309eeb797692e4c10b4066858b355ddef1f373e"
+      "sha256": "414ecdef47681752bce7e4c8431eda5f3aab2aecbae71f7b6bf1586574d6e841"
     },
     {
       "path": "story/ep4/umi4_16.json",
@@ -585,7 +585,7 @@
       "episode": "ep4",
       "section": "umi4_16",
       "entry_count": 1146,
-      "sha256": "28690d8e2c0c471619d199d3a2a865a170469856009e391d8884f8bcb7dd027a"
+      "sha256": "fe7a76d27d836f0896427cb688890b01d1eeef9c56612de1d8b4272b591e0675"
     },
     {
       "path": "story/ep4/umi4_17.json",
@@ -593,7 +593,7 @@
       "episode": "ep4",
       "section": "umi4_17",
       "entry_count": 638,
-      "sha256": "ddcf4cac57f74acd2042ba00dbc05c76c00155b67fdabed5f63fbede8b3e8d54"
+      "sha256": "621690b7cc5f02e8b9898fcd573d22555b10759679e3c92fb24dfdc00a77a13b"
     },
     {
       "path": "story/ep4/umi4_18.json",
@@ -601,7 +601,7 @@
       "episode": "ep4",
       "section": "umi4_18",
       "entry_count": 761,
-      "sha256": "eafe1f4a14ab8d1fa50615e613a5bbaadd6ff0b82ec245dd33a3559d9ea9c8e7"
+      "sha256": "892a4665b86ff18e09935545afdc5154b2225bba33541158440f977493ad50ec"
     },
     {
       "path": "story/ep4/umi4_19.json",
@@ -609,7 +609,7 @@
       "episode": "ep4",
       "section": "umi4_19",
       "entry_count": 390,
-      "sha256": "cd58504ad9bea51baedd72ae35029ce7605b9e521d1b4f5e809d568f33e7fd90"
+      "sha256": "155709f5c268e0be9bf8cd379d3a4a0abf49e109643d887c5fdb31eeeb7b46bb"
     },
     {
       "path": "story/ep4/umi4_2.json",
@@ -617,7 +617,7 @@
       "episode": "ep4",
       "section": "umi4_2",
       "entry_count": 499,
-      "sha256": "347dadbaf709ddbd13ed0370ea3c73ea14773a60021afb0a70251537b2c3e19f"
+      "sha256": "5900ac7cef8ddf88e59138c785f78c854be182ef78fad24506f2bb99bd6388b5"
     },
     {
       "path": "story/ep4/umi4_3.json",
@@ -625,7 +625,7 @@
       "episode": "ep4",
       "section": "umi4_3",
       "entry_count": 382,
-      "sha256": "b1622b9340ece1b6cf8780b50dafe47d5becf8e767e89e9c8f1fba4da0b98c6f"
+      "sha256": "da0ac97da6644b12768ec58d3e8bbdf46425eb4c46bae6489fe79d6b4fc62fba"
     },
     {
       "path": "story/ep4/umi4_4.json",
@@ -633,7 +633,7 @@
       "episode": "ep4",
       "section": "umi4_4",
       "entry_count": 326,
-      "sha256": "c3f6554f32a9f3d37d5b1a8f822e92fdcb4a6007aaa9b1a4002e28c59c86a717"
+      "sha256": "5eb41f2ca37421b99875b448f9c756e9da98b3fcab5ed8aa3b5a2d1dc32d753e"
     },
     {
       "path": "story/ep4/umi4_5.json",
@@ -641,7 +641,7 @@
       "episode": "ep4",
       "section": "umi4_5",
       "entry_count": 514,
-      "sha256": "b29d0302f2604c16169d6e9348be2f6ab0d64a78c006b25d746c52e8b8d3927e"
+      "sha256": "aee4539aaeee5553bf10a9e2cc29e4e09713a182258f76493e4413889d3e1d75"
     },
     {
       "path": "story/ep4/umi4_6.json",
@@ -649,7 +649,7 @@
       "episode": "ep4",
       "section": "umi4_6",
       "entry_count": 418,
-      "sha256": "f6d508b05beaa198dabc22214550278ea951205f7099319ef12659d8c6ae898e"
+      "sha256": "828945d603f12a4dfb9c59d7feeb429acc67287ece48afd1c247dace157e8e9f"
     },
     {
       "path": "story/ep4/umi4_7.json",
@@ -657,7 +657,7 @@
       "episode": "ep4",
       "section": "umi4_7",
       "entry_count": 489,
-      "sha256": "e6ab84f3724135c1585e1a55127716510b01908b2fd1dc83f19b6385c1cb0a38"
+      "sha256": "e612adfb6bddfa9806271d76f39af53972a3bd4f06aee12c66f9ce1ac994047b"
     },
     {
       "path": "story/ep4/umi4_8.json",
@@ -665,7 +665,7 @@
       "episode": "ep4",
       "section": "umi4_8",
       "entry_count": 480,
-      "sha256": "e8f33e6f9105c10914c149c93c31cf462cfb7f38427ec42f1f7f990d384b3e45"
+      "sha256": "310ea63903dde6a592d7760fbd4c9c5eb9453a46a6ad9fb8c68c965114ff7bc1"
     },
     {
       "path": "story/ep4/umi4_9.json",
@@ -673,7 +673,7 @@
       "episode": "ep4",
       "section": "umi4_9",
       "entry_count": 378,
-      "sha256": "d25718a151135d331f5daca3cdafc1a91af1cfba234ee64ff65e0842c2e96b6e"
+      "sha256": "d5f01a73fa5920e5ea3615537f6375bc775b0279ae613aa058b33352377c50d2"
     },
     {
       "path": "story/ep4/umi4_op.json",
@@ -681,7 +681,7 @@
       "episode": "ep4",
       "section": "umi4_op",
       "entry_count": 58,
-      "sha256": "3be05dacb3ac48614b0f216d8a8ec7dc9f3f6971279e336289e6e1c640448bb4"
+      "sha256": "20253dcbb6143c2b7a63737d2c6fd071774da5c616304546980dac7e7cfef0ae"
     },
     {
       "path": "story/ep4/ura_teatime_4.json",
@@ -689,7 +689,7 @@
       "episode": "ep4",
       "section": "ura_teatime_4",
       "entry_count": 83,
-      "sha256": "36d6e64038eb026d348a059335fb5f400709521395d2fcb8e282b71a7838a4bb"
+      "sha256": "f8ae72d442173c24d6a479c8504fdd5db2fd431e126bb0b059e4a67053e3b3fa"
     },
     {
       "path": "story/ep5/teatime_5.json",
@@ -697,7 +697,7 @@
       "episode": "ep5",
       "section": "teatime_5",
       "entry_count": 98,
-      "sha256": "99104ad6cf4c8defe5e20e41e517166a584a745e75e38e01d6e82f853e07fd33"
+      "sha256": "44fb234c35e0dcb14b4bbbd4b1e3c9438136144ce0453d6eefdeff6b14f5d7d0"
     },
     {
       "path": "story/ep5/umi5_1.json",
@@ -705,7 +705,7 @@
       "episode": "ep5",
       "section": "umi5_1",
       "entry_count": 421,
-      "sha256": "92d5732e0b15bf903ba0adce4b9335757f611bf9776b65d59de93fd1f289cad6"
+      "sha256": "a172773afc25aee2273e3bfb85a2ad809e15bc2689bd30d8a8a3177fa05a3f3f"
     },
     {
       "path": "story/ep5/umi5_10.json",
@@ -713,7 +713,7 @@
       "episode": "ep5",
       "section": "umi5_10",
       "entry_count": 490,
-      "sha256": "325028cf38fd63ebaa27174bc00482389ed83a2fc330ed7209504af4df770388"
+      "sha256": "2b0ae9dac07e7b93ccea50e00ac75b34c916420984ec836d07a6e5d0f11fd01f"
     },
     {
       "path": "story/ep5/umi5_11.json",
@@ -721,7 +721,7 @@
       "episode": "ep5",
       "section": "umi5_11",
       "entry_count": 963,
-      "sha256": "b1c2fdb16eb59ca7caa072d4edf4ac5dbf405e61a95c4adf54da86ebcdb0c361"
+      "sha256": "d690f6d233aee6bcf8ae689ea5fb14c22896cf5158c4cb8b2e04ea6e70ad9450"
     },
     {
       "path": "story/ep5/umi5_12.json",
@@ -729,7 +729,7 @@
       "episode": "ep5",
       "section": "umi5_12",
       "entry_count": 400,
-      "sha256": "815362204cff10fc47244df6414da21900913fe34f5e8d5d6d13c8730c63af73"
+      "sha256": "8be962c174b093962b1d2af89d7238fc4602f22408e5c7066fecc2156063e327"
     },
     {
       "path": "story/ep5/umi5_13.json",
@@ -737,7 +737,7 @@
       "episode": "ep5",
       "section": "umi5_13",
       "entry_count": 580,
-      "sha256": "54d9570dc85468d05ab8645c303b3ac517a67aab357a560e19fb27f337b1c47f"
+      "sha256": "477e204c0cb6d5d16bd7e39e357ea9285707ed8d76766fd7a66306cf65df23a5"
     },
     {
       "path": "story/ep5/umi5_14.json",
@@ -745,7 +745,7 @@
       "episode": "ep5",
       "section": "umi5_14",
       "entry_count": 1182,
-      "sha256": "ae6dece91864272276d97141c7dacf1a885dd816a595f52f8964d4c57497ff93"
+      "sha256": "844df3b31caeb5a427738df9d9fff858361c3283ca8c54c267a2666851b3e601"
     },
     {
       "path": "story/ep5/umi5_15.json",
@@ -753,7 +753,7 @@
       "episode": "ep5",
       "section": "umi5_15",
       "entry_count": 111,
-      "sha256": "2db4d5a7aebb4d68b99438c8e1923e9fae1d44c83dc10095b5f58944d05d3a19"
+      "sha256": "0f74bfd768517e403d071e2bda96f69a214eee40fbdb87938ddc228ea97dddf9"
     },
     {
       "path": "story/ep5/umi5_2.json",
@@ -761,7 +761,7 @@
       "episode": "ep5",
       "section": "umi5_2",
       "entry_count": 407,
-      "sha256": "06e750054d61dbeea303c3fe781e21766935699057aefbd0cf4debd0d1cbdd29"
+      "sha256": "26a3eb3c370f14bcd19440e194e70971d363b11f6ab454b2cf360f53dd4d281b"
     },
     {
       "path": "story/ep5/umi5_3.json",
@@ -769,7 +769,7 @@
       "episode": "ep5",
       "section": "umi5_3",
       "entry_count": 306,
-      "sha256": "199d311774c03771c6b20ab88e2a21066e4f1e2363e2cd5e91b32e829afc6fd6"
+      "sha256": "7115db6c1a4e97fe80889525602fe69b64d6486deed98f0b5534cad62eeb1188"
     },
     {
       "path": "story/ep5/umi5_4.json",
@@ -777,7 +777,7 @@
       "episode": "ep5",
       "section": "umi5_4",
       "entry_count": 258,
-      "sha256": "c62b7a741e08908e28829f6e020c5ac4dff06c7ff725f094e4b1830faf369476"
+      "sha256": "3769f4103cdeef040200df0b9a0f99c2fb2c44cd0c6c7611bc85e11529deebd3"
     },
     {
       "path": "story/ep5/umi5_5.json",
@@ -785,7 +785,7 @@
       "episode": "ep5",
       "section": "umi5_5",
       "entry_count": 427,
-      "sha256": "7a11eeffbd396f6bd40690a270485ead1cd8636775030c1780df09c982506e42"
+      "sha256": "98a154551fad3beb214a439069d42bb180eb8cd98598e440359c6b581ed57763"
     },
     {
       "path": "story/ep5/umi5_6.json",
@@ -793,7 +793,7 @@
       "episode": "ep5",
       "section": "umi5_6",
       "entry_count": 259,
-      "sha256": "1fe0ac1da981d8dc63ccb196f57c24c721878b8a9fd43839a230e538cdd89ec8"
+      "sha256": "cfb05d576733132622aa0ef92b74fecaa50bc1379079a8c3d9eff4d510bc77d1"
     },
     {
       "path": "story/ep5/umi5_7.json",
@@ -801,7 +801,7 @@
       "episode": "ep5",
       "section": "umi5_7",
       "entry_count": 313,
-      "sha256": "67f74e05a295812fefc29ac8c229ba7dc886d64959be5f884457725ba8a66002"
+      "sha256": "2d4ec917c0e523f457005294063f22b3426debb6d6795b723e9a192ba128afd0"
     },
     {
       "path": "story/ep5/umi5_8.json",
@@ -809,7 +809,7 @@
       "episode": "ep5",
       "section": "umi5_8",
       "entry_count": 411,
-      "sha256": "51a495ff3dafed733ebd7f5bca8828ff9b186b9109e9899c0f56547b21af1e23"
+      "sha256": "096b527faea0025ed4df832805011501157b39720c9dbfb05d4eadf891f05e0e"
     },
     {
       "path": "story/ep5/umi5_9.json",
@@ -817,7 +817,7 @@
       "episode": "ep5",
       "section": "umi5_9",
       "entry_count": 230,
-      "sha256": "8f5d78a03f1464f134784c95c942eccc3448ec2dcc79969fa12ec1e421880140"
+      "sha256": "7e105a4a2428985cf9ccc1674dad58bf379ca90ba5a890a74eefa3e327274e71"
     },
     {
       "path": "story/ep5/umi5_op.json",
@@ -825,7 +825,7 @@
       "episode": "ep5",
       "section": "umi5_op",
       "entry_count": 243,
-      "sha256": "b14e26aad6f248668ca43403db14e47ad02fb0691bc2e9e162706324b45bce70"
+      "sha256": "8a3fe2ce9c4dd604fffd20a3a653edeaf1c88b5e93e5885a3621111a78a877d4"
     },
     {
       "path": "story/ep5/ura_teatime_5.json",
@@ -833,7 +833,7 @@
       "episode": "ep5",
       "section": "ura_teatime_5",
       "entry_count": 739,
-      "sha256": "ee5ecf8c4e30cb03b035e181329c72a01f134421efe465b43ceebb21687a98dc"
+      "sha256": "b45936caf82d7fb0ba68c2f2041942b754c153d52878b55976f145e835bd1f22"
     },
     {
       "path": "story/ep6/teatime_6.json",
@@ -841,7 +841,7 @@
       "episode": "ep6",
       "section": "teatime_6",
       "entry_count": 182,
-      "sha256": "bf08ec4c0f09ad2e4ebaf207eae322d648d09d57024eecb3befb121759ddf2f4"
+      "sha256": "1b174e36bda66644fb5e7703362b92d697fd13fbdd9e5952cbb2ff83977a7655"
     },
     {
       "path": "story/ep6/umi6_1.json",
@@ -849,7 +849,7 @@
       "episode": "ep6",
       "section": "umi6_1",
       "entry_count": 301,
-      "sha256": "0d85cf7f029f15467678a17e81ac9f222a5f7c16d28d9fb2140e40713a7ba8bb"
+      "sha256": "7655d9d823fb68c8815289acc9a0fb858f0d18b7f872abc1d0255e62885f7dc6"
     },
     {
       "path": "story/ep6/umi6_10.json",
@@ -857,7 +857,7 @@
       "episode": "ep6",
       "section": "umi6_10",
       "entry_count": 452,
-      "sha256": "ed289747dd898f20307c57eea6ad6e5f8d9a9ee92085b02f7b70eba40c0a0270"
+      "sha256": "a75f255377820b6b49f31a3fa8ac64322ca034bda9433e8caea021b3143eca2c"
     },
     {
       "path": "story/ep6/umi6_11.json",
@@ -865,7 +865,7 @@
       "episode": "ep6",
       "section": "umi6_11",
       "entry_count": 435,
-      "sha256": "07d3982f544d247a41749721ec261a5d0444ae1c98dc252bd8837c1444a0ee06"
+      "sha256": "3b94c9307e5517e7d2e730483451c4652f4e9dc89e723d5479c19c8741fbabbb"
     },
     {
       "path": "story/ep6/umi6_12.json",
@@ -873,7 +873,7 @@
       "episode": "ep6",
       "section": "umi6_12",
       "entry_count": 416,
-      "sha256": "8d362d5cced307e063312efea42359649b99cb3df595cc1f7d583f4e18586a27"
+      "sha256": "5b5829f8f220741362d0afd7299698c2261d7af10a4f40b16c840f930d727f4f"
     },
     {
       "path": "story/ep6/umi6_13.json",
@@ -881,7 +881,7 @@
       "episode": "ep6",
       "section": "umi6_13",
       "entry_count": 396,
-      "sha256": "7afeb60e09c4d042180144a9e7d2a854b8d0d25d0e70f80ea9aeab24c5cfcbfd"
+      "sha256": "69275e3b22ee61e090a596acd73e6ebac6ad68a10660870052238482f56e824b"
     },
     {
       "path": "story/ep6/umi6_14.json",
@@ -889,7 +889,7 @@
       "episode": "ep6",
       "section": "umi6_14",
       "entry_count": 437,
-      "sha256": "397c9acc38ed0b5ab664df3dfcaabcc4d585b403dbe1968d0283e909b4bdf761"
+      "sha256": "a6f3dc1a262b022e3d33c69caab5b06e85d7c6a5b07da05ad56964ff134ee8a0"
     },
     {
       "path": "story/ep6/umi6_15.json",
@@ -897,7 +897,7 @@
       "episode": "ep6",
       "section": "umi6_15",
       "entry_count": 707,
-      "sha256": "5d098b6f62d792217b5dcd8dc7e3f0bed60657ae8b09d1b901271d234fc34967"
+      "sha256": "2ae5bf99315aaa78e71e8945501a6c52d14c276fa67ad74f334db07f25b68fc5"
     },
     {
       "path": "story/ep6/umi6_16.json",
@@ -905,7 +905,7 @@
       "episode": "ep6",
       "section": "umi6_16",
       "entry_count": 739,
-      "sha256": "83e86ba00e31126f5e051f0a887dfe8ddad122bdb3ebe03dbc1acd1f45dd777e"
+      "sha256": "9234e278f606cf9c651d1c80b3de7627403f4c7fd60a224a335b32f7417467ce"
     },
     {
       "path": "story/ep6/umi6_17.json",
@@ -913,7 +913,7 @@
       "episode": "ep6",
       "section": "umi6_17",
       "entry_count": 305,
-      "sha256": "8b3f56a8ae1919783953bb0424c1a461a65d0fa3a3b62ae99b5aac8861f0b126"
+      "sha256": "8243328116e21a3a41495f02ce04ecf78a3439e246639d990f803cd13b8c00d9"
     },
     {
       "path": "story/ep6/umi6_18.json",
@@ -921,7 +921,7 @@
       "episode": "ep6",
       "section": "umi6_18",
       "entry_count": 922,
-      "sha256": "fa8d8b88d5bed2585360e19f9c8b6228e2c3f2feeb1b636f914dfb254d5cfa93"
+      "sha256": "86500f3c4be8e18f1766e9eda553aa9981f31a5b75a3cadb4cb224e97f005885"
     },
     {
       "path": "story/ep6/umi6_2.json",
@@ -929,7 +929,7 @@
       "episode": "ep6",
       "section": "umi6_2",
       "entry_count": 412,
-      "sha256": "0aa076705d65fccc13e851d79fe26f6be29590108f0bc832ce26ec0e3707c12f"
+      "sha256": "f8337d65613ee399007736cd44dcb0caced1ecd230f8561b0270924a4ef53087"
     },
     {
       "path": "story/ep6/umi6_3.json",
@@ -937,7 +937,7 @@
       "episode": "ep6",
       "section": "umi6_3",
       "entry_count": 346,
-      "sha256": "204c9767b36680427ab02da76b1b013c2f9a1451f8594f023fb28e8413ea6114"
+      "sha256": "fefc045c216c575e10823970e005ca201f4b83e88922f4a04c1ae208db53b653"
     },
     {
       "path": "story/ep6/umi6_4.json",
@@ -945,7 +945,7 @@
       "episode": "ep6",
       "section": "umi6_4",
       "entry_count": 418,
-      "sha256": "671182ae26032b0a6ad3c7ba2d0e65803a90a153c282de935de1fb713ae1243c"
+      "sha256": "8bfe1a2bc991c2d0f890528cd1a065aa79df0bad1115a87bd93ed999497d3a2b"
     },
     {
       "path": "story/ep6/umi6_5.json",
@@ -953,7 +953,7 @@
       "episode": "ep6",
       "section": "umi6_5",
       "entry_count": 296,
-      "sha256": "dd9ad1ed4946d38f264724b71edf6a2a5bc339bf63f407dc5a21a6c62c49cf2a"
+      "sha256": "99b0a112998d6b314ce40573717175b9e8b662de46d11a9a3440a7ea2349b2ed"
     },
     {
       "path": "story/ep6/umi6_6.json",
@@ -961,7 +961,7 @@
       "episode": "ep6",
       "section": "umi6_6",
       "entry_count": 321,
-      "sha256": "efab6d7071e80ce9a730969cc1c93d5592ce7ac29854b96cc821d878e94bd0d0"
+      "sha256": "e3bedb9b7a45a7f18762689a4c90cbdc4ae2f49db4d340cd54519159d07b2697"
     },
     {
       "path": "story/ep6/umi6_7.json",
@@ -969,7 +969,7 @@
       "episode": "ep6",
       "section": "umi6_7",
       "entry_count": 426,
-      "sha256": "d49ecf9400f01d4f50d829b174e0fa3a7b5330469d9a8cabf0c9f2a1e3bddebd"
+      "sha256": "d10f8f9b0b2bb916be84446e552a523b0c299b7b1f2e539ab33aa9f2c91ee8dc"
     },
     {
       "path": "story/ep6/umi6_8.json",
@@ -977,7 +977,7 @@
       "episode": "ep6",
       "section": "umi6_8",
       "entry_count": 449,
-      "sha256": "097cc127163065aeaba8373dc9f37c4d0ed24180365202fb41fcb36386a15f8f"
+      "sha256": "1adc51872ae9da01814540bfaf719832bc96076810733d737604d7d42238482a"
     },
     {
       "path": "story/ep6/umi6_9.json",
@@ -985,7 +985,7 @@
       "episode": "ep6",
       "section": "umi6_9",
       "entry_count": 414,
-      "sha256": "ed0e430c901fa147dd46e912fff2fd6a86c888a189e971e7248536e4b939df75"
+      "sha256": "5148637f3ae29f60cb0d3a60c984c88c677a46d212f7b5e4a286c9575324473d"
     },
     {
       "path": "story/ep6/umi6_op.json",
@@ -993,7 +993,7 @@
       "episode": "ep6",
       "section": "umi6_op",
       "entry_count": 52,
-      "sha256": "e7a291e0fcbf53b34c7905c7c159e7b9eec94461e96bbe3000af46f50dc4a6cc"
+      "sha256": "975e9d9dac2f53607472db8fb7eef8c5999ceb12a9fbddd01296b80ba92641de"
     },
     {
       "path": "story/ep6/ura_teatime_6.json",
@@ -1001,7 +1001,7 @@
       "episode": "ep6",
       "section": "ura_teatime_6",
       "entry_count": 141,
-      "sha256": "e0312ff5fc5c885561635418eddd5b5f9671426c7cd7cd8cdeec89d8c1166293"
+      "sha256": "7ad1fc9e9f32ac96885b34ce50a11775181fd17708b3501690ccc501caa0948f"
     },
     {
       "path": "story/ep7/teatime_7.json",
@@ -1009,7 +1009,7 @@
       "episode": "ep7",
       "section": "teatime_7",
       "entry_count": 1685,
-      "sha256": "e49afe058ace10521e7040883c2f86efc37730609be67e4e619e7249ec955e3a"
+      "sha256": "56b0cedd8aaf32c27391409d671416da98bca50f1a5994a69e89e20e9ae4240b"
     },
     {
       "path": "story/ep7/umi7_1.json",
@@ -1017,7 +1017,7 @@
       "episode": "ep7",
       "section": "umi7_1",
       "entry_count": 240,
-      "sha256": "8ebc7a43882b62ca159bb6b52b79cc71bd15cacd9e0bca52ca40502a314d54fb"
+      "sha256": "5ef7c4a9314830512281b5a5871ed7499de07554ac591b36f213f4e64bb4b509"
     },
     {
       "path": "story/ep7/umi7_10.json",
@@ -1025,7 +1025,7 @@
       "episode": "ep7",
       "section": "umi7_10",
       "entry_count": 229,
-      "sha256": "b8d4bf0bdc3a7d5c9ab11af544fce75fda925234dfa6d0d22cff52f4191bb9dd"
+      "sha256": "4cd57846938bb83da930436ae64ee693be4ac2e7edc0a2b37c16f5d0699bbc44"
     },
     {
       "path": "story/ep7/umi7_11.json",
@@ -1033,7 +1033,7 @@
       "episode": "ep7",
       "section": "umi7_11",
       "entry_count": 243,
-      "sha256": "730b9e34e7c5998327b5cb50f486fb97f41d55ec4598e5d83c54f407ed4a9eb8"
+      "sha256": "fed0be3f72a85f56ceb88640defe579810e8118f2ed36a5dd099b6ef5fc6b14b"
     },
     {
       "path": "story/ep7/umi7_12.json",
@@ -1041,7 +1041,7 @@
       "episode": "ep7",
       "section": "umi7_12",
       "entry_count": 456,
-      "sha256": "e5d93117b37200b4dc5f1455ce7543b9345a3f4246fd1378a4126b302d66a37f"
+      "sha256": "e61026b09f1a1ee6edf51cf545b52077d1b94e9537058d8a857ce612e29c1ac7"
     },
     {
       "path": "story/ep7/umi7_13.json",
@@ -1049,7 +1049,7 @@
       "episode": "ep7",
       "section": "umi7_13",
       "entry_count": 425,
-      "sha256": "7e080d3c220965991302e8ab63ea6a4a0321843e5ec27a223c5ca3e499c43eb9"
+      "sha256": "851db830c6a48c27eabada0ca5ad53c2b67677353c664d6b55836b96ac6617b9"
     },
     {
       "path": "story/ep7/umi7_14.json",
@@ -1057,7 +1057,7 @@
       "episode": "ep7",
       "section": "umi7_14",
       "entry_count": 340,
-      "sha256": "5e95fe78f4284c3ef0b87d97c106e65a38cba63f746c5cb4f064636b7581a0a8"
+      "sha256": "00f220a9e4f7362b6c8026618c307cfed86f33c36dde09f2e8df74309cd01b92"
     },
     {
       "path": "story/ep7/umi7_15.json",
@@ -1065,7 +1065,7 @@
       "episode": "ep7",
       "section": "umi7_15",
       "entry_count": 365,
-      "sha256": "d3f39479dfbe8029b461bcc2f8c90f5bce222c7827306676af378618b05b747d"
+      "sha256": "f690dc064404bb7b923d83354745314998f52d1485592ae9dec15b4abcef5636"
     },
     {
       "path": "story/ep7/umi7_16.json",
@@ -1073,7 +1073,7 @@
       "episode": "ep7",
       "section": "umi7_16",
       "entry_count": 541,
-      "sha256": "12cb19084768a4c00d5f2544777ac919cae0f7d8bcbe62d96eaf48025ecd136b"
+      "sha256": "8324da4ff356406d486dae4a19bf467c394486e5f565bc7226d09cf76f69ef69"
     },
     {
       "path": "story/ep7/umi7_17.json",
@@ -1081,7 +1081,7 @@
       "episode": "ep7",
       "section": "umi7_17",
       "entry_count": 381,
-      "sha256": "e3aa39e836edfe3eb86b4ae925cf7366472181cc732c4ca85fa0ab2fb1b01f5f"
+      "sha256": "435f971d5beff232f70cd0c9b6800c13d92b3460c3cbee31a336f4e9af679ec3"
     },
     {
       "path": "story/ep7/umi7_18.json",
@@ -1089,7 +1089,7 @@
       "episode": "ep7",
       "section": "umi7_18",
       "entry_count": 233,
-      "sha256": "e6041ae4b421b3851b4e494047c228aa009254dd922d71de9edad2cc28f67302"
+      "sha256": "699a100d89af92accfc39a5f6977bd6d9a5613ac9a53dccbf50351813a8451b2"
     },
     {
       "path": "story/ep7/umi7_2.json",
@@ -1097,7 +1097,7 @@
       "episode": "ep7",
       "section": "umi7_2",
       "entry_count": 340,
-      "sha256": "e9af4a94195de0b52eae4c37001f784321342a1040d52589d12af2f6b8ab1333"
+      "sha256": "85cc8c03e04f2c89a0fceeca2a5a0db1631ca05db3ee11a00fd27f64587b93a8"
     },
     {
       "path": "story/ep7/umi7_3.json",
@@ -1105,7 +1105,7 @@
       "episode": "ep7",
       "section": "umi7_3",
       "entry_count": 255,
-      "sha256": "8c1d8c39f121a5101e89d8347ef31238b4a4dcf425356861625adbd542b703ab"
+      "sha256": "8b3769579e947328bbfa0ff1487429232ddc67fb56b0d1e575a7e72ec84656e6"
     },
     {
       "path": "story/ep7/umi7_4.json",
@@ -1113,7 +1113,7 @@
       "episode": "ep7",
       "section": "umi7_4",
       "entry_count": 259,
-      "sha256": "e9a490eca7e55616bf0114c756e79bb295a343a4f5cc18802c26d64e0cfa948d"
+      "sha256": "b73d52133bbd11ccb64bb70fb7ec3ba31b30d8f2d4f0d75bd64bb7c24b59b23b"
     },
     {
       "path": "story/ep7/umi7_5.json",
@@ -1121,7 +1121,7 @@
       "episode": "ep7",
       "section": "umi7_5",
       "entry_count": 461,
-      "sha256": "42329b28d11b0407af08ba9cb2517d8ed565d29d9506b24ac3767bb7b1da33fb"
+      "sha256": "fab4ab82681e8e42c16648e4e6e845f52e948ecaca3e31c85396aa3f33485882"
     },
     {
       "path": "story/ep7/umi7_6.json",
@@ -1129,7 +1129,7 @@
       "episode": "ep7",
       "section": "umi7_6",
       "entry_count": 311,
-      "sha256": "1a3d84ef20f204bba29f8568ae916070a8544f0c36f1c57c27ea1ed62fa11dd2"
+      "sha256": "7855b528ec4384adeb0d5508f5720b27c9a6f10a82d425941e4f2762bc604245"
     },
     {
       "path": "story/ep7/umi7_7.json",
@@ -1137,7 +1137,7 @@
       "episode": "ep7",
       "section": "umi7_7",
       "entry_count": 522,
-      "sha256": "75a5ee4ba81328d19a82f59a6e7f28f68c1947e7e75c2ca8570cbfbf499d30b7"
+      "sha256": "4348c130562bc87a56bda5934a0df80a5c57febe2296855aad17ed964bfba75d"
     },
     {
       "path": "story/ep7/umi7_8.json",
@@ -1145,7 +1145,7 @@
       "episode": "ep7",
       "section": "umi7_8",
       "entry_count": 228,
-      "sha256": "3f071e290b0027fbfdfa8744f87d7ac210b14f5945354a4e146f060f519bd4cf"
+      "sha256": "f487d9e93fd568eee12fd9a6c6f9675a3c32c241f0c9cb269f19acdd335c2ecc"
     },
     {
       "path": "story/ep7/umi7_9.json",
@@ -1153,7 +1153,7 @@
       "episode": "ep7",
       "section": "umi7_9",
       "entry_count": 264,
-      "sha256": "20494c7e904ea969015d43ac6d53337edf3995fcb3502a66a1129ed3452c0018"
+      "sha256": "cf32124fd97f4b98ad1c4a8c7a694ef987a87bbf296e762ea7e628c28a8e3cb9"
     },
     {
       "path": "story/ep7/umi7_op.json",
@@ -1161,7 +1161,7 @@
       "episode": "ep7",
       "section": "umi7_op",
       "entry_count": 135,
-      "sha256": "78b80909cff02ec9c597c4d15badcb56b4e973030c9c2f18f4b74e7ac31b6f8a"
+      "sha256": "4bae6c0053fce56a5568217977ecfe8b729399e6ed30f60b149b103577ff30fc"
     },
     {
       "path": "story/ep7/ura_teatime_7.json",
@@ -1169,7 +1169,7 @@
       "episode": "ep7",
       "section": "ura_teatime_7",
       "entry_count": 63,
-      "sha256": "b527aef9b1ce7cecbf09fdaab0a07b569c8045d9de8d3294d1a2da87b0fc7329"
+      "sha256": "4cb374f9feaa6666ecaf82439c3afe05b39bed28f6e584230cd60205ba5b0030"
     },
     {
       "path": "story/ep8/teatime_8.json",
@@ -1177,7 +1177,7 @@
       "episode": "ep8",
       "section": "teatime_8",
       "entry_count": 107,
-      "sha256": "e2dac1d5cfd183ccc9988dd42743309ff02d5e2a4a295bce624bda876fee8ae0"
+      "sha256": "16fe8e630df42054a7c98b123f178a549cda3b6e8741c0cb929c90a8200326ef"
     },
     {
       "path": "story/ep8/umi8_1.json",
@@ -1185,7 +1185,7 @@
       "episode": "ep8",
       "section": "umi8_1",
       "entry_count": 296,
-      "sha256": "09d7722d135931f54146c30379499f29654e235e73563790e7898011e955b7e1"
+      "sha256": "c661d190e9ef88b5cae6baf401e32d277fbba6c3d27c4192f36a5b598076ae66"
     },
     {
       "path": "story/ep8/umi8_10.json",
@@ -1193,7 +1193,7 @@
       "episode": "ep8",
       "section": "umi8_10",
       "entry_count": 673,
-      "sha256": "ef2b1b9e2f76a96a776df3a1573add8ebcc24ec529ec8850051e8d7c3f8851dd"
+      "sha256": "64638639fd3a7ff3c4dde7d4beb6e1cf9612990efd633763828a879042bec414"
     },
     {
       "path": "story/ep8/umi8_11.json",
@@ -1201,7 +1201,7 @@
       "episode": "ep8",
       "section": "umi8_11",
       "entry_count": 732,
-      "sha256": "5d080d76d20cf4c4b8d9142e2c0a7b2462001f7d5fcc8f68611bc14b3036ba9d"
+      "sha256": "636cab73352e56432b65be93a7de42cd45bea6affefea57e6611ee97ed970fec"
     },
     {
       "path": "story/ep8/umi8_12.json",
@@ -1209,7 +1209,7 @@
       "episode": "ep8",
       "section": "umi8_12",
       "entry_count": 437,
-      "sha256": "04cf54b1c08a67ba8d714f2b0604065cd31d1fefaaaba2c1bec61146ff6a7c69"
+      "sha256": "b84495cec2f75bd6808fb7c18d1ae370a4e31d8624a0519ae389ffb3fe5cbaa5"
     },
     {
       "path": "story/ep8/umi8_13.json",
@@ -1217,7 +1217,7 @@
       "episode": "ep8",
       "section": "umi8_13",
       "entry_count": 645,
-      "sha256": "ce6021cdad2adfcb8957bee18d39e5d04a45a1c1541475525e4baa5765089fc5"
+      "sha256": "05bc4dfcae9c0c8cf2720a5acc226d1bcdfa1bc2f46f1316bf738db682f169a9"
     },
     {
       "path": "story/ep8/umi8_14.json",
@@ -1225,7 +1225,7 @@
       "episode": "ep8",
       "section": "umi8_14",
       "entry_count": 415,
-      "sha256": "72e37159aa9ce7270a9016bd75506fca794b482b6eb508f072c52b9c1d160604"
+      "sha256": "bd23cc32ea3fb41e5a4dc51cfe85ecf3e76411f1a1029511f6d02ac28c8f71f2"
     },
     {
       "path": "story/ep8/umi8_15.json",
@@ -1233,7 +1233,7 @@
       "episode": "ep8",
       "section": "umi8_15",
       "entry_count": 632,
-      "sha256": "2e863089740147ca26ff1725c6786d0d7077f23914bd0d44834e14db6d63ade1"
+      "sha256": "4149cfc67b7f1b8c3c1b371a54dad595d2dcbaabdc53773af3942af534e94a70"
     },
     {
       "path": "story/ep8/umi8_16.json",
@@ -1241,7 +1241,7 @@
       "episode": "ep8",
       "section": "umi8_16",
       "entry_count": 1372,
-      "sha256": "01a7a8c9789b7f8decfd7a1e43d651da4fd935d235463088c2587ff293cf4b5c"
+      "sha256": "7f23af9be6650b838b63126768ad0de1a249107a8dd000b88b197d4f55892046"
     },
     {
       "path": "story/ep8/umi8_2.json",
@@ -1249,7 +1249,7 @@
       "episode": "ep8",
       "section": "umi8_2",
       "entry_count": 356,
-      "sha256": "2f736376aef22d74081a805ceb0388ee6f7b7afc6ce604b3bf187eb22e3879bd"
+      "sha256": "f8f14317ac66af5e04b982e2d687711469fcb4da3c2cefddf112dc43ff7ac0da"
     },
     {
       "path": "story/ep8/umi8_3.json",
@@ -1257,7 +1257,7 @@
       "episode": "ep8",
       "section": "umi8_3",
       "entry_count": 342,
-      "sha256": "74a59483b5194b9ba2d7c2c8f83a2ec1c23b0a2686b238a84b40267e5e6565a7"
+      "sha256": "688d4c579d337d0f18ddb107e22c2c977793aa237acb3ed61bd0d5ad6e1e16ef"
     },
     {
       "path": "story/ep8/umi8_4.json",
@@ -1265,7 +1265,7 @@
       "episode": "ep8",
       "section": "umi8_4",
       "entry_count": 414,
-      "sha256": "40c9565ed95727f8f54d4b1f8a5ee76aa66c333e51ece6b8a6ece18f72bc3af5"
+      "sha256": "763637ab78f9de06b5ec8482108ab8f740f4e8d60fefb30e545825f6eb24f11c"
     },
     {
       "path": "story/ep8/umi8_5.json",
@@ -1273,7 +1273,7 @@
       "episode": "ep8",
       "section": "umi8_5",
       "entry_count": 31,
-      "sha256": "a484d6de046e81945dd1a045625ae7e7b8fa4f85fd9db8b7d58c601a9b1ab24d"
+      "sha256": "cbabda2b6d6a7c4447e085ea99cd9201e975ce91d4f81de03829b06f383ed446"
     },
     {
       "path": "story/ep8/umi8_6.json",
@@ -1281,7 +1281,7 @@
       "episode": "ep8",
       "section": "umi8_6",
       "entry_count": 591,
-      "sha256": "ae511f815fe558153acda6300ccc38034616b9b3fbe23c7c216373df050d2a92"
+      "sha256": "792bfa30f84bbbec3626907d01fec3e78dfb1844ce3981478834fd23699cc464"
     },
     {
       "path": "story/ep8/umi8_7.json",
@@ -1289,7 +1289,7 @@
       "episode": "ep8",
       "section": "umi8_7",
       "entry_count": 689,
-      "sha256": "c3c6bac9587dea1b46eddc239ebdd1c343b4a3ca0d771218d490b7121022c357"
+      "sha256": "2f7e78c7c9401eed95e08c8425e2f36954741cb63147a7731d8529c69eb6d4ee"
     },
     {
       "path": "story/ep8/umi8_8.json",
@@ -1297,7 +1297,7 @@
       "episode": "ep8",
       "section": "umi8_8",
       "entry_count": 606,
-      "sha256": "613860815912ef459fe2352f3330ae51daf5dfa1a53ac31df0892e2c6ae51fe3"
+      "sha256": "0be3c2094d055c05d2a0900370d18b7c6c6e30c7e1656a939d2bef22b6f8e419"
     },
     {
       "path": "story/ep8/umi8_9.json",
@@ -1305,7 +1305,7 @@
       "episode": "ep8",
       "section": "umi8_9",
       "entry_count": 449,
-      "sha256": "5ef69c0c95cb027a1746df299c7ab784f9861aec4e34fee55672c7b2af355253"
+      "sha256": "7684dc25f434aac4c98c19026be0e9ccc8b25a39d0f26488e38c16467b0c7db0"
     },
     {
       "path": "story/ep8/umi8_op.json",
@@ -1313,7 +1313,7 @@
       "episode": "ep8",
       "section": "umi8_op",
       "entry_count": 119,
-      "sha256": "6911129a5523227b9274c0576a7c725b4d111dcba0c0a97aed3c2c1f9c6ff975"
+      "sha256": "f5f374c47244a97ba71c4f82af07b302df3202636971e4095970dc402f5809d9"
     },
     {
       "path": "story/ep8/ura_teatime_8.json",
@@ -1321,7 +1321,7 @@
       "episode": "ep8",
       "section": "ura_teatime_8",
       "entry_count": 404,
-      "sha256": "f68b81a3bf21c238251db7fb3f4c58874301ad12497977749d8f0c97a9ad62c8"
+      "sha256": "824dea79b603a959a655508caec7b50a3c2abb57ce87904fec5a99f0607f9761"
     },
     {
       "path": "story/omake/chiru_trailer.json",
@@ -1329,7 +1329,7 @@
       "episode": null,
       "section": "chiru_trailer",
       "entry_count": 79,
-      "sha256": "4726ea4c92f23089b2ba097a7651d317dd979b02925551eb4ef0d252307409a1"
+      "sha256": "169827cf07376a6e998a1a5c57cbf5b3b6a2039ea09ca47d5a4677270ef0548d"
     },
     {
       "path": "story/omake/o1_0.json",
@@ -1337,7 +1337,7 @@
       "episode": null,
       "section": "o1_0",
       "entry_count": 32,
-      "sha256": "c6a2204b762021b3608246aec23577720c984b0e653ad49ade61f9ebf370ae18"
+      "sha256": "4990bf8e630ff3a75cd05799defd029e5c18656862d58d1017eccbfb4e604ac6"
     },
     {
       "path": "story/omake/o2_0.json",
@@ -1345,7 +1345,7 @@
       "episode": null,
       "section": "o2_0",
       "entry_count": 37,
-      "sha256": "dfecd215fe805df8138cdda9903ad41e289e5bfec5334c4162b3f71e36826aac"
+      "sha256": "68ea42ab8a8115d75a45c02f0eaf15f8d9eb3b9f9246b29ee2f1c439d12ff640"
     },
     {
       "path": "story/omake/o3_start.json",
@@ -1353,7 +1353,7 @@
       "episode": null,
       "section": "o3_start",
       "entry_count": 15,
-      "sha256": "594602d20e762093ae90f1e3b42635a11e924992bbeb9765c19aa53f4b4d1b9a"
+      "sha256": "2786104de83ba9eacde169dcc2b42fa199adedd2052a02a3cb8f5c35d483f5b2"
     },
     {
       "path": "story/omake/o4_0.json",
@@ -1361,7 +1361,7 @@
       "episode": null,
       "section": "o4_0",
       "entry_count": 59,
-      "sha256": "01c6b788c4e74a1997ecc0ce413b95b34298b9537e89a492ac035f4be6e6ed65"
+      "sha256": "b34de1b9f7f4f0aeac1f8f67c07d99fe7e6f19c010a9fbea055dd2952ed992cd"
     },
     {
       "path": "story/omake/o8_0.json",
@@ -1369,7 +1369,7 @@
       "episode": null,
       "section": "o8_0",
       "entry_count": 66,
-      "sha256": "3a1c48699e5fe757ce03493362c87541db511bfe509da1da76c8b05533ab1cd6"
+      "sha256": "159436165e62718e9bcacae5eb3d6f2f3130e3ba7c55b07e92a9dcc97f30946a"
     },
     {
       "path": "story/omake/o9_0.json",
@@ -1377,7 +1377,7 @@
       "episode": null,
       "section": "o9_0",
       "entry_count": 35,
-      "sha256": "dbaa4a91ff5214b95cea80d1106ba93aa03ad542acf89f72fc21d2d5cf4540c1"
+      "sha256": "a03ce769e3f84b5616a3662fec64e57c6fc3e3b8bf18ba354a0cd74963abe3b7"
     },
     {
       "path": "story/omake/o_chiru_start.json",
@@ -1385,7 +1385,7 @@
       "episode": null,
       "section": "o_chiru_start",
       "entry_count": 6,
-      "sha256": "4c29f06398ba3e07b7859f6be2ac026303dd8c6b7b834ceb147220e4c7a88bef"
+      "sha256": "be62091cdbb287feb6bef3e704eb8699ee91e45fd641959178665c91ee3b6cff"
     },
     {
       "path": "story/omake/omake_chiru_menu.json",
@@ -1393,7 +1393,7 @@
       "episode": null,
       "section": "omake_chiru_menu",
       "entry_count": 4,
-      "sha256": "2ed619c3b78ea46191b344e944235bee2b6c205f1ba3cc55b850f0418c954627"
+      "sha256": "47e90774f416839ceb7b7202e8f4d8b55924f82ac695788afccb1e5d2fc72828"
     },
     {
       "path": "strings/bgm_titles.json",
@@ -1401,7 +1401,7 @@
       "episode": null,
       "section": "bgm_titles",
       "entry_count": 202,
-      "sha256": "3b3ca3cecffd66eabda5837419b34a12a619a4632e8e562c8036f4718ec76d51"
+      "sha256": "530e6fa6b6515f849386ed0ffa9a56850ff83235fb2b26c8ce6fb0e105689e41"
     },
     {
       "path": "strings/characters.json",
@@ -1409,15 +1409,15 @@
       "episode": null,
       "section": "characters",
       "entry_count": 519,
-      "sha256": "71fa5250debc8698ac364708be364b15376a0d412935f6fb923a34412ea12f32"
+      "sha256": "4702081bdf9b24bf8721ab871c5d1950cd28ca1d6320050ceee4efd798b55253"
     },
     {
       "path": "strings/credits.json",
       "category": "strings",
       "episode": null,
       "section": "credits",
-      "entry_count": 172,
-      "sha256": "e56ff3846662d840d429d9a98ea6ceb542029f2eb3fe8076bfdb3ce7f585e7df"
+      "entry_count": 173,
+      "sha256": "90712cbc5a16462c7c3ae396be411644712a3a6091c7d3eb0d03894fbfe69eb0"
     },
     {
       "path": "strings/define_system.json",
@@ -1425,7 +1425,7 @@
       "episode": null,
       "section": "define_system",
       "entry_count": 21,
-      "sha256": "67d9c4f1d7fbe86d6f77623477f8761d371453c2ad8f5d5d26010541699b1fa9"
+      "sha256": "9680c48c93f630ba84a7586dc56a0af141b79bb5822aa4f4320391084182597e"
     },
     {
       "path": "strings/ep8_mystery.json",
@@ -1433,7 +1433,7 @@
       "episode": null,
       "section": "ep8_mystery",
       "entry_count": 85,
-      "sha256": "c3f67b1aa0478916453a4bb79d11d16bfaf9523b3fced3320d1c6a2c735bfbcd"
+      "sha256": "984fea9141f71a539f1654491ce19a2b2308f100820d8085e534bc7dbde6cfe5"
     },
     {
       "path": "strings/font_preview.json",
@@ -1441,7 +1441,7 @@
       "episode": null,
       "section": "font_preview",
       "entry_count": 14,
-      "sha256": "21756b6730e4495d59db11c82496618ba4efe8b02ab7e46dd21af4454c61035c"
+      "sha256": "7ba7e17754bed2864b7b0d6814f4f2ecb4e0053b5f5bda227ce568b30a394bc8"
     },
     {
       "path": "strings/grimoire_texts.json",
@@ -1449,7 +1449,7 @@
       "episode": null,
       "section": "grimoire_texts",
       "entry_count": 160,
-      "sha256": "29187fbce37eefc110973f027ccfcfb2229eeaffc0e59428e6e7cd9818a32d17"
+      "sha256": "81174dba0f039166a21c778ad652646956958de3f341d70f546d009dfd254f5d"
     },
     {
       "path": "strings/menu_and_ui.json",
@@ -1457,7 +1457,7 @@
       "episode": null,
       "section": "menu_and_ui",
       "entry_count": 764,
-      "sha256": "ba3d82530de0f6a877e67767dd5aa6c090aa0e461b23f7efb39b3a101b62759c"
+      "sha256": "bc72ff6bed286b23809848a8cd1a4efe6ab04327b258e5ceb4f94d6f0918e7b1"
     },
     {
       "path": "strings/tips_texts.json",
@@ -1465,7 +1465,7 @@
       "episode": null,
       "section": "tips_texts",
       "entry_count": 38,
-      "sha256": "a9393b661012ef0acd8e44811a946d54092f82b802a03bdd5fa3958841a5f885"
+      "sha256": "05dc624572c85c09ad5a5779f8956f4ebbb25e6e768dfcf5019ccd6295e669b7"
     },
     {
       "path": "strings/tips_titles.json",
@@ -1473,7 +1473,7 @@
       "episode": null,
       "section": "tips_titles",
       "entry_count": 37,
-      "sha256": "1d4354b00c972a1ff98ec87950b0739b53f5dc9614faf1834fb4fecd38a1014e"
+      "sha256": "c2b3b844661efada5d796fde20bc6060d03154790ba5f5d4f6424fc7d1bfc591"
     },
     {
       "path": "strings/trophies.json",
@@ -1481,7 +1481,7 @@
       "episode": null,
       "section": "trophies",
       "entry_count": 77,
-      "sha256": "baa2a95c75fea9164eeae671e43fb0cca8d377a408136688ea0d129becd917be"
+      "sha256": "354892c8f1b841ffad7e2c05380d45f74c5a977669e62a00fe9d5f52cc612bed"
     }
   ],
   "block_files": [
@@ -1489,67 +1489,67 @@
       "path": "blocks/00_define_and_start.json",
       "section": "00_define_and_start",
       "line_count": 3354,
-      "sha256": "367fd26f40a937903a38ae6a709016f8688b67d0ad6380c6a1c38ccab3a1bbef"
+      "sha256": "bc2152e8e7e1c28ed1782ace67b9f02fbae7b8718162180aa9c9528384ec3e94"
     },
     {
       "path": "blocks/01_story_ep1.json",
       "section": "01_story_ep1",
       "line_count": 45561,
-      "sha256": "a0d99e2f916bfd909476b87e99cb6bb900bb6bf9e764ed88e574f74aa1e68475"
+      "sha256": "e23e9e8fec0d73aae9ef97fb7511ed2f8034b32149f463b0b6054fa2557f5e2e"
     },
     {
       "path": "blocks/02_story_ep2.json",
       "section": "02_story_ep2",
       "line_count": 53001,
-      "sha256": "2b3f6f5b12cc53fadffde7c3793e93f200cf9d3ae7cd081e1728b1ab70093b09"
+      "sha256": "b253e533e06db5b5ac06e3dc2dc8b4192032f905a70db45f77430806654edd1f"
     },
     {
       "path": "blocks/03_story_ep3.json",
       "section": "03_story_ep3",
       "line_count": 67007,
-      "sha256": "b192b929eb8dffa7bdc5d1de85f760d244ebe41d064cc1cb84b08a58aab4c7e8"
+      "sha256": "397b42885fd5a5a3f3ca9c5ae280eb410f42ae6e66468bddd1f135af5921d121"
     },
     {
       "path": "blocks/04_story_ep4.json",
       "section": "04_story_ep4",
       "line_count": 78291,
-      "sha256": "d31ce0d303c1c3e123f78e48719b56d9f5ac10854a079dbf9ef007d7828ef974"
+      "sha256": "9fa279aea3c01ee536c4ba9694784a82fa63d3c507b3a2ea7c7fd32564d2e38f"
     },
     {
       "path": "blocks/05_story_ep5.json",
       "section": "05_story_ep5",
       "line_count": 71017,
-      "sha256": "592e90a96481d718b3f1a572a98c1c221d1707cff256330b2da9ccdc8ca1d341"
+      "sha256": "ccd5c7ede03eafdbad9d0eeda6d6bf274f67b9a5f7952d9aaef57406d8f60acf"
     },
     {
       "path": "blocks/06_story_ep6.json",
       "section": "06_story_ep6",
       "line_count": 77453,
-      "sha256": "97e858d6703992ae262babd9ed658ff06ea682765902898eb6a68fcac822387e"
+      "sha256": "f1e6d0c0380d6e98bc27ad0fda30f62d44c7ea9e6a53821d87ba83db6fa95a1c"
     },
     {
       "path": "blocks/07_story_ep7.json",
       "section": "07_story_ep7",
       "line_count": 61117,
-      "sha256": "be0ed5fda88fc76d1ab27ff987b5677bf4bfe540abddd044eb099e092b75573f"
+      "sha256": "6aab5306cd919a7aaaa5cf5dd887bb43168c62125b5899f1a72daf4b99332f85"
     },
     {
       "path": "blocks/08_story_ep8.json",
       "section": "08_story_ep8",
       "line_count": 80336,
-      "sha256": "1d76a4f9568c8d6ec7a2d62e3a328e319545f2a6578ce3d814ab6830b6a6d5d8"
+      "sha256": "528c3df1128d079918fa636ff8340da2d1ead2d2fd573153d008313a4e40ecd1"
     },
     {
       "path": "blocks/09_story_omake.json",
       "section": "09_story_omake",
       "line_count": 5717,
-      "sha256": "b3ba3ecec3a02061b269e47674ac709ec1a727cd4a1223312f8fd65a0169c075"
+      "sha256": "97a69f999e997a6bbcd2d765f76a583834968826da10f5c6729b04e9e9edb3f6"
     },
     {
       "path": "blocks/10_post_story.json",
       "section": "10_post_story",
-      "line_count": 42194,
-      "sha256": "dd2ef2e2e27e33f2f2c077264cef9adaf66b3cda0a688ab1c74f737e4a5e41a6"
+      "line_count": 42197,
+      "sha256": "b1cefada32eec1aef790564afd5d0ef9f32c96f51a5a8afc70a06f43a5a085a1"
     }
   ]
 }

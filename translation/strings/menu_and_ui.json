@@ -12,7 +12,7 @@
     {
       "id": "stralias.cache_chars1",
       "kind": "stralias",
-      "line_number": 544107,
+      "line_number": 544108,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -37,7 +37,7 @@
     {
       "id": "stralias.cache_chars2",
       "kind": "stralias",
-      "line_number": 544108,
+      "line_number": 544109,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -62,7 +62,7 @@
     {
       "id": "stralias.cache_chars3",
       "kind": "stralias",
-      "line_number": 544109,
+      "line_number": 544110,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -87,7 +87,7 @@
     {
       "id": "stralias.cache_chars4",
       "kind": "stralias",
-      "line_number": 544110,
+      "line_number": 544111,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -112,7 +112,7 @@
     {
       "id": "stralias.cache_chars5",
       "kind": "stralias",
-      "line_number": 544111,
+      "line_number": 544112,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -137,7 +137,7 @@
     {
       "id": "stralias.cache_chars6",
       "kind": "stralias",
-      "line_number": 544112,
+      "line_number": 544113,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -162,7 +162,7 @@
     {
       "id": "stralias.cache_chars7",
       "kind": "stralias",
-      "line_number": 544113,
+      "line_number": 544114,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -189,7 +189,7 @@
     {
       "id": "stralias.cache_chars8",
       "kind": "stralias",
-      "line_number": 544114,
+      "line_number": 544115,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -214,7 +214,7 @@
     {
       "id": "stralias.cache_chars9",
       "kind": "stralias",
-      "line_number": 544115,
+      "line_number": 544116,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -240,7 +240,7 @@
     {
       "id": "stralias.cache_chars10",
       "kind": "stralias",
-      "line_number": 544116,
+      "line_number": 544117,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -265,7 +265,7 @@
     {
       "id": "stralias.r_resu",
       "kind": "stralias",
-      "line_number": 544160,
+      "line_number": 544161,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -290,7 +290,7 @@
     {
       "id": "stralias.r_exec",
       "kind": "stralias",
-      "line_number": 544161,
+      "line_number": 544162,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -315,7 +315,7 @@
     {
       "id": "stralias.r_people",
       "kind": "stralias",
-      "line_number": 544165,
+      "line_number": 544166,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -340,7 +340,7 @@
     {
       "id": "stralias.r_people_select",
       "kind": "stralias",
-      "line_number": 544166,
+      "line_number": 544167,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -352,9 +352,9 @@
       "sprite_prefix": ":s;#FF0000`",
       "markers": [],
       "segments": [],
-      "text": "{p:12:Lado Humano}",
+      "text": "{p:12:Lado humano}",
       "inline_tags": [
-        "{p:12:Lado Humano}"
+        "{p:12:Lado humano}"
       ],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -365,7 +365,7 @@
     {
       "id": "stralias.r_witches",
       "kind": "stralias",
-      "line_number": 544167,
+      "line_number": 544168,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -390,7 +390,7 @@
     {
       "id": "stralias.r_witches_select",
       "kind": "stralias",
-      "line_number": 544168,
+      "line_number": 544169,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -415,7 +415,7 @@
     {
       "id": "stralias.r_ange",
       "kind": "stralias",
-      "line_number": 544169,
+      "line_number": 544170,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -440,7 +440,7 @@
     {
       "id": "stralias.r_ange_select",
       "kind": "stralias",
-      "line_number": 544170,
+      "line_number": 544171,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -465,7 +465,7 @@
     {
       "id": "stralias.r_change",
       "kind": "stralias",
-      "line_number": 544171,
+      "line_number": 544172,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -490,7 +490,7 @@
     {
       "id": "stralias.use_magic1",
       "kind": "stralias",
-      "line_number": 544330,
+      "line_number": 544331,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -515,7 +515,7 @@
     {
       "id": "stralias.use_magic2",
       "kind": "stralias",
-      "line_number": 544331,
+      "line_number": 544332,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -540,7 +540,7 @@
     {
       "id": "stralias.use_magic3",
       "kind": "stralias",
-      "line_number": 544332,
+      "line_number": 544333,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -565,7 +565,7 @@
     {
       "id": "stralias.show_dream1",
       "kind": "stralias",
-      "line_number": 544333,
+      "line_number": 544334,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -590,7 +590,7 @@
     {
       "id": "stralias.show_dream2",
       "kind": "stralias",
-      "line_number": 544334,
+      "line_number": 544335,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -615,7 +615,7 @@
     {
       "id": "stralias.show_dream3",
       "kind": "stralias",
-      "line_number": 544335,
+      "line_number": 544336,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -640,7 +640,7 @@
     {
       "id": "stralias.show_dream4",
       "kind": "stralias",
-      "line_number": 544336,
+      "line_number": 544337,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -665,7 +665,7 @@
     {
       "id": "stralias.work_in_progress",
       "kind": "stralias",
-      "line_number": 544337,
+      "line_number": 544338,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -690,7 +690,7 @@
     {
       "id": "stralias.work_in_progress_ok",
       "kind": "stralias",
-      "line_number": 544338,
+      "line_number": 544339,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -715,7 +715,7 @@
     {
       "id": "stralias.date_scenario_episode",
       "kind": "stralias",
-      "line_number": 544339,
+      "line_number": 544340,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -738,7 +738,7 @@
     {
       "id": "stralias.date_scenario_op_chapter",
       "kind": "stralias",
-      "line_number": 544340,
+      "line_number": 544341,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -761,7 +761,7 @@
     {
       "id": "stralias.date_scenario_1_chapter",
       "kind": "stralias",
-      "line_number": 544341,
+      "line_number": 544342,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -784,7 +784,7 @@
     {
       "id": "stralias.date_scenario_2_chapter",
       "kind": "stralias",
-      "line_number": 544342,
+      "line_number": 544343,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -807,7 +807,7 @@
     {
       "id": "stralias.date_scenario_3_chapter",
       "kind": "stralias",
-      "line_number": 544343,
+      "line_number": 544344,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -830,7 +830,7 @@
     {
       "id": "stralias.date_scenario_4_chapter",
       "kind": "stralias",
-      "line_number": 544344,
+      "line_number": 544345,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -853,7 +853,7 @@
     {
       "id": "stralias.date_scenario_5_chapter",
       "kind": "stralias",
-      "line_number": 544345,
+      "line_number": 544346,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -876,7 +876,7 @@
     {
       "id": "stralias.date_scenario_6_chapter",
       "kind": "stralias",
-      "line_number": 544346,
+      "line_number": 544347,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -899,7 +899,7 @@
     {
       "id": "stralias.date_scenario_7_chapter",
       "kind": "stralias",
-      "line_number": 544347,
+      "line_number": 544348,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -922,7 +922,7 @@
     {
       "id": "stralias.date_scenario_8_chapter",
       "kind": "stralias",
-      "line_number": 544348,
+      "line_number": 544349,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -945,7 +945,7 @@
     {
       "id": "stralias.date_scenario_9_chapter",
       "kind": "stralias",
-      "line_number": 544349,
+      "line_number": 544350,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -968,7 +968,7 @@
     {
       "id": "stralias.date_scenario_10_chapter",
       "kind": "stralias",
-      "line_number": 544350,
+      "line_number": 544351,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -991,7 +991,7 @@
     {
       "id": "stralias.date_scenario_11_chapter",
       "kind": "stralias",
-      "line_number": 544351,
+      "line_number": 544352,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1014,7 +1014,7 @@
     {
       "id": "stralias.date_scenario_12_chapter",
       "kind": "stralias",
-      "line_number": 544352,
+      "line_number": 544353,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1037,7 +1037,7 @@
     {
       "id": "stralias.date_scenario_13_chapter",
       "kind": "stralias",
-      "line_number": 544353,
+      "line_number": 544354,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1060,7 +1060,7 @@
     {
       "id": "stralias.date_scenario_14_chapter",
       "kind": "stralias",
-      "line_number": 544354,
+      "line_number": 544355,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1083,7 +1083,7 @@
     {
       "id": "stralias.date_scenario_15_chapter",
       "kind": "stralias",
-      "line_number": 544355,
+      "line_number": 544356,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1106,7 +1106,7 @@
     {
       "id": "stralias.date_scenario_16_chapter",
       "kind": "stralias",
-      "line_number": 544356,
+      "line_number": 544357,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1129,7 +1129,7 @@
     {
       "id": "stralias.date_scenario_17_chapter",
       "kind": "stralias",
-      "line_number": 544357,
+      "line_number": 544358,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1152,7 +1152,7 @@
     {
       "id": "stralias.date_scenario_18_chapter",
       "kind": "stralias",
-      "line_number": 544358,
+      "line_number": 544359,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1175,7 +1175,7 @@
     {
       "id": "stralias.date_scenario_19_chapter",
       "kind": "stralias",
-      "line_number": 544359,
+      "line_number": 544360,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1198,7 +1198,7 @@
     {
       "id": "stralias.date_scenario_20_chapter",
       "kind": "stralias",
-      "line_number": 544360,
+      "line_number": 544361,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1221,7 +1221,7 @@
     {
       "id": "stralias.date_scenario_21_chapter",
       "kind": "stralias",
-      "line_number": 544361,
+      "line_number": 544362,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1244,7 +1244,7 @@
     {
       "id": "stralias.date_scenario_22_chapter",
       "kind": "stralias",
-      "line_number": 544362,
+      "line_number": 544363,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1267,7 +1267,7 @@
     {
       "id": "stralias.date_scenario_23_chapter",
       "kind": "stralias",
-      "line_number": 544363,
+      "line_number": 544364,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1290,7 +1290,7 @@
     {
       "id": "stralias.date_scenario_24_chapter",
       "kind": "stralias",
-      "line_number": 544364,
+      "line_number": 544365,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1313,7 +1313,7 @@
     {
       "id": "stralias.date_scenario_25_chapter",
       "kind": "stralias",
-      "line_number": 544365,
+      "line_number": 544366,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1336,7 +1336,7 @@
     {
       "id": "stralias.scenario_1_op",
       "kind": "stralias",
-      "line_number": 544367,
+      "line_number": 544368,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1359,7 +1359,7 @@
     {
       "id": "stralias.scenario_1_1",
       "kind": "stralias",
-      "line_number": 544368,
+      "line_number": 544369,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1382,7 +1382,7 @@
     {
       "id": "stralias.scenario_1_2",
       "kind": "stralias",
-      "line_number": 544369,
+      "line_number": 544370,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1405,7 +1405,7 @@
     {
       "id": "stralias.scenario_1_3",
       "kind": "stralias",
-      "line_number": 544370,
+      "line_number": 544371,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1428,7 +1428,7 @@
     {
       "id": "stralias.scenario_1_4",
       "kind": "stralias",
-      "line_number": 544371,
+      "line_number": 544372,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1451,7 +1451,7 @@
     {
       "id": "stralias.scenario_1_5",
       "kind": "stralias",
-      "line_number": 544372,
+      "line_number": 544373,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1474,7 +1474,7 @@
     {
       "id": "stralias.scenario_1_6",
       "kind": "stralias",
-      "line_number": 544373,
+      "line_number": 544374,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1497,7 +1497,7 @@
     {
       "id": "stralias.scenario_1_7",
       "kind": "stralias",
-      "line_number": 544374,
+      "line_number": 544375,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1520,7 +1520,7 @@
     {
       "id": "stralias.scenario_1_8",
       "kind": "stralias",
-      "line_number": 544375,
+      "line_number": 544376,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1543,7 +1543,7 @@
     {
       "id": "stralias.scenario_1_9",
       "kind": "stralias",
-      "line_number": 544376,
+      "line_number": 544377,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1566,7 +1566,7 @@
     {
       "id": "stralias.scenario_1_10",
       "kind": "stralias",
-      "line_number": 544377,
+      "line_number": 544378,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1589,7 +1589,7 @@
     {
       "id": "stralias.scenario_1_11",
       "kind": "stralias",
-      "line_number": 544378,
+      "line_number": 544379,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1612,7 +1612,7 @@
     {
       "id": "stralias.scenario_1_12",
       "kind": "stralias",
-      "line_number": 544379,
+      "line_number": 544380,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1635,7 +1635,7 @@
     {
       "id": "stralias.scenario_1_13",
       "kind": "stralias",
-      "line_number": 544380,
+      "line_number": 544381,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1658,7 +1658,7 @@
     {
       "id": "stralias.scenario_1_14",
       "kind": "stralias",
-      "line_number": 544381,
+      "line_number": 544382,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1681,7 +1681,7 @@
     {
       "id": "stralias.scenario_1_15",
       "kind": "stralias",
-      "line_number": 544382,
+      "line_number": 544383,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1704,7 +1704,7 @@
     {
       "id": "stralias.scenario_1_16",
       "kind": "stralias",
-      "line_number": 544383,
+      "line_number": 544384,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1727,7 +1727,7 @@
     {
       "id": "stralias.scenario_1_17",
       "kind": "stralias",
-      "line_number": 544384,
+      "line_number": 544385,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1750,7 +1750,7 @@
     {
       "id": "stralias.date_scenario_1_op",
       "kind": "stralias",
-      "line_number": 544385,
+      "line_number": 544386,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1773,7 +1773,7 @@
     {
       "id": "stralias.date_scenario_1_1",
       "kind": "stralias",
-      "line_number": 544386,
+      "line_number": 544387,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1796,7 +1796,7 @@
     {
       "id": "stralias.date_scenario_1_2",
       "kind": "stralias",
-      "line_number": 544387,
+      "line_number": 544388,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1819,7 +1819,7 @@
     {
       "id": "stralias.date_scenario_1_3",
       "kind": "stralias",
-      "line_number": 544388,
+      "line_number": 544389,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1842,7 +1842,7 @@
     {
       "id": "stralias.date_scenario_1_4",
       "kind": "stralias",
-      "line_number": 544389,
+      "line_number": 544390,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1865,7 +1865,7 @@
     {
       "id": "stralias.date_scenario_1_5",
       "kind": "stralias",
-      "line_number": 544390,
+      "line_number": 544391,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1888,7 +1888,7 @@
     {
       "id": "stralias.date_scenario_1_6",
       "kind": "stralias",
-      "line_number": 544391,
+      "line_number": 544392,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1911,7 +1911,7 @@
     {
       "id": "stralias.date_scenario_1_7",
       "kind": "stralias",
-      "line_number": 544392,
+      "line_number": 544393,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1934,7 +1934,7 @@
     {
       "id": "stralias.date_scenario_1_8",
       "kind": "stralias",
-      "line_number": 544393,
+      "line_number": 544394,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1957,7 +1957,7 @@
     {
       "id": "stralias.date_scenario_1_9",
       "kind": "stralias",
-      "line_number": 544394,
+      "line_number": 544395,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -1980,7 +1980,7 @@
     {
       "id": "stralias.date_scenario_1_10",
       "kind": "stralias",
-      "line_number": 544395,
+      "line_number": 544396,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2003,7 +2003,7 @@
     {
       "id": "stralias.date_scenario_1_11",
       "kind": "stralias",
-      "line_number": 544396,
+      "line_number": 544397,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2026,7 +2026,7 @@
     {
       "id": "stralias.date_scenario_1_12",
       "kind": "stralias",
-      "line_number": 544397,
+      "line_number": 544398,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2049,7 +2049,7 @@
     {
       "id": "stralias.date_scenario_1_13",
       "kind": "stralias",
-      "line_number": 544398,
+      "line_number": 544399,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2072,7 +2072,7 @@
     {
       "id": "stralias.date_scenario_1_14",
       "kind": "stralias",
-      "line_number": 544399,
+      "line_number": 544400,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2095,7 +2095,7 @@
     {
       "id": "stralias.date_scenario_1_15",
       "kind": "stralias",
-      "line_number": 544400,
+      "line_number": 544401,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2118,7 +2118,7 @@
     {
       "id": "stralias.date_scenario_1_16",
       "kind": "stralias",
-      "line_number": 544401,
+      "line_number": 544402,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2141,7 +2141,7 @@
     {
       "id": "stralias.date_scenario_1_17",
       "kind": "stralias",
-      "line_number": 544402,
+      "line_number": 544403,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2164,7 +2164,7 @@
     {
       "id": "stralias.scenario_2_op",
       "kind": "stralias",
-      "line_number": 544404,
+      "line_number": 544405,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2187,7 +2187,7 @@
     {
       "id": "stralias.scenario_2_1",
       "kind": "stralias",
-      "line_number": 544405,
+      "line_number": 544406,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2213,7 +2213,7 @@
     {
       "id": "stralias.scenario_2_2",
       "kind": "stralias",
-      "line_number": 544406,
+      "line_number": 544407,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2236,7 +2236,7 @@
     {
       "id": "stralias.scenario_2_3",
       "kind": "stralias",
-      "line_number": 544407,
+      "line_number": 544408,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2259,7 +2259,7 @@
     {
       "id": "stralias.scenario_2_4",
       "kind": "stralias",
-      "line_number": 544408,
+      "line_number": 544409,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2282,7 +2282,7 @@
     {
       "id": "stralias.scenario_2_5",
       "kind": "stralias",
-      "line_number": 544409,
+      "line_number": 544410,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2305,7 +2305,7 @@
     {
       "id": "stralias.scenario_2_6",
       "kind": "stralias",
-      "line_number": 544410,
+      "line_number": 544411,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2328,7 +2328,7 @@
     {
       "id": "stralias.scenario_2_7",
       "kind": "stralias",
-      "line_number": 544411,
+      "line_number": 544412,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2356,7 +2356,7 @@
     {
       "id": "stralias.scenario_2_8",
       "kind": "stralias",
-      "line_number": 544412,
+      "line_number": 544413,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2379,7 +2379,7 @@
     {
       "id": "stralias.scenario_2_9",
       "kind": "stralias",
-      "line_number": 544413,
+      "line_number": 544414,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2402,7 +2402,7 @@
     {
       "id": "stralias.scenario_2_10",
       "kind": "stralias",
-      "line_number": 544414,
+      "line_number": 544415,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2425,7 +2425,7 @@
     {
       "id": "stralias.scenario_2_11",
       "kind": "stralias",
-      "line_number": 544415,
+      "line_number": 544416,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2448,7 +2448,7 @@
     {
       "id": "stralias.scenario_2_12",
       "kind": "stralias",
-      "line_number": 544416,
+      "line_number": 544417,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2471,7 +2471,7 @@
     {
       "id": "stralias.scenario_2_13",
       "kind": "stralias",
-      "line_number": 544417,
+      "line_number": 544418,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2494,7 +2494,7 @@
     {
       "id": "stralias.scenario_2_14",
       "kind": "stralias",
-      "line_number": 544418,
+      "line_number": 544419,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2517,7 +2517,7 @@
     {
       "id": "stralias.scenario_2_15",
       "kind": "stralias",
-      "line_number": 544419,
+      "line_number": 544420,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2540,7 +2540,7 @@
     {
       "id": "stralias.scenario_2_16",
       "kind": "stralias",
-      "line_number": 544420,
+      "line_number": 544421,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2563,7 +2563,7 @@
     {
       "id": "stralias.scenario_2_17",
       "kind": "stralias",
-      "line_number": 544421,
+      "line_number": 544422,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2586,7 +2586,7 @@
     {
       "id": "stralias.scenario_2_18",
       "kind": "stralias",
-      "line_number": 544422,
+      "line_number": 544423,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2609,7 +2609,7 @@
     {
       "id": "stralias.date_scenario_2_op",
       "kind": "stralias",
-      "line_number": 544423,
+      "line_number": 544424,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2632,7 +2632,7 @@
     {
       "id": "stralias.date_scenario_2_1",
       "kind": "stralias",
-      "line_number": 544424,
+      "line_number": 544425,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2655,7 +2655,7 @@
     {
       "id": "stralias.date_scenario_2_2",
       "kind": "stralias",
-      "line_number": 544425,
+      "line_number": 544426,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2678,7 +2678,7 @@
     {
       "id": "stralias.date_scenario_2_3",
       "kind": "stralias",
-      "line_number": 544426,
+      "line_number": 544427,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2701,7 +2701,7 @@
     {
       "id": "stralias.date_scenario_2_4",
       "kind": "stralias",
-      "line_number": 544427,
+      "line_number": 544428,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2724,7 +2724,7 @@
     {
       "id": "stralias.date_scenario_2_5",
       "kind": "stralias",
-      "line_number": 544428,
+      "line_number": 544429,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2747,7 +2747,7 @@
     {
       "id": "stralias.date_scenario_2_6",
       "kind": "stralias",
-      "line_number": 544429,
+      "line_number": 544430,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2770,7 +2770,7 @@
     {
       "id": "stralias.date_scenario_2_7",
       "kind": "stralias",
-      "line_number": 544430,
+      "line_number": 544431,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2793,7 +2793,7 @@
     {
       "id": "stralias.date_scenario_2_8",
       "kind": "stralias",
-      "line_number": 544431,
+      "line_number": 544432,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2816,7 +2816,7 @@
     {
       "id": "stralias.date_scenario_2_9",
       "kind": "stralias",
-      "line_number": 544432,
+      "line_number": 544433,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2839,7 +2839,7 @@
     {
       "id": "stralias.date_scenario_2_10",
       "kind": "stralias",
-      "line_number": 544433,
+      "line_number": 544434,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2862,7 +2862,7 @@
     {
       "id": "stralias.date_scenario_2_11",
       "kind": "stralias",
-      "line_number": 544434,
+      "line_number": 544435,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2885,7 +2885,7 @@
     {
       "id": "stralias.date_scenario_2_12",
       "kind": "stralias",
-      "line_number": 544435,
+      "line_number": 544436,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2908,7 +2908,7 @@
     {
       "id": "stralias.date_scenario_2_13",
       "kind": "stralias",
-      "line_number": 544436,
+      "line_number": 544437,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2931,7 +2931,7 @@
     {
       "id": "stralias.date_scenario_2_14",
       "kind": "stralias",
-      "line_number": 544437,
+      "line_number": 544438,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2954,7 +2954,7 @@
     {
       "id": "stralias.date_scenario_2_15",
       "kind": "stralias",
-      "line_number": 544438,
+      "line_number": 544439,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -2977,7 +2977,7 @@
     {
       "id": "stralias.date_scenario_2_16",
       "kind": "stralias",
-      "line_number": 544439,
+      "line_number": 544440,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3000,7 +3000,7 @@
     {
       "id": "stralias.date_scenario_2_17",
       "kind": "stralias",
-      "line_number": 544440,
+      "line_number": 544441,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3023,7 +3023,7 @@
     {
       "id": "stralias.date_scenario_2_18",
       "kind": "stralias",
-      "line_number": 544441,
+      "line_number": 544442,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3046,7 +3046,7 @@
     {
       "id": "stralias.scenario_3_op",
       "kind": "stralias",
-      "line_number": 544443,
+      "line_number": 544444,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3069,7 +3069,7 @@
     {
       "id": "stralias.scenario_3_1",
       "kind": "stralias",
-      "line_number": 544444,
+      "line_number": 544445,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3092,7 +3092,7 @@
     {
       "id": "stralias.scenario_3_2",
       "kind": "stralias",
-      "line_number": 544445,
+      "line_number": 544446,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3115,7 +3115,7 @@
     {
       "id": "stralias.scenario_3_3",
       "kind": "stralias",
-      "line_number": 544446,
+      "line_number": 544447,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3138,7 +3138,7 @@
     {
       "id": "stralias.scenario_3_4",
       "kind": "stralias",
-      "line_number": 544447,
+      "line_number": 544448,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3161,7 +3161,7 @@
     {
       "id": "stralias.scenario_3_5",
       "kind": "stralias",
-      "line_number": 544448,
+      "line_number": 544449,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3184,7 +3184,7 @@
     {
       "id": "stralias.scenario_3_6",
       "kind": "stralias",
-      "line_number": 544449,
+      "line_number": 544450,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3207,7 +3207,7 @@
     {
       "id": "stralias.scenario_3_7",
       "kind": "stralias",
-      "line_number": 544450,
+      "line_number": 544451,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3230,7 +3230,7 @@
     {
       "id": "stralias.scenario_3_8",
       "kind": "stralias",
-      "line_number": 544451,
+      "line_number": 544452,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3253,7 +3253,7 @@
     {
       "id": "stralias.scenario_3_9",
       "kind": "stralias",
-      "line_number": 544452,
+      "line_number": 544453,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3276,7 +3276,7 @@
     {
       "id": "stralias.scenario_3_10",
       "kind": "stralias",
-      "line_number": 544453,
+      "line_number": 544454,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3299,7 +3299,7 @@
     {
       "id": "stralias.scenario_3_11",
       "kind": "stralias",
-      "line_number": 544454,
+      "line_number": 544455,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3322,7 +3322,7 @@
     {
       "id": "stralias.scenario_3_12",
       "kind": "stralias",
-      "line_number": 544455,
+      "line_number": 544456,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3345,7 +3345,7 @@
     {
       "id": "stralias.scenario_3_13",
       "kind": "stralias",
-      "line_number": 544456,
+      "line_number": 544457,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3368,7 +3368,7 @@
     {
       "id": "stralias.scenario_3_14",
       "kind": "stralias",
-      "line_number": 544457,
+      "line_number": 544458,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3391,7 +3391,7 @@
     {
       "id": "stralias.scenario_3_15",
       "kind": "stralias",
-      "line_number": 544458,
+      "line_number": 544459,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3414,7 +3414,7 @@
     {
       "id": "stralias.scenario_3_16",
       "kind": "stralias",
-      "line_number": 544459,
+      "line_number": 544460,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3437,7 +3437,7 @@
     {
       "id": "stralias.scenario_3_17",
       "kind": "stralias",
-      "line_number": 544460,
+      "line_number": 544461,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3460,7 +3460,7 @@
     {
       "id": "stralias.scenario_3_18",
       "kind": "stralias",
-      "line_number": 544461,
+      "line_number": 544462,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3483,7 +3483,7 @@
     {
       "id": "stralias.date_scenario_3_op",
       "kind": "stralias",
-      "line_number": 544462,
+      "line_number": 544463,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3506,7 +3506,7 @@
     {
       "id": "stralias.date_scenario_3_1",
       "kind": "stralias",
-      "line_number": 544463,
+      "line_number": 544464,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3529,7 +3529,7 @@
     {
       "id": "stralias.date_scenario_3_2",
       "kind": "stralias",
-      "line_number": 544464,
+      "line_number": 544465,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3552,7 +3552,7 @@
     {
       "id": "stralias.date_scenario_3_3",
       "kind": "stralias",
-      "line_number": 544465,
+      "line_number": 544466,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3575,7 +3575,7 @@
     {
       "id": "stralias.date_scenario_3_4",
       "kind": "stralias",
-      "line_number": 544466,
+      "line_number": 544467,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3598,7 +3598,7 @@
     {
       "id": "stralias.date_scenario_3_5",
       "kind": "stralias",
-      "line_number": 544467,
+      "line_number": 544468,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3621,7 +3621,7 @@
     {
       "id": "stralias.date_scenario_3_6",
       "kind": "stralias",
-      "line_number": 544468,
+      "line_number": 544469,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3644,7 +3644,7 @@
     {
       "id": "stralias.date_scenario_3_7",
       "kind": "stralias",
-      "line_number": 544469,
+      "line_number": 544470,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3667,7 +3667,7 @@
     {
       "id": "stralias.date_scenario_3_8",
       "kind": "stralias",
-      "line_number": 544470,
+      "line_number": 544471,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3690,7 +3690,7 @@
     {
       "id": "stralias.date_scenario_3_9",
       "kind": "stralias",
-      "line_number": 544471,
+      "line_number": 544472,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3713,7 +3713,7 @@
     {
       "id": "stralias.date_scenario_3_10",
       "kind": "stralias",
-      "line_number": 544472,
+      "line_number": 544473,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3736,7 +3736,7 @@
     {
       "id": "stralias.date_scenario_3_11",
       "kind": "stralias",
-      "line_number": 544473,
+      "line_number": 544474,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3759,7 +3759,7 @@
     {
       "id": "stralias.date_scenario_3_12",
       "kind": "stralias",
-      "line_number": 544474,
+      "line_number": 544475,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3782,7 +3782,7 @@
     {
       "id": "stralias.date_scenario_3_13",
       "kind": "stralias",
-      "line_number": 544475,
+      "line_number": 544476,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3805,7 +3805,7 @@
     {
       "id": "stralias.date_scenario_3_14",
       "kind": "stralias",
-      "line_number": 544476,
+      "line_number": 544477,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3828,7 +3828,7 @@
     {
       "id": "stralias.date_scenario_3_15",
       "kind": "stralias",
-      "line_number": 544477,
+      "line_number": 544478,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3851,7 +3851,7 @@
     {
       "id": "stralias.date_scenario_3_16",
       "kind": "stralias",
-      "line_number": 544478,
+      "line_number": 544479,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3874,7 +3874,7 @@
     {
       "id": "stralias.date_scenario_3_17",
       "kind": "stralias",
-      "line_number": 544479,
+      "line_number": 544480,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3897,7 +3897,7 @@
     {
       "id": "stralias.date_scenario_3_18",
       "kind": "stralias",
-      "line_number": 544480,
+      "line_number": 544481,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3920,7 +3920,7 @@
     {
       "id": "stralias.scenario_4_op",
       "kind": "stralias",
-      "line_number": 544482,
+      "line_number": 544483,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3943,7 +3943,7 @@
     {
       "id": "stralias.scenario_4_1",
       "kind": "stralias",
-      "line_number": 544483,
+      "line_number": 544484,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3966,7 +3966,7 @@
     {
       "id": "stralias.scenario_4_2",
       "kind": "stralias",
-      "line_number": 544484,
+      "line_number": 544485,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -3989,7 +3989,7 @@
     {
       "id": "stralias.scenario_4_3",
       "kind": "stralias",
-      "line_number": 544485,
+      "line_number": 544486,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4012,7 +4012,7 @@
     {
       "id": "stralias.scenario_4_4",
       "kind": "stralias",
-      "line_number": 544486,
+      "line_number": 544487,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4035,7 +4035,7 @@
     {
       "id": "stralias.scenario_4_5",
       "kind": "stralias",
-      "line_number": 544487,
+      "line_number": 544488,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4058,7 +4058,7 @@
     {
       "id": "stralias.scenario_4_6",
       "kind": "stralias",
-      "line_number": 544488,
+      "line_number": 544489,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4081,7 +4081,7 @@
     {
       "id": "stralias.scenario_4_7",
       "kind": "stralias",
-      "line_number": 544489,
+      "line_number": 544490,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4104,7 +4104,7 @@
     {
       "id": "stralias.scenario_4_8",
       "kind": "stralias",
-      "line_number": 544490,
+      "line_number": 544491,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4127,7 +4127,7 @@
     {
       "id": "stralias.scenario_4_9",
       "kind": "stralias",
-      "line_number": 544491,
+      "line_number": 544492,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4150,7 +4150,7 @@
     {
       "id": "stralias.scenario_4_10",
       "kind": "stralias",
-      "line_number": 544492,
+      "line_number": 544493,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4173,7 +4173,7 @@
     {
       "id": "stralias.scenario_4_11",
       "kind": "stralias",
-      "line_number": 544493,
+      "line_number": 544494,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4196,7 +4196,7 @@
     {
       "id": "stralias.scenario_4_12",
       "kind": "stralias",
-      "line_number": 544494,
+      "line_number": 544495,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4219,7 +4219,7 @@
     {
       "id": "stralias.scenario_4_13",
       "kind": "stralias",
-      "line_number": 544495,
+      "line_number": 544496,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4242,7 +4242,7 @@
     {
       "id": "stralias.scenario_4_14",
       "kind": "stralias",
-      "line_number": 544496,
+      "line_number": 544497,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4265,7 +4265,7 @@
     {
       "id": "stralias.scenario_4_15",
       "kind": "stralias",
-      "line_number": 544497,
+      "line_number": 544498,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4288,7 +4288,7 @@
     {
       "id": "stralias.scenario_4_16",
       "kind": "stralias",
-      "line_number": 544498,
+      "line_number": 544499,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4311,7 +4311,7 @@
     {
       "id": "stralias.scenario_4_17",
       "kind": "stralias",
-      "line_number": 544499,
+      "line_number": 544500,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4334,7 +4334,7 @@
     {
       "id": "stralias.scenario_4_18",
       "kind": "stralias",
-      "line_number": 544500,
+      "line_number": 544501,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4357,7 +4357,7 @@
     {
       "id": "stralias.scenario_4_19",
       "kind": "stralias",
-      "line_number": 544501,
+      "line_number": 544502,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4380,7 +4380,7 @@
     {
       "id": "stralias.date_scenario_4_op",
       "kind": "stralias",
-      "line_number": 544502,
+      "line_number": 544503,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4403,7 +4403,7 @@
     {
       "id": "stralias.date_scenario_4_1",
       "kind": "stralias",
-      "line_number": 544503,
+      "line_number": 544504,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4426,7 +4426,7 @@
     {
       "id": "stralias.date_scenario_4_2",
       "kind": "stralias",
-      "line_number": 544504,
+      "line_number": 544505,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4449,7 +4449,7 @@
     {
       "id": "stralias.date_scenario_4_3",
       "kind": "stralias",
-      "line_number": 544505,
+      "line_number": 544506,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4472,7 +4472,7 @@
     {
       "id": "stralias.date_scenario_4_4",
       "kind": "stralias",
-      "line_number": 544506,
+      "line_number": 544507,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4495,7 +4495,7 @@
     {
       "id": "stralias.date_scenario_4_5",
       "kind": "stralias",
-      "line_number": 544507,
+      "line_number": 544508,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4518,7 +4518,7 @@
     {
       "id": "stralias.date_scenario_4_6",
       "kind": "stralias",
-      "line_number": 544508,
+      "line_number": 544509,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4541,7 +4541,7 @@
     {
       "id": "stralias.date_scenario_4_7",
       "kind": "stralias",
-      "line_number": 544509,
+      "line_number": 544510,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4564,7 +4564,7 @@
     {
       "id": "stralias.date_scenario_4_8",
       "kind": "stralias",
-      "line_number": 544510,
+      "line_number": 544511,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4587,7 +4587,7 @@
     {
       "id": "stralias.date_scenario_4_9",
       "kind": "stralias",
-      "line_number": 544511,
+      "line_number": 544512,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4610,7 +4610,7 @@
     {
       "id": "stralias.date_scenario_4_10",
       "kind": "stralias",
-      "line_number": 544512,
+      "line_number": 544513,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4633,7 +4633,7 @@
     {
       "id": "stralias.date_scenario_4_11",
       "kind": "stralias",
-      "line_number": 544513,
+      "line_number": 544514,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4656,7 +4656,7 @@
     {
       "id": "stralias.date_scenario_4_12",
       "kind": "stralias",
-      "line_number": 544514,
+      "line_number": 544515,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4679,7 +4679,7 @@
     {
       "id": "stralias.date_scenario_4_13",
       "kind": "stralias",
-      "line_number": 544515,
+      "line_number": 544516,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4702,7 +4702,7 @@
     {
       "id": "stralias.date_scenario_4_14",
       "kind": "stralias",
-      "line_number": 544516,
+      "line_number": 544517,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4725,7 +4725,7 @@
     {
       "id": "stralias.date_scenario_4_15",
       "kind": "stralias",
-      "line_number": 544517,
+      "line_number": 544518,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4748,7 +4748,7 @@
     {
       "id": "stralias.date_scenario_4_16",
       "kind": "stralias",
-      "line_number": 544518,
+      "line_number": 544519,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4771,7 +4771,7 @@
     {
       "id": "stralias.date_scenario_4_17",
       "kind": "stralias",
-      "line_number": 544519,
+      "line_number": 544520,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4794,7 +4794,7 @@
     {
       "id": "stralias.date_scenario_4_18",
       "kind": "stralias",
-      "line_number": 544520,
+      "line_number": 544521,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4817,7 +4817,7 @@
     {
       "id": "stralias.date_scenario_4_19",
       "kind": "stralias",
-      "line_number": 544521,
+      "line_number": 544522,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4840,7 +4840,7 @@
     {
       "id": "stralias.scenario_5_op",
       "kind": "stralias",
-      "line_number": 544523,
+      "line_number": 544524,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4863,7 +4863,7 @@
     {
       "id": "stralias.scenario_5_1",
       "kind": "stralias",
-      "line_number": 544524,
+      "line_number": 544525,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4886,7 +4886,7 @@
     {
       "id": "stralias.scenario_5_2",
       "kind": "stralias",
-      "line_number": 544525,
+      "line_number": 544526,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4909,7 +4909,7 @@
     {
       "id": "stralias.scenario_5_3",
       "kind": "stralias",
-      "line_number": 544526,
+      "line_number": 544527,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4932,7 +4932,7 @@
     {
       "id": "stralias.scenario_5_4",
       "kind": "stralias",
-      "line_number": 544527,
+      "line_number": 544528,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4955,7 +4955,7 @@
     {
       "id": "stralias.scenario_5_5",
       "kind": "stralias",
-      "line_number": 544528,
+      "line_number": 544529,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4978,7 +4978,7 @@
     {
       "id": "stralias.scenario_5_6",
       "kind": "stralias",
-      "line_number": 544529,
+      "line_number": 544530,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -4990,7 +4990,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Aquellos Quienes la Alcanzan",
+      "text": "Aquellos que la Alcanzan",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -5001,7 +5001,7 @@
     {
       "id": "stralias.scenario_5_7",
       "kind": "stralias",
-      "line_number": 544530,
+      "line_number": 544531,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5024,7 +5024,7 @@
     {
       "id": "stralias.scenario_5_8",
       "kind": "stralias",
-      "line_number": 544531,
+      "line_number": 544532,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5047,7 +5047,7 @@
     {
       "id": "stralias.scenario_5_9",
       "kind": "stralias",
-      "line_number": 544532,
+      "line_number": 544533,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5070,7 +5070,7 @@
     {
       "id": "stralias.scenario_5_10",
       "kind": "stralias",
-      "line_number": 544533,
+      "line_number": 544534,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5093,7 +5093,7 @@
     {
       "id": "stralias.scenario_5_11",
       "kind": "stralias",
-      "line_number": 544534,
+      "line_number": 544535,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5116,7 +5116,7 @@
     {
       "id": "stralias.scenario_5_12",
       "kind": "stralias",
-      "line_number": 544535,
+      "line_number": 544536,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5139,7 +5139,7 @@
     {
       "id": "stralias.scenario_5_13",
       "kind": "stralias",
-      "line_number": 544536,
+      "line_number": 544537,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5162,7 +5162,7 @@
     {
       "id": "stralias.scenario_5_14",
       "kind": "stralias",
-      "line_number": 544537,
+      "line_number": 544538,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5185,7 +5185,7 @@
     {
       "id": "stralias.scenario_5_15",
       "kind": "stralias",
-      "line_number": 544538,
+      "line_number": 544539,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5208,7 +5208,7 @@
     {
       "id": "stralias.date_scenario_5_op",
       "kind": "stralias",
-      "line_number": 544539,
+      "line_number": 544540,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5231,7 +5231,7 @@
     {
       "id": "stralias.date_scenario_5_1",
       "kind": "stralias",
-      "line_number": 544540,
+      "line_number": 544541,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5254,7 +5254,7 @@
     {
       "id": "stralias.date_scenario_5_2",
       "kind": "stralias",
-      "line_number": 544541,
+      "line_number": 544542,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5277,7 +5277,7 @@
     {
       "id": "stralias.date_scenario_5_3",
       "kind": "stralias",
-      "line_number": 544542,
+      "line_number": 544543,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5300,7 +5300,7 @@
     {
       "id": "stralias.date_scenario_5_4",
       "kind": "stralias",
-      "line_number": 544543,
+      "line_number": 544544,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5323,7 +5323,7 @@
     {
       "id": "stralias.date_scenario_5_5",
       "kind": "stralias",
-      "line_number": 544544,
+      "line_number": 544545,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5346,7 +5346,7 @@
     {
       "id": "stralias.date_scenario_5_6",
       "kind": "stralias",
-      "line_number": 544545,
+      "line_number": 544546,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5369,7 +5369,7 @@
     {
       "id": "stralias.date_scenario_5_7",
       "kind": "stralias",
-      "line_number": 544546,
+      "line_number": 544547,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5392,7 +5392,7 @@
     {
       "id": "stralias.date_scenario_5_8",
       "kind": "stralias",
-      "line_number": 544547,
+      "line_number": 544548,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5415,7 +5415,7 @@
     {
       "id": "stralias.date_scenario_5_9",
       "kind": "stralias",
-      "line_number": 544548,
+      "line_number": 544549,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5438,7 +5438,7 @@
     {
       "id": "stralias.date_scenario_5_10",
       "kind": "stralias",
-      "line_number": 544549,
+      "line_number": 544550,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5461,7 +5461,7 @@
     {
       "id": "stralias.date_scenario_5_11",
       "kind": "stralias",
-      "line_number": 544550,
+      "line_number": 544551,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5484,7 +5484,7 @@
     {
       "id": "stralias.date_scenario_5_12",
       "kind": "stralias",
-      "line_number": 544551,
+      "line_number": 544552,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5507,7 +5507,7 @@
     {
       "id": "stralias.date_scenario_5_13",
       "kind": "stralias",
-      "line_number": 544552,
+      "line_number": 544553,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5530,7 +5530,7 @@
     {
       "id": "stralias.date_scenario_5_14",
       "kind": "stralias",
-      "line_number": 544553,
+      "line_number": 544554,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5553,7 +5553,7 @@
     {
       "id": "stralias.date_scenario_5_15",
       "kind": "stralias",
-      "line_number": 544554,
+      "line_number": 544555,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5576,7 +5576,7 @@
     {
       "id": "stralias.scenario_6_op",
       "kind": "stralias",
-      "line_number": 544556,
+      "line_number": 544557,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5599,7 +5599,7 @@
     {
       "id": "stralias.scenario_6_1",
       "kind": "stralias",
-      "line_number": 544557,
+      "line_number": 544558,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5622,7 +5622,7 @@
     {
       "id": "stralias.scenario_6_2",
       "kind": "stralias",
-      "line_number": 544558,
+      "line_number": 544559,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5645,7 +5645,7 @@
     {
       "id": "stralias.scenario_6_3",
       "kind": "stralias",
-      "line_number": 544559,
+      "line_number": 544560,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5668,7 +5668,7 @@
     {
       "id": "stralias.scenario_6_4",
       "kind": "stralias",
-      "line_number": 544560,
+      "line_number": 544561,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5691,7 +5691,7 @@
     {
       "id": "stralias.scenario_6_5",
       "kind": "stralias",
-      "line_number": 544561,
+      "line_number": 544562,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5714,7 +5714,7 @@
     {
       "id": "stralias.scenario_6_6",
       "kind": "stralias",
-      "line_number": 544562,
+      "line_number": 544563,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5737,7 +5737,7 @@
     {
       "id": "stralias.scenario_6_7",
       "kind": "stralias",
-      "line_number": 544563,
+      "line_number": 544564,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5760,7 +5760,7 @@
     {
       "id": "stralias.scenario_6_8",
       "kind": "stralias",
-      "line_number": 544564,
+      "line_number": 544565,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5783,7 +5783,7 @@
     {
       "id": "stralias.scenario_6_9",
       "kind": "stralias",
-      "line_number": 544565,
+      "line_number": 544566,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5806,7 +5806,7 @@
     {
       "id": "stralias.scenario_6_10",
       "kind": "stralias",
-      "line_number": 544566,
+      "line_number": 544567,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5829,7 +5829,7 @@
     {
       "id": "stralias.scenario_6_11",
       "kind": "stralias",
-      "line_number": 544567,
+      "line_number": 544568,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5852,7 +5852,7 @@
     {
       "id": "stralias.scenario_6_12",
       "kind": "stralias",
-      "line_number": 544568,
+      "line_number": 544569,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5875,7 +5875,7 @@
     {
       "id": "stralias.scenario_6_13",
       "kind": "stralias",
-      "line_number": 544569,
+      "line_number": 544570,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5898,7 +5898,7 @@
     {
       "id": "stralias.scenario_6_14",
       "kind": "stralias",
-      "line_number": 544570,
+      "line_number": 544571,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5921,7 +5921,7 @@
     {
       "id": "stralias.scenario_6_15",
       "kind": "stralias",
-      "line_number": 544571,
+      "line_number": 544572,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5944,7 +5944,7 @@
     {
       "id": "stralias.scenario_6_16",
       "kind": "stralias",
-      "line_number": 544572,
+      "line_number": 544573,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5967,7 +5967,7 @@
     {
       "id": "stralias.scenario_6_17",
       "kind": "stralias",
-      "line_number": 544573,
+      "line_number": 544574,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -5990,7 +5990,7 @@
     {
       "id": "stralias.scenario_6_18",
       "kind": "stralias",
-      "line_number": 544574,
+      "line_number": 544575,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6013,7 +6013,7 @@
     {
       "id": "stralias.date_scenario_6_op",
       "kind": "stralias",
-      "line_number": 544575,
+      "line_number": 544576,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6036,7 +6036,7 @@
     {
       "id": "stralias.date_scenario_6_1",
       "kind": "stralias",
-      "line_number": 544576,
+      "line_number": 544577,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6059,7 +6059,7 @@
     {
       "id": "stralias.date_scenario_6_2",
       "kind": "stralias",
-      "line_number": 544577,
+      "line_number": 544578,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6082,7 +6082,7 @@
     {
       "id": "stralias.date_scenario_6_3",
       "kind": "stralias",
-      "line_number": 544578,
+      "line_number": 544579,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6105,7 +6105,7 @@
     {
       "id": "stralias.date_scenario_6_4",
       "kind": "stralias",
-      "line_number": 544579,
+      "line_number": 544580,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6128,7 +6128,7 @@
     {
       "id": "stralias.date_scenario_6_5",
       "kind": "stralias",
-      "line_number": 544580,
+      "line_number": 544581,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6151,7 +6151,7 @@
     {
       "id": "stralias.date_scenario_6_6",
       "kind": "stralias",
-      "line_number": 544581,
+      "line_number": 544582,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6174,7 +6174,7 @@
     {
       "id": "stralias.date_scenario_6_7",
       "kind": "stralias",
-      "line_number": 544582,
+      "line_number": 544583,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6197,7 +6197,7 @@
     {
       "id": "stralias.date_scenario_6_8",
       "kind": "stralias",
-      "line_number": 544583,
+      "line_number": 544584,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6220,7 +6220,7 @@
     {
       "id": "stralias.date_scenario_6_9",
       "kind": "stralias",
-      "line_number": 544584,
+      "line_number": 544585,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6243,7 +6243,7 @@
     {
       "id": "stralias.date_scenario_6_10",
       "kind": "stralias",
-      "line_number": 544585,
+      "line_number": 544586,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6266,7 +6266,7 @@
     {
       "id": "stralias.date_scenario_6_11",
       "kind": "stralias",
-      "line_number": 544586,
+      "line_number": 544587,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6289,7 +6289,7 @@
     {
       "id": "stralias.date_scenario_6_12",
       "kind": "stralias",
-      "line_number": 544587,
+      "line_number": 544588,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6312,7 +6312,7 @@
     {
       "id": "stralias.date_scenario_6_13",
       "kind": "stralias",
-      "line_number": 544588,
+      "line_number": 544589,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6335,7 +6335,7 @@
     {
       "id": "stralias.date_scenario_6_14",
       "kind": "stralias",
-      "line_number": 544589,
+      "line_number": 544590,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6358,7 +6358,7 @@
     {
       "id": "stralias.date_scenario_6_15",
       "kind": "stralias",
-      "line_number": 544590,
+      "line_number": 544591,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6381,7 +6381,7 @@
     {
       "id": "stralias.date_scenario_6_16",
       "kind": "stralias",
-      "line_number": 544591,
+      "line_number": 544592,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6404,7 +6404,7 @@
     {
       "id": "stralias.date_scenario_6_17",
       "kind": "stralias",
-      "line_number": 544592,
+      "line_number": 544593,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6427,7 +6427,7 @@
     {
       "id": "stralias.date_scenario_6_18",
       "kind": "stralias",
-      "line_number": 544593,
+      "line_number": 544594,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6450,7 +6450,7 @@
     {
       "id": "stralias.scenario_7_op",
       "kind": "stralias",
-      "line_number": 544595,
+      "line_number": 544596,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6473,7 +6473,7 @@
     {
       "id": "stralias.scenario_7_1",
       "kind": "stralias",
-      "line_number": 544596,
+      "line_number": 544597,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6496,7 +6496,7 @@
     {
       "id": "stralias.scenario_7_2",
       "kind": "stralias",
-      "line_number": 544597,
+      "line_number": 544598,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6519,7 +6519,7 @@
     {
       "id": "stralias.scenario_7_3",
       "kind": "stralias",
-      "line_number": 544598,
+      "line_number": 544599,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6542,7 +6542,7 @@
     {
       "id": "stralias.scenario_7_4",
       "kind": "stralias",
-      "line_number": 544599,
+      "line_number": 544600,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6565,7 +6565,7 @@
     {
       "id": "stralias.scenario_7_5",
       "kind": "stralias",
-      "line_number": 544600,
+      "line_number": 544601,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6588,7 +6588,7 @@
     {
       "id": "stralias.scenario_7_6",
       "kind": "stralias",
-      "line_number": 544601,
+      "line_number": 544602,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6611,7 +6611,7 @@
     {
       "id": "stralias.scenario_7_7",
       "kind": "stralias",
-      "line_number": 544602,
+      "line_number": 544603,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6634,7 +6634,7 @@
     {
       "id": "stralias.scenario_7_8",
       "kind": "stralias",
-      "line_number": 544603,
+      "line_number": 544604,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6646,7 +6646,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Aquí Está El Culpable",
+      "text": "Aquí Está el Culpable",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -6657,7 +6657,7 @@
     {
       "id": "stralias.scenario_7_9",
       "kind": "stralias",
-      "line_number": 544604,
+      "line_number": 544605,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6680,7 +6680,7 @@
     {
       "id": "stralias.scenario_7_10",
       "kind": "stralias",
-      "line_number": 544605,
+      "line_number": 544606,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6692,7 +6692,7 @@
       "sprite_prefix": "",
       "markers": [],
       "segments": [],
-      "text": "Mi Primer Amiga",
+      "text": "Mi Primera Amiga",
       "inline_tags": [],
       "has_stray_backtick": false,
       "has_unbalanced_braces": false,
@@ -6703,7 +6703,7 @@
     {
       "id": "stralias.scenario_7_11",
       "kind": "stralias",
-      "line_number": 544606,
+      "line_number": 544607,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6726,7 +6726,7 @@
     {
       "id": "stralias.scenario_7_12",
       "kind": "stralias",
-      "line_number": 544607,
+      "line_number": 544608,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6749,7 +6749,7 @@
     {
       "id": "stralias.scenario_7_13",
       "kind": "stralias",
-      "line_number": 544608,
+      "line_number": 544609,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6772,7 +6772,7 @@
     {
       "id": "stralias.scenario_7_14",
       "kind": "stralias",
-      "line_number": 544609,
+      "line_number": 544610,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6795,7 +6795,7 @@
     {
       "id": "stralias.scenario_7_15",
       "kind": "stralias",
-      "line_number": 544610,
+      "line_number": 544611,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6818,7 +6818,7 @@
     {
       "id": "stralias.scenario_7_16",
       "kind": "stralias",
-      "line_number": 544611,
+      "line_number": 544612,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6841,7 +6841,7 @@
     {
       "id": "stralias.scenario_7_17",
       "kind": "stralias",
-      "line_number": 544612,
+      "line_number": 544613,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6864,7 +6864,7 @@
     {
       "id": "stralias.scenario_7_18",
       "kind": "stralias",
-      "line_number": 544613,
+      "line_number": 544614,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6887,7 +6887,7 @@
     {
       "id": "stralias.date_scenario_7_op",
       "kind": "stralias",
-      "line_number": 544614,
+      "line_number": 544615,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6910,7 +6910,7 @@
     {
       "id": "stralias.date_scenario_7_1",
       "kind": "stralias",
-      "line_number": 544615,
+      "line_number": 544616,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6933,7 +6933,7 @@
     {
       "id": "stralias.date_scenario_7_2",
       "kind": "stralias",
-      "line_number": 544616,
+      "line_number": 544617,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6956,7 +6956,7 @@
     {
       "id": "stralias.date_scenario_7_3",
       "kind": "stralias",
-      "line_number": 544617,
+      "line_number": 544618,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -6979,7 +6979,7 @@
     {
       "id": "stralias.date_scenario_7_4",
       "kind": "stralias",
-      "line_number": 544618,
+      "line_number": 544619,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7002,7 +7002,7 @@
     {
       "id": "stralias.date_scenario_7_5",
       "kind": "stralias",
-      "line_number": 544619,
+      "line_number": 544620,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7025,7 +7025,7 @@
     {
       "id": "stralias.date_scenario_7_6",
       "kind": "stralias",
-      "line_number": 544620,
+      "line_number": 544621,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7048,7 +7048,7 @@
     {
       "id": "stralias.date_scenario_7_7",
       "kind": "stralias",
-      "line_number": 544621,
+      "line_number": 544622,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7071,7 +7071,7 @@
     {
       "id": "stralias.date_scenario_7_8",
       "kind": "stralias",
-      "line_number": 544622,
+      "line_number": 544623,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7094,7 +7094,7 @@
     {
       "id": "stralias.date_scenario_7_9",
       "kind": "stralias",
-      "line_number": 544623,
+      "line_number": 544624,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7117,7 +7117,7 @@
     {
       "id": "stralias.date_scenario_7_10",
       "kind": "stralias",
-      "line_number": 544624,
+      "line_number": 544625,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7140,7 +7140,7 @@
     {
       "id": "stralias.date_scenario_7_11",
       "kind": "stralias",
-      "line_number": 544625,
+      "line_number": 544626,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7163,7 +7163,7 @@
     {
       "id": "stralias.date_scenario_7_12",
       "kind": "stralias",
-      "line_number": 544626,
+      "line_number": 544627,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7186,7 +7186,7 @@
     {
       "id": "stralias.date_scenario_7_13",
       "kind": "stralias",
-      "line_number": 544627,
+      "line_number": 544628,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7209,7 +7209,7 @@
     {
       "id": "stralias.date_scenario_7_14",
       "kind": "stralias",
-      "line_number": 544628,
+      "line_number": 544629,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7232,7 +7232,7 @@
     {
       "id": "stralias.date_scenario_7_15",
       "kind": "stralias",
-      "line_number": 544629,
+      "line_number": 544630,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7255,7 +7255,7 @@
     {
       "id": "stralias.date_scenario_7_16",
       "kind": "stralias",
-      "line_number": 544630,
+      "line_number": 544631,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7278,7 +7278,7 @@
     {
       "id": "stralias.date_scenario_7_17",
       "kind": "stralias",
-      "line_number": 544631,
+      "line_number": 544632,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7301,7 +7301,7 @@
     {
       "id": "stralias.date_scenario_7_18",
       "kind": "stralias",
-      "line_number": 544632,
+      "line_number": 544633,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7324,7 +7324,7 @@
     {
       "id": "stralias.scenario_8_op",
       "kind": "stralias",
-      "line_number": 544634,
+      "line_number": 544635,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7347,7 +7347,7 @@
     {
       "id": "stralias.scenario_8_1",
       "kind": "stralias",
-      "line_number": 544635,
+      "line_number": 544636,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7370,7 +7370,7 @@
     {
       "id": "stralias.scenario_8_2",
       "kind": "stralias",
-      "line_number": 544636,
+      "line_number": 544637,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7393,7 +7393,7 @@
     {
       "id": "stralias.scenario_8_3",
       "kind": "stralias",
-      "line_number": 544637,
+      "line_number": 544638,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7416,7 +7416,7 @@
     {
       "id": "stralias.scenario_8_4",
       "kind": "stralias",
-      "line_number": 544638,
+      "line_number": 544639,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7439,7 +7439,7 @@
     {
       "id": "stralias.scenario_8_5",
       "kind": "stralias",
-      "line_number": 544639,
+      "line_number": 544640,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7462,7 +7462,7 @@
     {
       "id": "stralias.scenario_8_6",
       "kind": "stralias",
-      "line_number": 544640,
+      "line_number": 544641,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7485,7 +7485,7 @@
     {
       "id": "stralias.scenario_8_7",
       "kind": "stralias",
-      "line_number": 544641,
+      "line_number": 544642,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7508,7 +7508,7 @@
     {
       "id": "stralias.scenario_8_8",
       "kind": "stralias",
-      "line_number": 544642,
+      "line_number": 544643,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7531,7 +7531,7 @@
     {
       "id": "stralias.scenario_8_9",
       "kind": "stralias",
-      "line_number": 544643,
+      "line_number": 544644,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7554,7 +7554,7 @@
     {
       "id": "stralias.scenario_8_10",
       "kind": "stralias",
-      "line_number": 544644,
+      "line_number": 544645,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7577,7 +7577,7 @@
     {
       "id": "stralias.scenario_8_11",
       "kind": "stralias",
-      "line_number": 544645,
+      "line_number": 544646,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7600,7 +7600,7 @@
     {
       "id": "stralias.scenario_8_12",
       "kind": "stralias",
-      "line_number": 544646,
+      "line_number": 544647,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7623,7 +7623,7 @@
     {
       "id": "stralias.scenario_8_13",
       "kind": "stralias",
-      "line_number": 544647,
+      "line_number": 544648,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7646,7 +7646,7 @@
     {
       "id": "stralias.scenario_8_14",
       "kind": "stralias",
-      "line_number": 544648,
+      "line_number": 544649,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7669,7 +7669,7 @@
     {
       "id": "stralias.scenario_8_15",
       "kind": "stralias",
-      "line_number": 544649,
+      "line_number": 544650,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7692,7 +7692,7 @@
     {
       "id": "stralias.scenario_8_16",
       "kind": "stralias",
-      "line_number": 544650,
+      "line_number": 544651,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7715,7 +7715,7 @@
     {
       "id": "stralias.date_scenario_8_op",
       "kind": "stralias",
-      "line_number": 544651,
+      "line_number": 544652,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7738,7 +7738,7 @@
     {
       "id": "stralias.date_scenario_8_1",
       "kind": "stralias",
-      "line_number": 544652,
+      "line_number": 544653,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7761,7 +7761,7 @@
     {
       "id": "stralias.date_scenario_8_2",
       "kind": "stralias",
-      "line_number": 544653,
+      "line_number": 544654,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7784,7 +7784,7 @@
     {
       "id": "stralias.date_scenario_8_3",
       "kind": "stralias",
-      "line_number": 544654,
+      "line_number": 544655,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7807,7 +7807,7 @@
     {
       "id": "stralias.date_scenario_8_4",
       "kind": "stralias",
-      "line_number": 544655,
+      "line_number": 544656,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7830,7 +7830,7 @@
     {
       "id": "stralias.date_scenario_8_5",
       "kind": "stralias",
-      "line_number": 544656,
+      "line_number": 544657,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7853,7 +7853,7 @@
     {
       "id": "stralias.date_scenario_8_6",
       "kind": "stralias",
-      "line_number": 544657,
+      "line_number": 544658,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7876,7 +7876,7 @@
     {
       "id": "stralias.date_scenario_8_7",
       "kind": "stralias",
-      "line_number": 544658,
+      "line_number": 544659,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7899,7 +7899,7 @@
     {
       "id": "stralias.date_scenario_8_8",
       "kind": "stralias",
-      "line_number": 544659,
+      "line_number": 544660,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7922,7 +7922,7 @@
     {
       "id": "stralias.date_scenario_8_9",
       "kind": "stralias",
-      "line_number": 544660,
+      "line_number": 544661,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7945,7 +7945,7 @@
     {
       "id": "stralias.date_scenario_8_10",
       "kind": "stralias",
-      "line_number": 544661,
+      "line_number": 544662,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7968,7 +7968,7 @@
     {
       "id": "stralias.date_scenario_8_11",
       "kind": "stralias",
-      "line_number": 544662,
+      "line_number": 544663,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -7991,7 +7991,7 @@
     {
       "id": "stralias.date_scenario_8_12",
       "kind": "stralias",
-      "line_number": 544663,
+      "line_number": 544664,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8014,7 +8014,7 @@
     {
       "id": "stralias.date_scenario_8_13",
       "kind": "stralias",
-      "line_number": 544664,
+      "line_number": 544665,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8037,7 +8037,7 @@
     {
       "id": "stralias.date_scenario_8_14",
       "kind": "stralias",
-      "line_number": 544665,
+      "line_number": 544666,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8060,7 +8060,7 @@
     {
       "id": "stralias.date_scenario_8_15",
       "kind": "stralias",
-      "line_number": 544666,
+      "line_number": 544667,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8083,7 +8083,7 @@
     {
       "id": "stralias.date_scenario_8_16",
       "kind": "stralias",
-      "line_number": 544667,
+      "line_number": 544668,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8106,7 +8106,7 @@
     {
       "id": "stralias.scenario_ura_1",
       "kind": "stralias",
-      "line_number": 544669,
+      "line_number": 544670,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8132,7 +8132,7 @@
     {
       "id": "stralias.scenario_ura_2",
       "kind": "stralias",
-      "line_number": 544670,
+      "line_number": 544671,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8158,7 +8158,7 @@
     {
       "id": "stralias.scenario_ura_3",
       "kind": "stralias",
-      "line_number": 544671,
+      "line_number": 544672,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8184,7 +8184,7 @@
     {
       "id": "stralias.scenario_ura_4",
       "kind": "stralias",
-      "line_number": 544672,
+      "line_number": 544673,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8210,7 +8210,7 @@
     {
       "id": "stralias.scenario_ura_5",
       "kind": "stralias",
-      "line_number": 544673,
+      "line_number": 544674,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8236,7 +8236,7 @@
     {
       "id": "stralias.scenario_ura_6",
       "kind": "stralias",
-      "line_number": 544674,
+      "line_number": 544675,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8262,7 +8262,7 @@
     {
       "id": "stralias.scenario_ura_7",
       "kind": "stralias",
-      "line_number": 544675,
+      "line_number": 544676,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8288,7 +8288,7 @@
     {
       "id": "stralias.scenario_ura_8",
       "kind": "stralias",
-      "line_number": 544676,
+      "line_number": 544677,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8314,7 +8314,7 @@
     {
       "id": "stralias.scenario_tea_1",
       "kind": "stralias",
-      "line_number": 544677,
+      "line_number": 544678,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8340,7 +8340,7 @@
     {
       "id": "stralias.scenario_tea_2",
       "kind": "stralias",
-      "line_number": 544678,
+      "line_number": 544679,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8366,7 +8366,7 @@
     {
       "id": "stralias.scenario_tea_3",
       "kind": "stralias",
-      "line_number": 544679,
+      "line_number": 544680,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8392,7 +8392,7 @@
     {
       "id": "stralias.scenario_tea_4",
       "kind": "stralias",
-      "line_number": 544680,
+      "line_number": 544681,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8418,7 +8418,7 @@
     {
       "id": "stralias.scenario_tea_5",
       "kind": "stralias",
-      "line_number": 544681,
+      "line_number": 544682,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8444,7 +8444,7 @@
     {
       "id": "stralias.scenario_tea_6",
       "kind": "stralias",
-      "line_number": 544682,
+      "line_number": 544683,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8470,7 +8470,7 @@
     {
       "id": "stralias.scenario_tea_7",
       "kind": "stralias",
-      "line_number": 544683,
+      "line_number": 544684,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8496,7 +8496,7 @@
     {
       "id": "stralias.scenario_tea_8",
       "kind": "stralias",
-      "line_number": 544684,
+      "line_number": 544685,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8522,7 +8522,7 @@
     {
       "id": "stralias.scenario_episode_1",
       "kind": "stralias",
-      "line_number": 544685,
+      "line_number": 544686,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8548,7 +8548,7 @@
     {
       "id": "stralias.scenario_episode_2",
       "kind": "stralias",
-      "line_number": 544686,
+      "line_number": 544687,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8574,7 +8574,7 @@
     {
       "id": "stralias.scenario_episode_3",
       "kind": "stralias",
-      "line_number": 544687,
+      "line_number": 544688,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8600,7 +8600,7 @@
     {
       "id": "stralias.scenario_episode_4",
       "kind": "stralias",
-      "line_number": 544688,
+      "line_number": 544689,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8626,7 +8626,7 @@
     {
       "id": "stralias.scenario_episode_5",
       "kind": "stralias",
-      "line_number": 544689,
+      "line_number": 544690,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8652,7 +8652,7 @@
     {
       "id": "stralias.scenario_episode_6",
       "kind": "stralias",
-      "line_number": 544690,
+      "line_number": 544691,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8678,7 +8678,7 @@
     {
       "id": "stralias.scenario_episode_7",
       "kind": "stralias",
-      "line_number": 544691,
+      "line_number": 544692,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8704,7 +8704,7 @@
     {
       "id": "stralias.scenario_episode_8",
       "kind": "stralias",
-      "line_number": 544692,
+      "line_number": 544693,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8730,7 +8730,7 @@
     {
       "id": "stralias.rmenu_btn_Exit_text",
       "kind": "stralias",
-      "line_number": 544703,
+      "line_number": 544704,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8755,7 +8755,7 @@
     {
       "id": "stralias.save_1_op",
       "kind": "stralias",
-      "line_number": 544711,
+      "line_number": 544712,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8780,7 +8780,7 @@
     {
       "id": "stralias.save_1_01",
       "kind": "stralias",
-      "line_number": 544712,
+      "line_number": 544713,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8805,7 +8805,7 @@
     {
       "id": "stralias.save_1_02",
       "kind": "stralias",
-      "line_number": 544713,
+      "line_number": 544714,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8830,7 +8830,7 @@
     {
       "id": "stralias.save_1_03",
       "kind": "stralias",
-      "line_number": 544714,
+      "line_number": 544715,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8855,7 +8855,7 @@
     {
       "id": "stralias.save_1_04",
       "kind": "stralias",
-      "line_number": 544715,
+      "line_number": 544716,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8880,7 +8880,7 @@
     {
       "id": "stralias.save_1_05",
       "kind": "stralias",
-      "line_number": 544716,
+      "line_number": 544717,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8905,7 +8905,7 @@
     {
       "id": "stralias.save_1_06",
       "kind": "stralias",
-      "line_number": 544717,
+      "line_number": 544718,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8930,7 +8930,7 @@
     {
       "id": "stralias.save_1_07",
       "kind": "stralias",
-      "line_number": 544718,
+      "line_number": 544719,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8942,12 +8942,12 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:30:Episodio 1. La Leyenda de la Bruja Dorada.{n}4/10 (Sáb) 18:00 La Carta y el Paraguas`",
+      "text": "{p:30:Episodio 1. La Leyenda de la Bruja Dorada.{n}4/10 (Sáb) 18:00 La Carta y el Paraguas}`",
       "inline_tags": [
         "{n}"
       ],
       "has_stray_backtick": false,
-      "has_unbalanced_braces": true,
+      "has_unbalanced_braces": false,
       "allow_empty": false,
       "status": "translated",
       "notes": ""
@@ -8955,7 +8955,7 @@
     {
       "id": "stralias.save_1_08",
       "kind": "stralias",
-      "line_number": 544719,
+      "line_number": 544720,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -8980,7 +8980,7 @@
     {
       "id": "stralias.save_1_09",
       "kind": "stralias",
-      "line_number": 544720,
+      "line_number": 544721,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9005,7 +9005,7 @@
     {
       "id": "stralias.save_1_10",
       "kind": "stralias",
-      "line_number": 544721,
+      "line_number": 544722,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9030,7 +9030,7 @@
     {
       "id": "stralias.save_1_11",
       "kind": "stralias",
-      "line_number": 544722,
+      "line_number": 544723,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9055,7 +9055,7 @@
     {
       "id": "stralias.save_1_12",
       "kind": "stralias",
-      "line_number": 544723,
+      "line_number": 544724,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9080,7 +9080,7 @@
     {
       "id": "stralias.save_1_13",
       "kind": "stralias",
-      "line_number": 544724,
+      "line_number": 544725,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9105,7 +9105,7 @@
     {
       "id": "stralias.save_1_14",
       "kind": "stralias",
-      "line_number": 544725,
+      "line_number": 544726,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9130,7 +9130,7 @@
     {
       "id": "stralias.save_1_15",
       "kind": "stralias",
-      "line_number": 544726,
+      "line_number": 544727,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9155,7 +9155,7 @@
     {
       "id": "stralias.save_1_16",
       "kind": "stralias",
-      "line_number": 544727,
+      "line_number": 544728,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9180,7 +9180,7 @@
     {
       "id": "stralias.save_1_17",
       "kind": "stralias",
-      "line_number": 544728,
+      "line_number": 544729,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9205,7 +9205,7 @@
     {
       "id": "stralias.save_1_tea",
       "kind": "stralias",
-      "line_number": 544729,
+      "line_number": 544730,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9230,7 +9230,7 @@
     {
       "id": "stralias.save_1_ura",
       "kind": "stralias",
-      "line_number": 544730,
+      "line_number": 544731,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9255,7 +9255,7 @@
     {
       "id": "stralias.save_1_xx",
       "kind": "stralias",
-      "line_number": 544731,
+      "line_number": 544732,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9280,7 +9280,7 @@
     {
       "id": "stralias.save_2_op",
       "kind": "stralias",
-      "line_number": 544733,
+      "line_number": 544734,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9305,7 +9305,7 @@
     {
       "id": "stralias.save_2_01",
       "kind": "stralias",
-      "line_number": 544734,
+      "line_number": 544735,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9317,14 +9317,14 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:30:Episodio 2. Turno de la Bruja Dorada.{n}{qt}Muebles{qt}`",
+      "text": "{p:30:Episodio 2. Turno de la Bruja Dorada.{n}{qt}Muebles{qt}}`",
       "inline_tags": [
         "{n}",
         "{qt}",
         "{qt}"
       ],
       "has_stray_backtick": false,
-      "has_unbalanced_braces": true,
+      "has_unbalanced_braces": false,
       "allow_empty": false,
       "status": "translated",
       "notes": ""
@@ -9332,7 +9332,7 @@
     {
       "id": "stralias.save_2_02",
       "kind": "stralias",
-      "line_number": 544735,
+      "line_number": 544736,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9357,7 +9357,7 @@
     {
       "id": "stralias.save_2_03",
       "kind": "stralias",
-      "line_number": 544736,
+      "line_number": 544737,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9382,7 +9382,7 @@
     {
       "id": "stralias.save_2_04",
       "kind": "stralias",
-      "line_number": 544737,
+      "line_number": 544738,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9407,7 +9407,7 @@
     {
       "id": "stralias.save_2_05",
       "kind": "stralias",
-      "line_number": 544738,
+      "line_number": 544739,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9432,7 +9432,7 @@
     {
       "id": "stralias.save_2_06",
       "kind": "stralias",
-      "line_number": 544739,
+      "line_number": 544740,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9457,7 +9457,7 @@
     {
       "id": "stralias.save_2_07",
       "kind": "stralias",
-      "line_number": 544740,
+      "line_number": 544741,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9486,7 +9486,7 @@
     {
       "id": "stralias.save_2_08",
       "kind": "stralias",
-      "line_number": 544741,
+      "line_number": 544742,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9511,7 +9511,7 @@
     {
       "id": "stralias.save_2_09",
       "kind": "stralias",
-      "line_number": 544742,
+      "line_number": 544743,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9536,7 +9536,7 @@
     {
       "id": "stralias.save_2_10",
       "kind": "stralias",
-      "line_number": 544743,
+      "line_number": 544744,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9561,7 +9561,7 @@
     {
       "id": "stralias.save_2_11",
       "kind": "stralias",
-      "line_number": 544744,
+      "line_number": 544745,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9586,7 +9586,7 @@
     {
       "id": "stralias.save_2_12",
       "kind": "stralias",
-      "line_number": 544745,
+      "line_number": 544746,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9611,7 +9611,7 @@
     {
       "id": "stralias.save_2_13",
       "kind": "stralias",
-      "line_number": 544746,
+      "line_number": 544747,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9636,7 +9636,7 @@
     {
       "id": "stralias.save_2_14",
       "kind": "stralias",
-      "line_number": 544747,
+      "line_number": 544748,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9661,7 +9661,7 @@
     {
       "id": "stralias.save_2_15",
       "kind": "stralias",
-      "line_number": 544748,
+      "line_number": 544749,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9686,7 +9686,7 @@
     {
       "id": "stralias.save_2_16",
       "kind": "stralias",
-      "line_number": 544749,
+      "line_number": 544750,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9711,7 +9711,7 @@
     {
       "id": "stralias.save_2_17",
       "kind": "stralias",
-      "line_number": 544750,
+      "line_number": 544751,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9736,7 +9736,7 @@
     {
       "id": "stralias.save_2_18",
       "kind": "stralias",
-      "line_number": 544751,
+      "line_number": 544752,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9761,7 +9761,7 @@
     {
       "id": "stralias.save_2_tea",
       "kind": "stralias",
-      "line_number": 544752,
+      "line_number": 544753,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9773,7 +9773,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:30:Episodio 2. Turno de la Bruja Dorada.{n}Fiesta de té}`",
+      "text": "{p:30:Episodio 2. Turno de la Bruja Dorada.{n}Fiesta de Té}`",
       "inline_tags": [
         "{n}"
       ],
@@ -9786,7 +9786,7 @@
     {
       "id": "stralias.save_2_ura",
       "kind": "stralias",
-      "line_number": 544753,
+      "line_number": 544754,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9811,7 +9811,7 @@
     {
       "id": "stralias.save_3_op",
       "kind": "stralias",
-      "line_number": 544755,
+      "line_number": 544756,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9836,7 +9836,7 @@
     {
       "id": "stralias.save_3_01",
       "kind": "stralias",
-      "line_number": 544756,
+      "line_number": 544757,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9861,7 +9861,7 @@
     {
       "id": "stralias.save_3_02",
       "kind": "stralias",
-      "line_number": 544757,
+      "line_number": 544758,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9886,7 +9886,7 @@
     {
       "id": "stralias.save_3_03",
       "kind": "stralias",
-      "line_number": 544758,
+      "line_number": 544759,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9911,7 +9911,7 @@
     {
       "id": "stralias.save_3_04",
       "kind": "stralias",
-      "line_number": 544759,
+      "line_number": 544760,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9936,7 +9936,7 @@
     {
       "id": "stralias.save_3_05",
       "kind": "stralias",
-      "line_number": 544760,
+      "line_number": 544761,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9961,7 +9961,7 @@
     {
       "id": "stralias.save_3_06",
       "kind": "stralias",
-      "line_number": 544761,
+      "line_number": 544762,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -9986,7 +9986,7 @@
     {
       "id": "stralias.save_3_07",
       "kind": "stralias",
-      "line_number": 544762,
+      "line_number": 544763,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10011,7 +10011,7 @@
     {
       "id": "stralias.save_3_08",
       "kind": "stralias",
-      "line_number": 544763,
+      "line_number": 544764,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10036,7 +10036,7 @@
     {
       "id": "stralias.save_3_09",
       "kind": "stralias",
-      "line_number": 544764,
+      "line_number": 544765,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10061,7 +10061,7 @@
     {
       "id": "stralias.save_3_10",
       "kind": "stralias",
-      "line_number": 544765,
+      "line_number": 544766,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10086,7 +10086,7 @@
     {
       "id": "stralias.save_3_11",
       "kind": "stralias",
-      "line_number": 544766,
+      "line_number": 544767,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10111,7 +10111,7 @@
     {
       "id": "stralias.save_3_12",
       "kind": "stralias",
-      "line_number": 544767,
+      "line_number": 544768,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10136,7 +10136,7 @@
     {
       "id": "stralias.save_3_13",
       "kind": "stralias",
-      "line_number": 544768,
+      "line_number": 544769,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10161,7 +10161,7 @@
     {
       "id": "stralias.save_3_14",
       "kind": "stralias",
-      "line_number": 544769,
+      "line_number": 544770,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10186,7 +10186,7 @@
     {
       "id": "stralias.save_3_15",
       "kind": "stralias",
-      "line_number": 544770,
+      "line_number": 544771,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10211,7 +10211,7 @@
     {
       "id": "stralias.save_3_16",
       "kind": "stralias",
-      "line_number": 544771,
+      "line_number": 544772,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10236,7 +10236,7 @@
     {
       "id": "stralias.save_3_17",
       "kind": "stralias",
-      "line_number": 544772,
+      "line_number": 544773,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10261,7 +10261,7 @@
     {
       "id": "stralias.save_3_18",
       "kind": "stralias",
-      "line_number": 544773,
+      "line_number": 544774,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10286,7 +10286,7 @@
     {
       "id": "stralias.save_3_tea",
       "kind": "stralias",
-      "line_number": 544774,
+      "line_number": 544775,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10311,7 +10311,7 @@
     {
       "id": "stralias.save_3_ura",
       "kind": "stralias",
-      "line_number": 544775,
+      "line_number": 544776,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10336,7 +10336,7 @@
     {
       "id": "stralias.save_4_op",
       "kind": "stralias",
-      "line_number": 544777,
+      "line_number": 544778,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10361,7 +10361,7 @@
     {
       "id": "stralias.save_4_01",
       "kind": "stralias",
-      "line_number": 544778,
+      "line_number": 544779,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10386,7 +10386,7 @@
     {
       "id": "stralias.save_4_02",
       "kind": "stralias",
-      "line_number": 544779,
+      "line_number": 544780,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10411,7 +10411,7 @@
     {
       "id": "stralias.save_4_03",
       "kind": "stralias",
-      "line_number": 544780,
+      "line_number": 544781,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10436,7 +10436,7 @@
     {
       "id": "stralias.save_4_04",
       "kind": "stralias",
-      "line_number": 544781,
+      "line_number": 544782,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10461,7 +10461,7 @@
     {
       "id": "stralias.save_4_05",
       "kind": "stralias",
-      "line_number": 544782,
+      "line_number": 544783,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10486,7 +10486,7 @@
     {
       "id": "stralias.save_4_06",
       "kind": "stralias",
-      "line_number": 544783,
+      "line_number": 544784,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10511,7 +10511,7 @@
     {
       "id": "stralias.save_4_07",
       "kind": "stralias",
-      "line_number": 544784,
+      "line_number": 544785,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10523,12 +10523,12 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:30:Episodio 4. Alianza de la Bruja Dorada.{n}Invitación a la Fantasía",
+      "text": "{p:30:Episodio 4. Alianza de la Bruja Dorada.{n}Invitación a la Fantasía}`",
       "inline_tags": [
         "{n}"
       ],
       "has_stray_backtick": false,
-      "has_unbalanced_braces": true,
+      "has_unbalanced_braces": false,
       "allow_empty": false,
       "status": "translated",
       "notes": ""
@@ -10536,7 +10536,7 @@
     {
       "id": "stralias.save_4_08",
       "kind": "stralias",
-      "line_number": 544785,
+      "line_number": 544786,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10561,7 +10561,7 @@
     {
       "id": "stralias.save_4_09",
       "kind": "stralias",
-      "line_number": 544786,
+      "line_number": 544787,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10586,7 +10586,7 @@
     {
       "id": "stralias.save_4_10",
       "kind": "stralias",
-      "line_number": 544787,
+      "line_number": 544788,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10611,7 +10611,7 @@
     {
       "id": "stralias.save_4_11",
       "kind": "stralias",
-      "line_number": 544788,
+      "line_number": 544789,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10636,7 +10636,7 @@
     {
       "id": "stralias.save_4_12",
       "kind": "stralias",
-      "line_number": 544789,
+      "line_number": 544790,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10661,7 +10661,7 @@
     {
       "id": "stralias.save_4_13",
       "kind": "stralias",
-      "line_number": 544790,
+      "line_number": 544791,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10686,7 +10686,7 @@
     {
       "id": "stralias.save_4_14",
       "kind": "stralias",
-      "line_number": 544791,
+      "line_number": 544792,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10711,7 +10711,7 @@
     {
       "id": "stralias.save_4_15",
       "kind": "stralias",
-      "line_number": 544792,
+      "line_number": 544793,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10736,7 +10736,7 @@
     {
       "id": "stralias.save_4_16",
       "kind": "stralias",
-      "line_number": 544793,
+      "line_number": 544794,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10761,7 +10761,7 @@
     {
       "id": "stralias.save_4_17",
       "kind": "stralias",
-      "line_number": 544794,
+      "line_number": 544795,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10786,7 +10786,7 @@
     {
       "id": "stralias.save_4_18",
       "kind": "stralias",
-      "line_number": 544795,
+      "line_number": 544796,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10811,7 +10811,7 @@
     {
       "id": "stralias.save_4_19",
       "kind": "stralias",
-      "line_number": 544796,
+      "line_number": 544797,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10836,7 +10836,7 @@
     {
       "id": "stralias.save_4_tea",
       "kind": "stralias",
-      "line_number": 544797,
+      "line_number": 544798,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10861,7 +10861,7 @@
     {
       "id": "stralias.save_4_ura",
       "kind": "stralias",
-      "line_number": 544798,
+      "line_number": 544799,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10886,7 +10886,7 @@
     {
       "id": "stralias.save_5_op",
       "kind": "stralias",
-      "line_number": 544800,
+      "line_number": 544801,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10911,7 +10911,7 @@
     {
       "id": "stralias.save_5_01",
       "kind": "stralias",
-      "line_number": 544801,
+      "line_number": 544802,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10936,7 +10936,7 @@
     {
       "id": "stralias.save_5_02",
       "kind": "stralias",
-      "line_number": 544802,
+      "line_number": 544803,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10961,7 +10961,7 @@
     {
       "id": "stralias.save_5_03",
       "kind": "stralias",
-      "line_number": 544803,
+      "line_number": 544804,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -10986,7 +10986,7 @@
     {
       "id": "stralias.save_5_04",
       "kind": "stralias",
-      "line_number": 544804,
+      "line_number": 544805,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11011,7 +11011,7 @@
     {
       "id": "stralias.save_5_05",
       "kind": "stralias",
-      "line_number": 544805,
+      "line_number": 544806,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11036,7 +11036,7 @@
     {
       "id": "stralias.save_5_06",
       "kind": "stralias",
-      "line_number": 544806,
+      "line_number": 544807,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11048,7 +11048,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:30:Episodio 5. Fin de la Bruja Dorada.{n}4/10 (Sáb) 22:00 Aquellos Quienes la Alcanzan}`",
+      "text": "{p:30:Episodio 5. Fin de la Bruja Dorada.{n}4/10 (Sáb) 22:00 Aquellos que la Alcanzan}`",
       "inline_tags": [
         "{n}"
       ],
@@ -11061,7 +11061,7 @@
     {
       "id": "stralias.save_5_07",
       "kind": "stralias",
-      "line_number": 544807,
+      "line_number": 544808,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11086,7 +11086,7 @@
     {
       "id": "stralias.save_5_08",
       "kind": "stralias",
-      "line_number": 544808,
+      "line_number": 544809,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11111,7 +11111,7 @@
     {
       "id": "stralias.save_5_09",
       "kind": "stralias",
-      "line_number": 544809,
+      "line_number": 544810,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11136,7 +11136,7 @@
     {
       "id": "stralias.save_5_10",
       "kind": "stralias",
-      "line_number": 544810,
+      "line_number": 544811,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11161,7 +11161,7 @@
     {
       "id": "stralias.save_5_11",
       "kind": "stralias",
-      "line_number": 544811,
+      "line_number": 544812,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11186,7 +11186,7 @@
     {
       "id": "stralias.save_5_12",
       "kind": "stralias",
-      "line_number": 544812,
+      "line_number": 544813,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11211,7 +11211,7 @@
     {
       "id": "stralias.save_5_13",
       "kind": "stralias",
-      "line_number": 544813,
+      "line_number": 544814,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11236,7 +11236,7 @@
     {
       "id": "stralias.save_5_14",
       "kind": "stralias",
-      "line_number": 544814,
+      "line_number": 544815,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11261,7 +11261,7 @@
     {
       "id": "stralias.save_5_15",
       "kind": "stralias",
-      "line_number": 544815,
+      "line_number": 544816,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11286,7 +11286,7 @@
     {
       "id": "stralias.save_5_tea",
       "kind": "stralias",
-      "line_number": 544816,
+      "line_number": 544817,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11311,7 +11311,7 @@
     {
       "id": "stralias.save_5_ura",
       "kind": "stralias",
-      "line_number": 544817,
+      "line_number": 544818,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11336,7 +11336,7 @@
     {
       "id": "stralias.save_6_op",
       "kind": "stralias",
-      "line_number": 544819,
+      "line_number": 544820,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11361,7 +11361,7 @@
     {
       "id": "stralias.save_6_01",
       "kind": "stralias",
-      "line_number": 544820,
+      "line_number": 544821,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11386,7 +11386,7 @@
     {
       "id": "stralias.save_6_02",
       "kind": "stralias",
-      "line_number": 544821,
+      "line_number": 544822,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11411,7 +11411,7 @@
     {
       "id": "stralias.save_6_03",
       "kind": "stralias",
-      "line_number": 544822,
+      "line_number": 544823,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11436,7 +11436,7 @@
     {
       "id": "stralias.save_6_04",
       "kind": "stralias",
-      "line_number": 544823,
+      "line_number": 544824,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11461,7 +11461,7 @@
     {
       "id": "stralias.save_6_05",
       "kind": "stralias",
-      "line_number": 544824,
+      "line_number": 544825,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11486,7 +11486,7 @@
     {
       "id": "stralias.save_6_06",
       "kind": "stralias",
-      "line_number": 544825,
+      "line_number": 544826,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11511,7 +11511,7 @@
     {
       "id": "stralias.save_6_07",
       "kind": "stralias",
-      "line_number": 544826,
+      "line_number": 544827,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11536,7 +11536,7 @@
     {
       "id": "stralias.save_6_08",
       "kind": "stralias",
-      "line_number": 544827,
+      "line_number": 544828,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11561,7 +11561,7 @@
     {
       "id": "stralias.save_6_09",
       "kind": "stralias",
-      "line_number": 544828,
+      "line_number": 544829,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11586,7 +11586,7 @@
     {
       "id": "stralias.save_6_10",
       "kind": "stralias",
-      "line_number": 544829,
+      "line_number": 544830,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11611,7 +11611,7 @@
     {
       "id": "stralias.save_6_11",
       "kind": "stralias",
-      "line_number": 544830,
+      "line_number": 544831,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11636,7 +11636,7 @@
     {
       "id": "stralias.save_6_12",
       "kind": "stralias",
-      "line_number": 544831,
+      "line_number": 544832,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11661,7 +11661,7 @@
     {
       "id": "stralias.save_6_13",
       "kind": "stralias",
-      "line_number": 544832,
+      "line_number": 544833,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11686,7 +11686,7 @@
     {
       "id": "stralias.save_6_14",
       "kind": "stralias",
-      "line_number": 544833,
+      "line_number": 544834,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11711,7 +11711,7 @@
     {
       "id": "stralias.save_6_15",
       "kind": "stralias",
-      "line_number": 544834,
+      "line_number": 544835,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11736,7 +11736,7 @@
     {
       "id": "stralias.save_6_16",
       "kind": "stralias",
-      "line_number": 544835,
+      "line_number": 544836,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11761,7 +11761,7 @@
     {
       "id": "stralias.save_6_17",
       "kind": "stralias",
-      "line_number": 544836,
+      "line_number": 544837,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11786,7 +11786,7 @@
     {
       "id": "stralias.save_6_18",
       "kind": "stralias",
-      "line_number": 544837,
+      "line_number": 544838,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11811,7 +11811,7 @@
     {
       "id": "stralias.save_6_tea",
       "kind": "stralias",
-      "line_number": 544838,
+      "line_number": 544839,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11836,7 +11836,7 @@
     {
       "id": "stralias.save_6_ura",
       "kind": "stralias",
-      "line_number": 544839,
+      "line_number": 544840,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11861,7 +11861,7 @@
     {
       "id": "stralias.save_7_op",
       "kind": "stralias",
-      "line_number": 544841,
+      "line_number": 544842,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11886,7 +11886,7 @@
     {
       "id": "stralias.save_7_01",
       "kind": "stralias",
-      "line_number": 544842,
+      "line_number": 544843,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11911,7 +11911,7 @@
     {
       "id": "stralias.save_7_02",
       "kind": "stralias",
-      "line_number": 544843,
+      "line_number": 544844,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11936,7 +11936,7 @@
     {
       "id": "stralias.save_7_03",
       "kind": "stralias",
-      "line_number": 544844,
+      "line_number": 544845,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11961,7 +11961,7 @@
     {
       "id": "stralias.save_7_04",
       "kind": "stralias",
-      "line_number": 544845,
+      "line_number": 544846,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -11986,7 +11986,7 @@
     {
       "id": "stralias.save_7_05",
       "kind": "stralias",
-      "line_number": 544846,
+      "line_number": 544847,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12011,7 +12011,7 @@
     {
       "id": "stralias.save_7_06",
       "kind": "stralias",
-      "line_number": 544847,
+      "line_number": 544848,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12036,7 +12036,7 @@
     {
       "id": "stralias.save_7_07",
       "kind": "stralias",
-      "line_number": 544848,
+      "line_number": 544849,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12061,7 +12061,7 @@
     {
       "id": "stralias.save_7_08",
       "kind": "stralias",
-      "line_number": 544849,
+      "line_number": 544850,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12073,7 +12073,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:30:Episodio 7. Réquiem de la Bruja Dorada.{n}Aquí Está El Culpable}`",
+      "text": "{p:30:Episodio 7. Réquiem de la Bruja Dorada.{n}Aquí Está el Culpable}`",
       "inline_tags": [
         "{n}"
       ],
@@ -12086,7 +12086,7 @@
     {
       "id": "stralias.save_7_09",
       "kind": "stralias",
-      "line_number": 544850,
+      "line_number": 544851,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12111,7 +12111,7 @@
     {
       "id": "stralias.save_7_10",
       "kind": "stralias",
-      "line_number": 544851,
+      "line_number": 544852,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12136,7 +12136,7 @@
     {
       "id": "stralias.save_7_11",
       "kind": "stralias",
-      "line_number": 544852,
+      "line_number": 544853,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12161,7 +12161,7 @@
     {
       "id": "stralias.save_7_12",
       "kind": "stralias",
-      "line_number": 544853,
+      "line_number": 544854,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12186,7 +12186,7 @@
     {
       "id": "stralias.save_7_13",
       "kind": "stralias",
-      "line_number": 544854,
+      "line_number": 544855,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12211,7 +12211,7 @@
     {
       "id": "stralias.save_7_14",
       "kind": "stralias",
-      "line_number": 544855,
+      "line_number": 544856,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12236,7 +12236,7 @@
     {
       "id": "stralias.save_7_15",
       "kind": "stralias",
-      "line_number": 544856,
+      "line_number": 544857,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12261,7 +12261,7 @@
     {
       "id": "stralias.save_7_16",
       "kind": "stralias",
-      "line_number": 544857,
+      "line_number": 544858,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12286,7 +12286,7 @@
     {
       "id": "stralias.save_7_17",
       "kind": "stralias",
-      "line_number": 544858,
+      "line_number": 544859,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12311,7 +12311,7 @@
     {
       "id": "stralias.save_7_18",
       "kind": "stralias",
-      "line_number": 544859,
+      "line_number": 544860,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12336,7 +12336,7 @@
     {
       "id": "stralias.save_7_tea",
       "kind": "stralias",
-      "line_number": 544860,
+      "line_number": 544861,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12361,7 +12361,7 @@
     {
       "id": "stralias.save_7_ura",
       "kind": "stralias",
-      "line_number": 544861,
+      "line_number": 544862,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12386,7 +12386,7 @@
     {
       "id": "stralias.save_8_op",
       "kind": "stralias",
-      "line_number": 544863,
+      "line_number": 544864,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12411,7 +12411,7 @@
     {
       "id": "stralias.save_8_01",
       "kind": "stralias",
-      "line_number": 544864,
+      "line_number": 544865,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12436,7 +12436,7 @@
     {
       "id": "stralias.save_8_02",
       "kind": "stralias",
-      "line_number": 544865,
+      "line_number": 544866,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12461,7 +12461,7 @@
     {
       "id": "stralias.save_8_03",
       "kind": "stralias",
-      "line_number": 544866,
+      "line_number": 544867,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12486,7 +12486,7 @@
     {
       "id": "stralias.save_8_04",
       "kind": "stralias",
-      "line_number": 544867,
+      "line_number": 544868,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12511,7 +12511,7 @@
     {
       "id": "stralias.save_8_05",
       "kind": "stralias",
-      "line_number": 544868,
+      "line_number": 544869,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12536,7 +12536,7 @@
     {
       "id": "stralias.save_8_06",
       "kind": "stralias",
-      "line_number": 544869,
+      "line_number": 544870,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12561,7 +12561,7 @@
     {
       "id": "stralias.save_8_07",
       "kind": "stralias",
-      "line_number": 544870,
+      "line_number": 544871,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12586,7 +12586,7 @@
     {
       "id": "stralias.save_8_08",
       "kind": "stralias",
-      "line_number": 544871,
+      "line_number": 544872,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12611,7 +12611,7 @@
     {
       "id": "stralias.save_8_09",
       "kind": "stralias",
-      "line_number": 544872,
+      "line_number": 544873,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12636,7 +12636,7 @@
     {
       "id": "stralias.save_8_10",
       "kind": "stralias",
-      "line_number": 544873,
+      "line_number": 544874,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12661,7 +12661,7 @@
     {
       "id": "stralias.save_8_11",
       "kind": "stralias",
-      "line_number": 544874,
+      "line_number": 544875,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12686,7 +12686,7 @@
     {
       "id": "stralias.save_8_12",
       "kind": "stralias",
-      "line_number": 544875,
+      "line_number": 544876,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12711,7 +12711,7 @@
     {
       "id": "stralias.save_8_13",
       "kind": "stralias",
-      "line_number": 544876,
+      "line_number": 544877,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12736,7 +12736,7 @@
     {
       "id": "stralias.save_8_14",
       "kind": "stralias",
-      "line_number": 544877,
+      "line_number": 544878,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12761,7 +12761,7 @@
     {
       "id": "stralias.save_8_15",
       "kind": "stralias",
-      "line_number": 544878,
+      "line_number": 544879,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12786,7 +12786,7 @@
     {
       "id": "stralias.save_8_16",
       "kind": "stralias",
-      "line_number": 544879,
+      "line_number": 544880,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12811,7 +12811,7 @@
     {
       "id": "stralias.save_8_tea",
       "kind": "stralias",
-      "line_number": 544880,
+      "line_number": 544881,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12836,7 +12836,7 @@
     {
       "id": "stralias.save_8_ura",
       "kind": "stralias",
-      "line_number": 544881,
+      "line_number": 544882,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12861,7 +12861,7 @@
     {
       "id": "stralias.sess_real_world",
       "kind": "stralias",
-      "line_number": 544889,
+      "line_number": 544890,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12884,7 +12884,7 @@
     {
       "id": "stralias.sess_total_clicks",
       "kind": "stralias",
-      "line_number": 544890,
+      "line_number": 544891,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12907,7 +12907,7 @@
     {
       "id": "stralias.sess_total_time",
       "kind": "stralias",
-      "line_number": 544891,
+      "line_number": 544892,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12930,7 +12930,7 @@
     {
       "id": "stralias.sess_current_track",
       "kind": "stralias",
-      "line_number": 544892,
+      "line_number": 544893,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12953,7 +12953,7 @@
     {
       "id": "stralias.set_restarted_apply",
       "kind": "stralias",
-      "line_number": 545391,
+      "line_number": 545390,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -12979,7 +12979,7 @@
     {
       "id": "stralias.set_on",
       "kind": "stralias",
-      "line_number": 545392,
+      "line_number": 545391,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13004,7 +13004,7 @@
     {
       "id": "stralias.set_on2",
       "kind": "stralias",
-      "line_number": 545393,
+      "line_number": 545392,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13029,7 +13029,7 @@
     {
       "id": "stralias.set_off",
       "kind": "stralias",
-      "line_number": 545394,
+      "line_number": 545393,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13054,7 +13054,7 @@
     {
       "id": "stralias.set_off2",
       "kind": "stralias",
-      "line_number": 545395,
+      "line_number": 545394,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13079,7 +13079,7 @@
     {
       "id": "stralias.set_game_language",
       "kind": "stralias",
-      "line_number": 545397,
+      "line_number": 545396,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13104,7 +13104,7 @@
     {
       "id": "stralias.set_game_language_ru",
       "kind": "stralias",
-      "line_number": 545398,
+      "line_number": 545397,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13129,7 +13129,7 @@
     {
       "id": "stralias.set_game_language_ru_on",
       "kind": "stralias",
-      "line_number": 545399,
+      "line_number": 545398,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13154,7 +13154,7 @@
     {
       "id": "stralias.set_game_language_en",
       "kind": "stralias",
-      "line_number": 545400,
+      "line_number": 545399,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13179,7 +13179,7 @@
     {
       "id": "stralias.set_game_language_en_on",
       "kind": "stralias",
-      "line_number": 545401,
+      "line_number": 545400,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13204,7 +13204,7 @@
     {
       "id": "stralias.set_game_language_es",
       "kind": "stralias",
-      "line_number": 545402,
+      "line_number": 545401,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13229,7 +13229,7 @@
     {
       "id": "stralias.set_game_language_es_on",
       "kind": "stralias",
-      "line_number": 545403,
+      "line_number": 545402,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13254,7 +13254,7 @@
     {
       "id": "stralias.set_bgm_title_language",
       "kind": "stralias",
-      "line_number": 545404,
+      "line_number": 545403,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13279,7 +13279,7 @@
     {
       "id": "stralias.set_bgm_title_language_en",
       "kind": "stralias",
-      "line_number": 545405,
+      "line_number": 545404,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13306,7 +13306,7 @@
     {
       "id": "stralias.set_bgm_title_language_tl",
       "kind": "stralias",
-      "line_number": 545406,
+      "line_number": 545405,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13333,7 +13333,7 @@
     {
       "id": "stralias.set_bgm_title_language_jp",
       "kind": "stralias",
-      "line_number": 545407,
+      "line_number": 545406,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13360,7 +13360,7 @@
     {
       "id": "stralias.set_bgm_title_language_es",
       "kind": "stralias",
-      "line_number": 545408,
+      "line_number": 545407,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13387,7 +13387,7 @@
     {
       "id": "stralias.set_bgm_title_language_rom",
       "kind": "stralias",
-      "line_number": 545409,
+      "line_number": 545408,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13414,7 +13414,7 @@
     {
       "id": "stralias.set_window_size",
       "kind": "stralias",
-      "line_number": 545410,
+      "line_number": 545409,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13439,7 +13439,7 @@
     {
       "id": "stralias.set_window_size_custom",
       "kind": "stralias",
-      "line_number": 545411,
+      "line_number": 545410,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13466,7 +13466,7 @@
     {
       "id": "stralias.set_display_mode",
       "kind": "stralias",
-      "line_number": 545412,
+      "line_number": 545411,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13491,7 +13491,7 @@
     {
       "id": "stralias.set_display_mode_win",
       "kind": "stralias",
-      "line_number": 545413,
+      "line_number": 545412,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13516,7 +13516,7 @@
     {
       "id": "stralias.set_display_mode_win_on",
       "kind": "stralias",
-      "line_number": 545414,
+      "line_number": 545413,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13541,7 +13541,7 @@
     {
       "id": "stralias.set_display_mode_full",
       "kind": "stralias",
-      "line_number": 545415,
+      "line_number": 545414,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13566,7 +13566,7 @@
     {
       "id": "stralias.set_display_mode_full_on",
       "kind": "stralias",
-      "line_number": 545416,
+      "line_number": 545415,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13591,7 +13591,7 @@
     {
       "id": "stralias.set_display_mode_auto",
       "kind": "stralias",
-      "line_number": 545417,
+      "line_number": 545416,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13616,7 +13616,7 @@
     {
       "id": "stralias.set_display_mode_auto_on",
       "kind": "stralias",
-      "line_number": 545418,
+      "line_number": 545417,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13641,7 +13641,7 @@
     {
       "id": "stralias.set_video_resolution",
       "kind": "stralias",
-      "line_number": 545419,
+      "line_number": 545418,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13666,7 +13666,7 @@
     {
       "id": "stralias.set_interface",
       "kind": "stralias",
-      "line_number": 545420,
+      "line_number": 545419,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13691,7 +13691,7 @@
     {
       "id": "stralias.set_interface_kb_mouse",
       "kind": "stralias",
-      "line_number": 545421,
+      "line_number": 545420,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13716,7 +13716,7 @@
     {
       "id": "stralias.set_interface_kb_mouse_on",
       "kind": "stralias",
-      "line_number": 545422,
+      "line_number": 545421,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13741,7 +13741,7 @@
     {
       "id": "stralias.set_interface_dualshock",
       "kind": "stralias",
-      "line_number": 545423,
+      "line_number": 545422,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13766,7 +13766,7 @@
     {
       "id": "stralias.set_interface_dualshock_on",
       "kind": "stralias",
-      "line_number": 545424,
+      "line_number": 545423,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13791,7 +13791,7 @@
     {
       "id": "stralias.set_object_caching",
       "kind": "stralias",
-      "line_number": 545425,
+      "line_number": 545424,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13816,7 +13816,7 @@
     {
       "id": "stralias.set_render",
       "kind": "stralias",
-      "line_number": 545426,
+      "line_number": 545425,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13841,7 +13841,7 @@
     {
       "id": "stralias.set_render_1",
       "kind": "stralias",
-      "line_number": 545427,
+      "line_number": 545426,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13868,7 +13868,7 @@
     {
       "id": "stralias.set_render_2",
       "kind": "stralias",
-      "line_number": 545428,
+      "line_number": 545427,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13895,7 +13895,7 @@
     {
       "id": "stralias.set_render_3",
       "kind": "stralias",
-      "line_number": 545429,
+      "line_number": 545428,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13922,7 +13922,7 @@
     {
       "id": "stralias.set_render_4",
       "kind": "stralias",
-      "line_number": 545430,
+      "line_number": 545429,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13949,7 +13949,7 @@
     {
       "id": "stralias.set_render_5",
       "kind": "stralias",
-      "line_number": 545431,
+      "line_number": 545430,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -13976,7 +13976,7 @@
     {
       "id": "stralias.set_render_6",
       "kind": "stralias",
-      "line_number": 545432,
+      "line_number": 545431,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14003,7 +14003,7 @@
     {
       "id": "stralias.set_bgm_volume",
       "kind": "stralias",
-      "line_number": 545434,
+      "line_number": 545433,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14028,7 +14028,7 @@
     {
       "id": "stralias.set_effect_volume",
       "kind": "stralias",
-      "line_number": 545435,
+      "line_number": 545434,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14053,7 +14053,7 @@
     {
       "id": "stralias.set_voice_volume",
       "kind": "stralias",
-      "line_number": 545436,
+      "line_number": 545435,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14078,7 +14078,7 @@
     {
       "id": "stralias.set_rumble_strength",
       "kind": "stralias",
-      "line_number": 545438,
+      "line_number": 545437,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14103,7 +14103,7 @@
     {
       "id": "stralias.set_text_speed",
       "kind": "stralias",
-      "line_number": 545439,
+      "line_number": 545438,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14128,7 +14128,7 @@
     {
       "id": "stralias.set_automode_speed",
       "kind": "stralias",
-      "line_number": 545440,
+      "line_number": 545439,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14153,7 +14153,7 @@
     {
       "id": "stralias.set_textbox_window",
       "kind": "stralias",
-      "line_number": 545441,
+      "line_number": 545440,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14178,7 +14178,7 @@
     {
       "id": "stralias.set_alchemist_wording_edits",
       "kind": "stralias",
-      "line_number": 545442,
+      "line_number": 545441,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14203,7 +14203,7 @@
     {
       "id": "stralias.set_lip_synchronization",
       "kind": "stralias",
-      "line_number": 545443,
+      "line_number": 545442,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14228,7 +14228,7 @@
     {
       "id": "stralias.set_bgm_chapter_display",
       "kind": "stralias",
-      "line_number": 545444,
+      "line_number": 545443,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14253,7 +14253,7 @@
     {
       "id": "stralias.set_song_subtitles",
       "kind": "stralias",
-      "line_number": 545445,
+      "line_number": 545444,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14278,7 +14278,7 @@
     {
       "id": "stralias.set_song_subtitles_no",
       "kind": "stralias",
-      "line_number": 545446,
+      "line_number": 545445,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14305,7 +14305,7 @@
     {
       "id": "stralias.set_song_subtitles_trans",
       "kind": "stralias",
-      "line_number": 545447,
+      "line_number": 545446,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14332,7 +14332,7 @@
     {
       "id": "stralias.set_song_subtitles_rom",
       "kind": "stralias",
-      "line_number": 545448,
+      "line_number": 545447,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14359,7 +14359,7 @@
     {
       "id": "stralias.set_song_subtitles_both",
       "kind": "stralias",
-      "line_number": 545449,
+      "line_number": 545448,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14386,7 +14386,7 @@
     {
       "id": "stralias.set_back",
       "kind": "stralias",
-      "line_number": 545450,
+      "line_number": 545449,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14411,7 +14411,7 @@
     {
       "id": "stralias.set_back_s",
       "kind": "stralias",
-      "line_number": 545451,
+      "line_number": 545450,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14436,7 +14436,7 @@
     {
       "id": "stralias.set_next",
       "kind": "stralias",
-      "line_number": 545452,
+      "line_number": 545451,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14461,7 +14461,7 @@
     {
       "id": "stralias.set_next_s",
       "kind": "stralias",
-      "line_number": 545453,
+      "line_number": 545452,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14486,7 +14486,7 @@
     {
       "id": "stralias.set_exit",
       "kind": "stralias",
-      "line_number": 545454,
+      "line_number": 545453,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14511,7 +14511,7 @@
     {
       "id": "stralias.log_prev",
       "kind": "stralias",
-      "line_number": 545455,
+      "line_number": 545454,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14536,7 +14536,7 @@
     {
       "id": "stralias.log_next",
       "kind": "stralias",
-      "line_number": 545456,
+      "line_number": 545455,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14561,7 +14561,7 @@
     {
       "id": "stralias.log_hint_text",
       "kind": "stralias",
-      "line_number": 545457,
+      "line_number": 545456,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14573,7 +14573,7 @@
       "sprite_prefix": ":s;#FFFFFF`",
       "markers": [],
       "segments": [],
-      "text": "{p:11:Para escuchar la voz de una línea, toque con un dedo en la pantalla, haga clic izquierdo, o presione Enter.{n}Para saltar a una línea en medio del juego, toque con tres dedos en la pantalla, haga clic central, o presione Z.{n}Para desplazarse rápidamente por las líneas, use AV PÁG/RE PÁG.}`",
+      "text": "{p:11:Para escuchar la voz de una línea, toque con un dedo en la pantalla, haga clic izquierdo o presione Enter.{n}Para saltar a una línea en medio del juego, toque con tres dedos en la pantalla, haga clic central o presione Z.{n}Para desplazarse rápidamente por las líneas, use AV PÁG/RE PÁG.}`",
       "inline_tags": [
         "{n}",
         "{n}"
@@ -14587,7 +14587,7 @@
     {
       "id": "stralias.reset_hint_text",
       "kind": "stralias",
-      "line_number": 545459,
+      "line_number": 545458,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14612,7 +14612,7 @@
     {
       "id": "stralias.jump_hint_text",
       "kind": "stralias",
-      "line_number": 545460,
+      "line_number": 545459,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14637,7 +14637,7 @@
     {
       "id": "stralias.action_yes",
       "kind": "stralias",
-      "line_number": 545461,
+      "line_number": 545460,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14662,7 +14662,7 @@
     {
       "id": "stralias.action_no",
       "kind": "stralias",
-      "line_number": 545462,
+      "line_number": 545461,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14687,7 +14687,7 @@
     {
       "id": "stralias.save_btn",
       "kind": "stralias",
-      "line_number": 545464,
+      "line_number": 545463,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14712,7 +14712,7 @@
     {
       "id": "stralias.save_btn_b",
       "kind": "stralias",
-      "line_number": 545465,
+      "line_number": 545464,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14737,7 +14737,7 @@
     {
       "id": "stralias.load_btn",
       "kind": "stralias",
-      "line_number": 545466,
+      "line_number": 545465,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14762,7 +14762,7 @@
     {
       "id": "stralias.load_btn_b",
       "kind": "stralias",
-      "line_number": 545467,
+      "line_number": 545466,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14787,7 +14787,7 @@
     {
       "id": "stralias.set_ctrl",
       "kind": "stralias",
-      "line_number": 545468,
+      "line_number": 545467,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14812,7 +14812,7 @@
     {
       "id": "stralias.set_reset",
       "kind": "stralias",
-      "line_number": 545469,
+      "line_number": 545468,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14837,7 +14837,7 @@
     {
       "id": "stralias.end_all00_subs",
       "kind": "stralias",
-      "line_number": 545931,
+      "line_number": 545930,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14860,7 +14860,7 @@
     {
       "id": "stralias.clock_scenario_1_op",
       "kind": "stralias",
-      "line_number": 545937,
+      "line_number": 545936,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14883,7 +14883,7 @@
     {
       "id": "stralias.clock_scenario_1_1",
       "kind": "stralias",
-      "line_number": 545938,
+      "line_number": 545937,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14906,7 +14906,7 @@
     {
       "id": "stralias.clock_scenario_1_2",
       "kind": "stralias",
-      "line_number": 545939,
+      "line_number": 545938,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14929,7 +14929,7 @@
     {
       "id": "stralias.clock_scenario_1_3",
       "kind": "stralias",
-      "line_number": 545940,
+      "line_number": 545939,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14952,7 +14952,7 @@
     {
       "id": "stralias.clock_scenario_1_4",
       "kind": "stralias",
-      "line_number": 545941,
+      "line_number": 545940,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14975,7 +14975,7 @@
     {
       "id": "stralias.clock_scenario_1_5",
       "kind": "stralias",
-      "line_number": 545942,
+      "line_number": 545941,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -14998,7 +14998,7 @@
     {
       "id": "stralias.clock_scenario_1_6",
       "kind": "stralias",
-      "line_number": 545943,
+      "line_number": 545942,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15021,7 +15021,7 @@
     {
       "id": "stralias.clock_scenario_1_7",
       "kind": "stralias",
-      "line_number": 545944,
+      "line_number": 545943,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15044,7 +15044,7 @@
     {
       "id": "stralias.clock_scenario_1_8",
       "kind": "stralias",
-      "line_number": 545945,
+      "line_number": 545944,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15067,7 +15067,7 @@
     {
       "id": "stralias.clock_scenario_1_9",
       "kind": "stralias",
-      "line_number": 545946,
+      "line_number": 545945,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15090,7 +15090,7 @@
     {
       "id": "stralias.clock_scenario_1_10",
       "kind": "stralias",
-      "line_number": 545947,
+      "line_number": 545946,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15113,7 +15113,7 @@
     {
       "id": "stralias.clock_scenario_1_11",
       "kind": "stralias",
-      "line_number": 545948,
+      "line_number": 545947,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15136,7 +15136,7 @@
     {
       "id": "stralias.clock_scenario_1_12",
       "kind": "stralias",
-      "line_number": 545949,
+      "line_number": 545948,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15159,7 +15159,7 @@
     {
       "id": "stralias.clock_scenario_1_13",
       "kind": "stralias",
-      "line_number": 545950,
+      "line_number": 545949,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15182,7 +15182,7 @@
     {
       "id": "stralias.clock_scenario_1_14",
       "kind": "stralias",
-      "line_number": 545951,
+      "line_number": 545950,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15205,7 +15205,7 @@
     {
       "id": "stralias.clock_scenario_1_15",
       "kind": "stralias",
-      "line_number": 545952,
+      "line_number": 545951,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15228,7 +15228,7 @@
     {
       "id": "stralias.clock_scenario_1_16",
       "kind": "stralias",
-      "line_number": 545953,
+      "line_number": 545952,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15251,7 +15251,7 @@
     {
       "id": "stralias.clock_scenario_1_17",
       "kind": "stralias",
-      "line_number": 545954,
+      "line_number": 545953,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15274,7 +15274,7 @@
     {
       "id": "stralias.clock_scenario_2_op",
       "kind": "stralias",
-      "line_number": 545956,
+      "line_number": 545955,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15297,7 +15297,7 @@
     {
       "id": "stralias.clock_scenario_2_1",
       "kind": "stralias",
-      "line_number": 545957,
+      "line_number": 545956,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15320,7 +15320,7 @@
     {
       "id": "stralias.clock_scenario_2_2",
       "kind": "stralias",
-      "line_number": 545958,
+      "line_number": 545957,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15343,7 +15343,7 @@
     {
       "id": "stralias.clock_scenario_2_3",
       "kind": "stralias",
-      "line_number": 545959,
+      "line_number": 545958,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15366,7 +15366,7 @@
     {
       "id": "stralias.clock_scenario_2_4",
       "kind": "stralias",
-      "line_number": 545960,
+      "line_number": 545959,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15389,7 +15389,7 @@
     {
       "id": "stralias.clock_scenario_2_5",
       "kind": "stralias",
-      "line_number": 545961,
+      "line_number": 545960,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15412,7 +15412,7 @@
     {
       "id": "stralias.clock_scenario_2_6",
       "kind": "stralias",
-      "line_number": 545962,
+      "line_number": 545961,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15435,7 +15435,7 @@
     {
       "id": "stralias.clock_scenario_2_7",
       "kind": "stralias",
-      "line_number": 545963,
+      "line_number": 545962,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15458,7 +15458,7 @@
     {
       "id": "stralias.clock_scenario_2_8",
       "kind": "stralias",
-      "line_number": 545964,
+      "line_number": 545963,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15481,7 +15481,7 @@
     {
       "id": "stralias.clock_scenario_2_9",
       "kind": "stralias",
-      "line_number": 545965,
+      "line_number": 545964,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15504,7 +15504,7 @@
     {
       "id": "stralias.clock_scenario_2_10",
       "kind": "stralias",
-      "line_number": 545966,
+      "line_number": 545965,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15527,7 +15527,7 @@
     {
       "id": "stralias.clock_scenario_2_11",
       "kind": "stralias",
-      "line_number": 545967,
+      "line_number": 545966,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15550,7 +15550,7 @@
     {
       "id": "stralias.clock_scenario_2_12",
       "kind": "stralias",
-      "line_number": 545968,
+      "line_number": 545967,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15573,7 +15573,7 @@
     {
       "id": "stralias.clock_scenario_2_13",
       "kind": "stralias",
-      "line_number": 545969,
+      "line_number": 545968,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15596,7 +15596,7 @@
     {
       "id": "stralias.clock_scenario_2_14",
       "kind": "stralias",
-      "line_number": 545970,
+      "line_number": 545969,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15619,7 +15619,7 @@
     {
       "id": "stralias.clock_scenario_2_15",
       "kind": "stralias",
-      "line_number": 545971,
+      "line_number": 545970,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15642,7 +15642,7 @@
     {
       "id": "stralias.clock_scenario_2_16",
       "kind": "stralias",
-      "line_number": 545972,
+      "line_number": 545971,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15665,7 +15665,7 @@
     {
       "id": "stralias.clock_scenario_2_17",
       "kind": "stralias",
-      "line_number": 545973,
+      "line_number": 545972,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15688,7 +15688,7 @@
     {
       "id": "stralias.clock_scenario_2_18",
       "kind": "stralias",
-      "line_number": 545974,
+      "line_number": 545973,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15711,7 +15711,7 @@
     {
       "id": "stralias.clock_scenario_3_op",
       "kind": "stralias",
-      "line_number": 545976,
+      "line_number": 545975,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15734,7 +15734,7 @@
     {
       "id": "stralias.clock_scenario_3_1",
       "kind": "stralias",
-      "line_number": 545977,
+      "line_number": 545976,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15757,7 +15757,7 @@
     {
       "id": "stralias.clock_scenario_3_2",
       "kind": "stralias",
-      "line_number": 545978,
+      "line_number": 545977,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15780,7 +15780,7 @@
     {
       "id": "stralias.clock_scenario_3_3",
       "kind": "stralias",
-      "line_number": 545979,
+      "line_number": 545978,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15803,7 +15803,7 @@
     {
       "id": "stralias.clock_scenario_3_4",
       "kind": "stralias",
-      "line_number": 545980,
+      "line_number": 545979,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15826,7 +15826,7 @@
     {
       "id": "stralias.clock_scenario_3_5",
       "kind": "stralias",
-      "line_number": 545981,
+      "line_number": 545980,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15849,7 +15849,7 @@
     {
       "id": "stralias.clock_scenario_3_6",
       "kind": "stralias",
-      "line_number": 545982,
+      "line_number": 545981,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15872,7 +15872,7 @@
     {
       "id": "stralias.clock_scenario_3_7",
       "kind": "stralias",
-      "line_number": 545983,
+      "line_number": 545982,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15895,7 +15895,7 @@
     {
       "id": "stralias.clock_scenario_3_8",
       "kind": "stralias",
-      "line_number": 545984,
+      "line_number": 545983,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15918,7 +15918,7 @@
     {
       "id": "stralias.clock_scenario_3_9",
       "kind": "stralias",
-      "line_number": 545985,
+      "line_number": 545984,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15941,7 +15941,7 @@
     {
       "id": "stralias.clock_scenario_3_10",
       "kind": "stralias",
-      "line_number": 545986,
+      "line_number": 545985,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15964,7 +15964,7 @@
     {
       "id": "stralias.clock_scenario_3_11",
       "kind": "stralias",
-      "line_number": 545987,
+      "line_number": 545986,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -15987,7 +15987,7 @@
     {
       "id": "stralias.clock_scenario_3_12",
       "kind": "stralias",
-      "line_number": 545988,
+      "line_number": 545987,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16010,7 +16010,7 @@
     {
       "id": "stralias.clock_scenario_3_13",
       "kind": "stralias",
-      "line_number": 545989,
+      "line_number": 545988,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16033,7 +16033,7 @@
     {
       "id": "stralias.clock_scenario_3_14",
       "kind": "stralias",
-      "line_number": 545990,
+      "line_number": 545989,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16056,7 +16056,7 @@
     {
       "id": "stralias.clock_scenario_3_15",
       "kind": "stralias",
-      "line_number": 545991,
+      "line_number": 545990,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16079,7 +16079,7 @@
     {
       "id": "stralias.clock_scenario_3_16",
       "kind": "stralias",
-      "line_number": 545992,
+      "line_number": 545991,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16102,7 +16102,7 @@
     {
       "id": "stralias.clock_scenario_3_17",
       "kind": "stralias",
-      "line_number": 545993,
+      "line_number": 545992,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16125,7 +16125,7 @@
     {
       "id": "stralias.clock_scenario_3_18",
       "kind": "stralias",
-      "line_number": 545994,
+      "line_number": 545993,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16148,7 +16148,7 @@
     {
       "id": "stralias.clock_scenario_4_op",
       "kind": "stralias",
-      "line_number": 545996,
+      "line_number": 545995,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16171,7 +16171,7 @@
     {
       "id": "stralias.clock_scenario_4_1",
       "kind": "stralias",
-      "line_number": 545997,
+      "line_number": 545996,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16194,7 +16194,7 @@
     {
       "id": "stralias.clock_scenario_4_2",
       "kind": "stralias",
-      "line_number": 545998,
+      "line_number": 545997,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16217,7 +16217,7 @@
     {
       "id": "stralias.clock_scenario_4_3",
       "kind": "stralias",
-      "line_number": 545999,
+      "line_number": 545998,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16240,7 +16240,7 @@
     {
       "id": "stralias.clock_scenario_4_4",
       "kind": "stralias",
-      "line_number": 546000,
+      "line_number": 545999,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16263,7 +16263,7 @@
     {
       "id": "stralias.clock_scenario_4_5",
       "kind": "stralias",
-      "line_number": 546001,
+      "line_number": 546000,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16286,7 +16286,7 @@
     {
       "id": "stralias.clock_scenario_4_6",
       "kind": "stralias",
-      "line_number": 546002,
+      "line_number": 546001,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16309,7 +16309,7 @@
     {
       "id": "stralias.clock_scenario_4_7",
       "kind": "stralias",
-      "line_number": 546003,
+      "line_number": 546002,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16332,7 +16332,7 @@
     {
       "id": "stralias.clock_scenario_4_8",
       "kind": "stralias",
-      "line_number": 546004,
+      "line_number": 546003,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16355,7 +16355,7 @@
     {
       "id": "stralias.clock_scenario_4_9",
       "kind": "stralias",
-      "line_number": 546005,
+      "line_number": 546004,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16378,7 +16378,7 @@
     {
       "id": "stralias.clock_scenario_4_10",
       "kind": "stralias",
-      "line_number": 546006,
+      "line_number": 546005,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16401,7 +16401,7 @@
     {
       "id": "stralias.clock_scenario_4_11",
       "kind": "stralias",
-      "line_number": 546007,
+      "line_number": 546006,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16424,7 +16424,7 @@
     {
       "id": "stralias.clock_scenario_4_12",
       "kind": "stralias",
-      "line_number": 546008,
+      "line_number": 546007,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16447,7 +16447,7 @@
     {
       "id": "stralias.clock_scenario_4_13",
       "kind": "stralias",
-      "line_number": 546009,
+      "line_number": 546008,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16470,7 +16470,7 @@
     {
       "id": "stralias.clock_scenario_4_14",
       "kind": "stralias",
-      "line_number": 546010,
+      "line_number": 546009,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16493,7 +16493,7 @@
     {
       "id": "stralias.clock_scenario_4_15",
       "kind": "stralias",
-      "line_number": 546011,
+      "line_number": 546010,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16516,7 +16516,7 @@
     {
       "id": "stralias.clock_scenario_4_16",
       "kind": "stralias",
-      "line_number": 546012,
+      "line_number": 546011,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16539,7 +16539,7 @@
     {
       "id": "stralias.clock_scenario_4_17",
       "kind": "stralias",
-      "line_number": 546013,
+      "line_number": 546012,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16562,7 +16562,7 @@
     {
       "id": "stralias.clock_scenario_4_18",
       "kind": "stralias",
-      "line_number": 546014,
+      "line_number": 546013,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16585,7 +16585,7 @@
     {
       "id": "stralias.clock_scenario_4_19",
       "kind": "stralias",
-      "line_number": 546015,
+      "line_number": 546014,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16608,7 +16608,7 @@
     {
       "id": "stralias.clock_scenario_5_op",
       "kind": "stralias",
-      "line_number": 546017,
+      "line_number": 546016,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16631,7 +16631,7 @@
     {
       "id": "stralias.clock_scenario_5_1",
       "kind": "stralias",
-      "line_number": 546018,
+      "line_number": 546017,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16654,7 +16654,7 @@
     {
       "id": "stralias.clock_scenario_5_2",
       "kind": "stralias",
-      "line_number": 546019,
+      "line_number": 546018,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16677,7 +16677,7 @@
     {
       "id": "stralias.clock_scenario_5_3",
       "kind": "stralias",
-      "line_number": 546020,
+      "line_number": 546019,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16700,7 +16700,7 @@
     {
       "id": "stralias.clock_scenario_5_4",
       "kind": "stralias",
-      "line_number": 546021,
+      "line_number": 546020,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16723,7 +16723,7 @@
     {
       "id": "stralias.clock_scenario_5_5",
       "kind": "stralias",
-      "line_number": 546022,
+      "line_number": 546021,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16746,7 +16746,7 @@
     {
       "id": "stralias.clock_scenario_5_6",
       "kind": "stralias",
-      "line_number": 546023,
+      "line_number": 546022,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16769,7 +16769,7 @@
     {
       "id": "stralias.clock_scenario_5_7",
       "kind": "stralias",
-      "line_number": 546024,
+      "line_number": 546023,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16792,7 +16792,7 @@
     {
       "id": "stralias.clock_scenario_5_8",
       "kind": "stralias",
-      "line_number": 546025,
+      "line_number": 546024,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16815,7 +16815,7 @@
     {
       "id": "stralias.clock_scenario_5_9",
       "kind": "stralias",
-      "line_number": 546026,
+      "line_number": 546025,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16838,7 +16838,7 @@
     {
       "id": "stralias.clock_scenario_5_10",
       "kind": "stralias",
-      "line_number": 546027,
+      "line_number": 546026,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16861,7 +16861,7 @@
     {
       "id": "stralias.clock_scenario_5_11",
       "kind": "stralias",
-      "line_number": 546028,
+      "line_number": 546027,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16884,7 +16884,7 @@
     {
       "id": "stralias.clock_scenario_5_12",
       "kind": "stralias",
-      "line_number": 546029,
+      "line_number": 546028,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16907,7 +16907,7 @@
     {
       "id": "stralias.clock_scenario_5_13",
       "kind": "stralias",
-      "line_number": 546030,
+      "line_number": 546029,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16930,7 +16930,7 @@
     {
       "id": "stralias.clock_scenario_5_14",
       "kind": "stralias",
-      "line_number": 546031,
+      "line_number": 546030,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16953,7 +16953,7 @@
     {
       "id": "stralias.clock_scenario_5_15",
       "kind": "stralias",
-      "line_number": 546032,
+      "line_number": 546031,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16976,7 +16976,7 @@
     {
       "id": "stralias.clock_scenario_6_op",
       "kind": "stralias",
-      "line_number": 546034,
+      "line_number": 546033,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -16999,7 +16999,7 @@
     {
       "id": "stralias.clock_scenario_6_1",
       "kind": "stralias",
-      "line_number": 546035,
+      "line_number": 546034,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17022,7 +17022,7 @@
     {
       "id": "stralias.clock_scenario_6_2",
       "kind": "stralias",
-      "line_number": 546036,
+      "line_number": 546035,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17045,7 +17045,7 @@
     {
       "id": "stralias.clock_scenario_6_3",
       "kind": "stralias",
-      "line_number": 546037,
+      "line_number": 546036,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17068,7 +17068,7 @@
     {
       "id": "stralias.clock_scenario_6_4",
       "kind": "stralias",
-      "line_number": 546038,
+      "line_number": 546037,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17091,7 +17091,7 @@
     {
       "id": "stralias.clock_scenario_6_5",
       "kind": "stralias",
-      "line_number": 546039,
+      "line_number": 546038,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17114,7 +17114,7 @@
     {
       "id": "stralias.clock_scenario_6_6",
       "kind": "stralias",
-      "line_number": 546040,
+      "line_number": 546039,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17137,7 +17137,7 @@
     {
       "id": "stralias.clock_scenario_6_7",
       "kind": "stralias",
-      "line_number": 546041,
+      "line_number": 546040,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17160,7 +17160,7 @@
     {
       "id": "stralias.clock_scenario_6_8",
       "kind": "stralias",
-      "line_number": 546042,
+      "line_number": 546041,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17183,7 +17183,7 @@
     {
       "id": "stralias.clock_scenario_6_9",
       "kind": "stralias",
-      "line_number": 546043,
+      "line_number": 546042,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17206,7 +17206,7 @@
     {
       "id": "stralias.clock_scenario_6_10",
       "kind": "stralias",
-      "line_number": 546044,
+      "line_number": 546043,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17229,7 +17229,7 @@
     {
       "id": "stralias.clock_scenario_6_11",
       "kind": "stralias",
-      "line_number": 546045,
+      "line_number": 546044,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17252,7 +17252,7 @@
     {
       "id": "stralias.clock_scenario_6_12",
       "kind": "stralias",
-      "line_number": 546046,
+      "line_number": 546045,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17275,7 +17275,7 @@
     {
       "id": "stralias.clock_scenario_6_13",
       "kind": "stralias",
-      "line_number": 546047,
+      "line_number": 546046,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17298,7 +17298,7 @@
     {
       "id": "stralias.clock_scenario_6_14",
       "kind": "stralias",
-      "line_number": 546048,
+      "line_number": 546047,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17321,7 +17321,7 @@
     {
       "id": "stralias.clock_scenario_6_15",
       "kind": "stralias",
-      "line_number": 546049,
+      "line_number": 546048,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17344,7 +17344,7 @@
     {
       "id": "stralias.clock_scenario_6_16",
       "kind": "stralias",
-      "line_number": 546050,
+      "line_number": 546049,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17367,7 +17367,7 @@
     {
       "id": "stralias.clock_scenario_6_17",
       "kind": "stralias",
-      "line_number": 546051,
+      "line_number": 546050,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17390,7 +17390,7 @@
     {
       "id": "stralias.clock_scenario_6_18",
       "kind": "stralias",
-      "line_number": 546052,
+      "line_number": 546051,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17413,7 +17413,7 @@
     {
       "id": "stralias.clock_scenario_7_op",
       "kind": "stralias",
-      "line_number": 546054,
+      "line_number": 546053,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17436,7 +17436,7 @@
     {
       "id": "stralias.clock_scenario_7_1",
       "kind": "stralias",
-      "line_number": 546055,
+      "line_number": 546054,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17459,7 +17459,7 @@
     {
       "id": "stralias.clock_scenario_7_2",
       "kind": "stralias",
-      "line_number": 546056,
+      "line_number": 546055,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17482,7 +17482,7 @@
     {
       "id": "stralias.clock_scenario_7_3",
       "kind": "stralias",
-      "line_number": 546057,
+      "line_number": 546056,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17505,7 +17505,7 @@
     {
       "id": "stralias.clock_scenario_7_4",
       "kind": "stralias",
-      "line_number": 546058,
+      "line_number": 546057,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17528,7 +17528,7 @@
     {
       "id": "stralias.clock_scenario_7_5",
       "kind": "stralias",
-      "line_number": 546059,
+      "line_number": 546058,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17551,7 +17551,7 @@
     {
       "id": "stralias.clock_scenario_7_6",
       "kind": "stralias",
-      "line_number": 546060,
+      "line_number": 546059,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17574,7 +17574,7 @@
     {
       "id": "stralias.clock_scenario_7_7",
       "kind": "stralias",
-      "line_number": 546061,
+      "line_number": 546060,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17597,7 +17597,7 @@
     {
       "id": "stralias.clock_scenario_7_8",
       "kind": "stralias",
-      "line_number": 546062,
+      "line_number": 546061,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17620,7 +17620,7 @@
     {
       "id": "stralias.clock_scenario_7_9",
       "kind": "stralias",
-      "line_number": 546063,
+      "line_number": 546062,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17643,7 +17643,7 @@
     {
       "id": "stralias.clock_scenario_7_10",
       "kind": "stralias",
-      "line_number": 546064,
+      "line_number": 546063,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17666,7 +17666,7 @@
     {
       "id": "stralias.clock_scenario_7_11",
       "kind": "stralias",
-      "line_number": 546065,
+      "line_number": 546064,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17689,7 +17689,7 @@
     {
       "id": "stralias.clock_scenario_7_12",
       "kind": "stralias",
-      "line_number": 546066,
+      "line_number": 546065,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17712,7 +17712,7 @@
     {
       "id": "stralias.clock_scenario_7_13",
       "kind": "stralias",
-      "line_number": 546067,
+      "line_number": 546066,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17735,7 +17735,7 @@
     {
       "id": "stralias.clock_scenario_7_14",
       "kind": "stralias",
-      "line_number": 546068,
+      "line_number": 546067,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17758,7 +17758,7 @@
     {
       "id": "stralias.clock_scenario_7_15",
       "kind": "stralias",
-      "line_number": 546069,
+      "line_number": 546068,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17781,7 +17781,7 @@
     {
       "id": "stralias.clock_scenario_7_16",
       "kind": "stralias",
-      "line_number": 546070,
+      "line_number": 546069,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17804,7 +17804,7 @@
     {
       "id": "stralias.clock_scenario_7_17",
       "kind": "stralias",
-      "line_number": 546071,
+      "line_number": 546070,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17827,7 +17827,7 @@
     {
       "id": "stralias.clock_scenario_7_18",
       "kind": "stralias",
-      "line_number": 546072,
+      "line_number": 546071,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17850,7 +17850,7 @@
     {
       "id": "stralias.clock_scenario_8_op",
       "kind": "stralias",
-      "line_number": 546074,
+      "line_number": 546073,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17873,7 +17873,7 @@
     {
       "id": "stralias.clock_scenario_8_1",
       "kind": "stralias",
-      "line_number": 546075,
+      "line_number": 546074,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17896,7 +17896,7 @@
     {
       "id": "stralias.clock_scenario_8_2",
       "kind": "stralias",
-      "line_number": 546076,
+      "line_number": 546075,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17919,7 +17919,7 @@
     {
       "id": "stralias.clock_scenario_8_3",
       "kind": "stralias",
-      "line_number": 546077,
+      "line_number": 546076,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17942,7 +17942,7 @@
     {
       "id": "stralias.clock_scenario_8_4",
       "kind": "stralias",
-      "line_number": 546078,
+      "line_number": 546077,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17965,7 +17965,7 @@
     {
       "id": "stralias.clock_scenario_8_5",
       "kind": "stralias",
-      "line_number": 546079,
+      "line_number": 546078,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -17988,7 +17988,7 @@
     {
       "id": "stralias.clock_scenario_8_6",
       "kind": "stralias",
-      "line_number": 546080,
+      "line_number": 546079,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18011,7 +18011,7 @@
     {
       "id": "stralias.clock_scenario_8_7",
       "kind": "stralias",
-      "line_number": 546081,
+      "line_number": 546080,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18034,7 +18034,7 @@
     {
       "id": "stralias.clock_scenario_8_8",
       "kind": "stralias",
-      "line_number": 546082,
+      "line_number": 546081,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18057,7 +18057,7 @@
     {
       "id": "stralias.clock_scenario_8_9",
       "kind": "stralias",
-      "line_number": 546083,
+      "line_number": 546082,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18080,7 +18080,7 @@
     {
       "id": "stralias.clock_scenario_8_10",
       "kind": "stralias",
-      "line_number": 546084,
+      "line_number": 546083,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18103,7 +18103,7 @@
     {
       "id": "stralias.clock_scenario_8_11",
       "kind": "stralias",
-      "line_number": 546085,
+      "line_number": 546084,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18126,7 +18126,7 @@
     {
       "id": "stralias.clock_scenario_8_12",
       "kind": "stralias",
-      "line_number": 546086,
+      "line_number": 546085,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18149,7 +18149,7 @@
     {
       "id": "stralias.clock_scenario_8_13",
       "kind": "stralias",
-      "line_number": 546087,
+      "line_number": 546086,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18172,7 +18172,7 @@
     {
       "id": "stralias.clock_scenario_8_14",
       "kind": "stralias",
-      "line_number": 546088,
+      "line_number": 546087,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18195,7 +18195,7 @@
     {
       "id": "stralias.clock_scenario_8_15",
       "kind": "stralias",
-      "line_number": 546089,
+      "line_number": 546088,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",
@@ -18218,7 +18218,7 @@
     {
       "id": "stralias.clock_scenario_8_16",
       "kind": "stralias",
-      "line_number": 546090,
+      "line_number": 546089,
       "line_span": 1,
       "line_ending": "LF",
       "chapter": "bt_def",

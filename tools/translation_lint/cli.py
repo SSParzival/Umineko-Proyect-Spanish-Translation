@@ -215,9 +215,18 @@ def cmd_apply(args: argparse.Namespace) -> int:
             f.write(json.dumps(item, ensure_ascii=False) + "\n")
     print(f"\nWrote full audit log to: {jsonl_path}")
 
+    total_entries_checked = sum(
+        len(json.loads(p.read_text(encoding="utf-8")).get("entries", []))
+        for p in target_path.rglob("*.json")
+        if "blocks" not in p.parts
+        and "schemas" not in p.parts
+        and "raw" not in p.parts
+        and p.name not in ("manifest.json", "report.json")
+    )
+
     md_path = output_dir / "translation-corrections.md"
     md_content = _generate_markdown_corrections_report(
-        applied_findings, modified_catalogs, 68651
+        applied_findings, modified_catalogs, total_entries_checked
     )
     md_path.write_text(md_content, encoding="utf-8")
     print(f"Wrote corrections summary to: {md_path}")
